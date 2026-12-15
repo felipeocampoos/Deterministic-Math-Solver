@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-10-06T12:37:57.446520",
+  "script_name": "run_medcalc_bench_free_text.py",
+  "script_path": "/path/to/repo/gpt_and_med_lm_evaluation/run_medcalc_bench_free_text.py",
+  "task": "free_text",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "variant": null,
+  "runtime_seconds": 13122.95587849617,
+  "dataset": {
+    "dataset_id": "nsk7153/MedCalc-Bench-Verified",
+    "revision": "5488179295e0493424dadf584adc730a5eea7417",
+    "split": "test",
+    "input_path": "datasets/generated/medcalc_bench/test_all.csv",
+    "n_rows_loaded": 1100,
+    "n_cases_processed": 1100,
+    "checkpoint_revision": null
+  },
+  "config": {
+    "split": "test",
+    "sample_size": 0,
+    "seed": 46,
+    "retry_attempts": 3,
+    "retry_delay": 60.0,
+    "api_delay": 1.0,
+    "n_batches": 1,
+    "batch_size": 1100,
+    "sampling_mode": "unique",
+    "max_case_words": 0,
+    "one_shot_case_words": 120,
+    "method": "medcalc_open_book",
+    "icl_example_id": null,
+    "icl_seed": 42,
+    "num_candidates": 3,
+    "candidate_temperature": 0.7,
+    "max_tokens": 4096,
+    "tool_extraction_max_tokens": 512,
+    "tool_extraction_max_case_words": 0,
+    "entity_mode": "gold",
+    "suppress_formula": false,
+    "tool_fallback": "llm",
+    "calculator_subset": "all",
+    "unit_aware_extraction": false,
+    "tool_program_max_tokens": 1024,
+    "checkpoint_config_hash": "b9a6538cd242",
+    "selective_gate_risk_policy": "balanced",
+    "selective_gate_max_tokens": 96,
+    "run_id": "20261006_085859_s46",
+    "run_started_at": "2026-10-06T08:58:59.591291"
+  },
+  "output_paths": {
+    "generated_csv": "datasets/generated/medcalc_bench/test_all.csv",
+    "timestamped_results_csv": "output/experiments/medcalc_bench_decomp_ladder_qwencoder/A3/test/openai_compatible/free_text/medcalc_open_book/Qwen_Qwen2.5-Coder-7B-Instruct/all/results_20261006_085859_s46.csv",
+    "summary_report": "output/experiments/medcalc_bench_decomp_ladder_qwencoder/A3/test/openai_compatible/free_text/medcalc_open_book/Qwen_Qwen2.5-Coder-7B-Instruct/all/summary_report_20261006_085859_s46.json",
+    "run_manifest": "output/experiments/medcalc_bench_decomp_ladder_qwencoder/A3/test/openai_compatible/free_text/medcalc_open_book/Qwen_Qwen2.5-Coder-7B-Instruct/all/run_manifest_20261006_085859_s46.json"
+  },
+  "environment": {
+    "python_version": "3.12.3",
+    "platform": "Linux-4.18.0-553.147.1.el8_10.x86_64-x86_64-with-glibc2.28",
+    "hostname": "node1613",
+    "vllm_version": null,
+    "torch_version": "2.11.0",
+    "transformers_version": "4.41.2",
+    "openai_client_version": "2.20.0",
+    "cuda_runtime": "13.0",
+    "driver_version": null,
+    "gpu_names": null
+  },
+  "serving": {
+    "base_url": "http://node4507:8101/v1",
+    "served_model_arg": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "models_self_report": {
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "created": 1791304677
+    }
+  },
+  "git": {
+    "repo_root": "/path/to/repo",
+    "commit_sha": "3f522f1d9d2bc84ad906a339395d7bcdf2ad408e",
+    "branch": "results/qwencoder-ladder",
+    "dirty_worktree": true
+  },
+  "extra": {
+    "benchmark": "medcalc_bench",
+    "method": "medcalc_open_book",
+    "run_id": "20261006_085859_s46",
+    "icl_example_id": null,
+    "resumed_from_checkpoint": false,
+    "n_rows_loaded_from_checkpoint": 0
+  }
+}

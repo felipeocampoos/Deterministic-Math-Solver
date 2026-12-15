@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-11-14T18:10:30.086183",
+  "script_name": "run_medcalc_bench_free_text.py",
+  "script_path": "/path/to/repo/gpt_and_med_lm_evaluation/run_medcalc_bench_free_text.py",
+  "task": "free_text",
+  "provider": "openai_compatible",
+  "model": "openai/gpt-oss-120b",
+  "variant": null,
+  "runtime_seconds": 13133.524092197418,
+  "dataset": {
+    "dataset_id": "nsk7153/MedCalc-Bench-Verified",
+    "revision": "5488179295e0493424dadf584adc730a5eea7417",
+    "split": "train",
+    "input_path": "datasets/generated/medcalc_bench/train_all.csv",
+    "n_rows_loaded": 1096,
+    "n_cases_processed": 1096,
+    "checkpoint_revision": null
+  },
+  "config": {
+    "split": "train",
+    "sample_size": 0,
+    "seed": 42,
+    "retry_attempts": 3,
+    "retry_delay": 60.0,
+    "api_delay": 1.0,
+    "n_batches": 1,
+    "batch_size": 1096,
+    "sampling_mode": "unique",
+    "max_case_words": 0,
+    "one_shot_case_words": 120,
+    "method": "medcalc_open_book",
+    "icl_example_id": null,
+    "icl_seed": 42,
+    "num_candidates": 3,
+    "candidate_temperature": 0.7,
+    "max_tokens": 4096,
+    "tool_extraction_max_tokens": 512,
+    "tool_extraction_max_case_words": 0,
+    "entity_mode": "gold",
+    "suppress_formula": false,
+    "program_open_book": false,
+    "program_formula_given": false,
+    "program_entities_given": false,
+    "tool_fallback": "llm",
+    "calculator_subset": "all",
+    "case_ids_file": "datasets/testb/testb_ids.csv",
+    "unit_aware_extraction": false,
+    "tool_program_max_tokens": 1024,
+    "checkpoint_config_hash": "b8d71a12992b",
+    "selective_gate_risk_policy": "balanced",
+    "selective_gate_max_tokens": 96,
+    "run_id": "20261114_143135_s42",
+    "run_started_at": "2026-11-14T14:31:35.895379"
+  },
+  "output_paths": {
+    "generated_csv": "datasets/generated/medcalc_bench/train_all.csv",
+    "timestamped_results_csv": "output/experiments/medcalc_bench_decomp_ladder_gptoss/A3/train/openai_compatible/free_text/medcalc_open_book/openai_gpt-oss-120b/testb_ids_all/results_20261114_143135_s42.csv",
+    "summary_report": "output/experiments/medcalc_bench_decomp_ladder_gptoss/A3/train/openai_compatible/free_text/medcalc_open_book/openai_gpt-oss-120b/testb_ids_all/summary_report_20261114_143135_s42.json",
+    "run_manifest": "output/experiments/medcalc_bench_decomp_ladder_gptoss/A3/train/openai_compatible/free_text/medcalc_open_book/openai_gpt-oss-120b/testb_ids_all/run_manifest_20261114_143135_s42.json"
+  },
+  "environment": {
+    "python_version": "3.12.14",
+    "platform": "Linux-4.18.0-553.147.1.el8_10.x86_64-x86_64-with-glibc2.28",
+    "hostname": "node4602",
+    "vllm_version": "0.28.0",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.16.1",
+    "openai_client_version": "3.6.0",
+    "cuda_runtime": "13.0",
+    "driver_version": "590.48.01",
+    "gpu_names": [
+      "NVIDIA H200"
+    ]
+  },
+  "serving": {
+    "base_url": "http://node4602:8236/v1",
+    "served_model_arg": "openai/gpt-oss-120b",
+    "models_self_report": {
+      "id": "openai/gpt-oss-120b",
+      "created": 1794697832
+    }
+  },
+  "git": {
+    "repo_root": "/path/to/repo",
+    "commit_sha": "6af65454a04a5e8875baf1d3763682e5cfa8e05f",
+    "branch": "orcd/integration",
+    "dirty_worktree": true
+  },
+  "extra": {
+    "benchmark": "medcalc_bench",
+    "method": "medcalc_open_book",
+    "run_id": "20261114_143135_s42",
+    "icl_example_id": null,
+    "resumed_from_checkpoint": false,
+    "n_rows_loaded_from_checkpoint": 0
+  }
+}

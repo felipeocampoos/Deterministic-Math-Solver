@@ -1,0 +1,246 @@
+family,source,n_calc,cases_per_calc,mde80_pp
+qwen,"measured (riskcalcs_core150, one case per calculator)",55,1,15.25
+qwen,"measured (riskcalcs_core150, one case per calculator)",100,1,11.31
+qwen,"measured (riskcalcs_core150, one case per calculator)",150,1,9.24
+qwen,"measured (riskcalcs_core150, one case per calculator)",200,1,8.0
+qwen,"measured (riskcalcs_core150, one case per calculator)",250,1,7.15
+qwen,"measured (riskcalcs_core150, one case per calculator)",300,1,6.53
+qwen,"measured (riskcalcs_core150, one case per calculator)",355,1,6.0
+qwen,"measured (riskcalcs_300, one case per calculator)",55,1,14.64
+qwen,"measured (riskcalcs_300, one case per calculator)",100,1,10.86
+qwen,"measured (riskcalcs_300, one case per calculator)",150,1,8.87
+qwen,"measured (riskcalcs_300, one case per calculator)",200,1,7.68
+qwen,"measured (riskcalcs_300, one case per calculator)",250,1,6.87
+qwen,"measured (riskcalcs_300, one case per calculator)",300,1,6.27
+qwen,"measured (riskcalcs_300, one case per calculator)",355,1,5.76
+qwen,"measured (riskcalcs_synth_core150, three-way split)",55,1,15.52
+qwen,"measured (riskcalcs_synth_core150, three-way split)",55,3,11.44
+qwen,"measured (riskcalcs_synth_core150, three-way split)",55,5,10.44
+qwen,"measured (riskcalcs_synth_core150, three-way split)",55,10,9.62
+qwen,"measured (riskcalcs_synth_core150, three-way split)",100,1,11.51
+qwen,"measured (riskcalcs_synth_core150, three-way split)",100,3,8.49
+qwen,"measured (riskcalcs_synth_core150, three-way split)",100,5,7.74
+qwen,"measured (riskcalcs_synth_core150, three-way split)",100,10,7.13
+qwen,"measured (riskcalcs_synth_core150, three-way split)",150,1,9.4
+qwen,"measured (riskcalcs_synth_core150, three-way split)",150,3,6.93
+qwen,"measured (riskcalcs_synth_core150, three-way split)",150,5,6.32
+qwen,"measured (riskcalcs_synth_core150, three-way split)",150,10,5.82
+qwen,"measured (riskcalcs_synth_core150, three-way split)",200,1,8.14
+qwen,"measured (riskcalcs_synth_core150, three-way split)",200,3,6.0
+qwen,"measured (riskcalcs_synth_core150, three-way split)",200,5,5.47
+qwen,"measured (riskcalcs_synth_core150, three-way split)",200,10,5.04
+qwen,"measured (riskcalcs_synth_core150, three-way split)",250,1,7.28
+qwen,"measured (riskcalcs_synth_core150, three-way split)",250,3,5.37
+qwen,"measured (riskcalcs_synth_core150, three-way split)",250,5,4.9
+qwen,"measured (riskcalcs_synth_core150, three-way split)",250,10,4.51
+qwen,"measured (riskcalcs_synth_core150, three-way split)",300,1,6.64
+qwen,"measured (riskcalcs_synth_core150, three-way split)",300,3,4.9
+qwen,"measured (riskcalcs_synth_core150, three-way split)",300,5,4.47
+qwen,"measured (riskcalcs_synth_core150, three-way split)",300,10,4.12
+qwen,"measured (riskcalcs_synth_core150, three-way split)",355,1,6.11
+qwen,"measured (riskcalcs_synth_core150, three-way split)",355,3,4.5
+qwen,"measured (riskcalcs_synth_core150, three-way split)",355,5,4.11
+qwen,"measured (riskcalcs_synth_core150, three-way split)",355,10,3.79
+qwen,"projected (#199 corrected, MedCalc-Bench components)",55,1,18.18
+qwen,"projected (#199 corrected, MedCalc-Bench components)",55,3,13.04
+qwen,"projected (#199 corrected, MedCalc-Bench components)",55,5,11.75
+qwen,"projected (#199 corrected, MedCalc-Bench components)",55,10,10.68
+qwen,"projected (#199 corrected, MedCalc-Bench components)",100,1,13.48
+qwen,"projected (#199 corrected, MedCalc-Bench components)",100,3,9.67
+qwen,"projected (#199 corrected, MedCalc-Bench components)",100,5,8.71
+qwen,"projected (#199 corrected, MedCalc-Bench components)",100,10,7.92
+qwen,"projected (#199 corrected, MedCalc-Bench components)",150,1,11.01
+qwen,"projected (#199 corrected, MedCalc-Bench components)",150,3,7.9
+qwen,"projected (#199 corrected, MedCalc-Bench components)",150,5,7.11
+qwen,"projected (#199 corrected, MedCalc-Bench components)",150,10,6.46
+qwen,"projected (#199 corrected, MedCalc-Bench components)",200,1,9.53
+qwen,"projected (#199 corrected, MedCalc-Bench components)",200,3,6.84
+qwen,"projected (#199 corrected, MedCalc-Bench components)",200,5,6.16
+qwen,"projected (#199 corrected, MedCalc-Bench components)",200,10,5.6
+qwen,"projected (#199 corrected, MedCalc-Bench components)",250,1,8.53
+qwen,"projected (#199 corrected, MedCalc-Bench components)",250,3,6.12
+qwen,"projected (#199 corrected, MedCalc-Bench components)",250,5,5.51
+qwen,"projected (#199 corrected, MedCalc-Bench components)",250,10,5.01
+qwen,"projected (#199 corrected, MedCalc-Bench components)",300,1,7.79
+qwen,"projected (#199 corrected, MedCalc-Bench components)",300,3,5.58
+qwen,"projected (#199 corrected, MedCalc-Bench components)",300,5,5.03
+qwen,"projected (#199 corrected, MedCalc-Bench components)",300,10,4.57
+qwen,"projected (#199 corrected, MedCalc-Bench components)",355,1,7.16
+qwen,"projected (#199 corrected, MedCalc-Bench components)",355,3,5.13
+qwen,"projected (#199 corrected, MedCalc-Bench components)",355,5,4.62
+qwen,"projected (#199 corrected, MedCalc-Bench components)",355,10,4.2
+qwen32b,"measured (riskcalcs_core150, one case per calculator)",55,1,10.19
+qwen32b,"measured (riskcalcs_core150, one case per calculator)",100,1,7.55
+qwen32b,"measured (riskcalcs_core150, one case per calculator)",150,1,6.17
+qwen32b,"measured (riskcalcs_core150, one case per calculator)",200,1,5.34
+qwen32b,"measured (riskcalcs_core150, one case per calculator)",250,1,4.78
+qwen32b,"measured (riskcalcs_core150, one case per calculator)",300,1,4.36
+qwen32b,"measured (riskcalcs_core150, one case per calculator)",355,1,4.01
+qwen32b,"measured (riskcalcs_300, one case per calculator)",55,1,10.42
+qwen32b,"measured (riskcalcs_300, one case per calculator)",100,1,7.73
+qwen32b,"measured (riskcalcs_300, one case per calculator)",150,1,6.31
+qwen32b,"measured (riskcalcs_300, one case per calculator)",200,1,5.46
+qwen32b,"measured (riskcalcs_300, one case per calculator)",250,1,4.89
+qwen32b,"measured (riskcalcs_300, one case per calculator)",300,1,4.46
+qwen32b,"measured (riskcalcs_300, one case per calculator)",355,1,4.1
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",55,1,10.23
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",55,3,8.11
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",55,5,7.61
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",55,10,7.22
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",100,1,7.58
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",100,3,6.01
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",100,5,5.65
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",100,10,5.36
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",150,1,6.19
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",150,3,4.91
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",150,5,4.61
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",150,10,4.37
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",200,1,5.36
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",200,3,4.25
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",200,5,3.99
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",200,10,3.79
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",250,1,4.8
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",250,3,3.8
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",250,5,3.57
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",250,10,3.39
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",300,1,4.38
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",300,3,3.47
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",300,5,3.26
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",300,10,3.09
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",355,1,4.03
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",355,3,3.19
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",355,5,3.0
+qwen32b,"measured (riskcalcs_synth_core150, three-way split)",355,10,2.84
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",55,1,15.36
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",55,3,12.04
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",55,5,11.26
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",55,10,10.64
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",100,1,11.39
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",100,3,8.93
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",100,5,8.35
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",100,10,7.89
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",150,1,9.3
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",150,3,7.29
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",150,5,6.82
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",150,10,6.44
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",200,1,8.05
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",200,3,6.31
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",200,5,5.9
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",200,10,5.58
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",250,1,7.2
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",250,3,5.65
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",250,5,5.28
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",250,10,4.99
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",300,1,6.58
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",300,3,5.15
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",300,5,4.82
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",300,10,4.55
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",355,1,6.05
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",355,3,4.74
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",355,5,4.43
+qwen32b,"projected (#199 corrected, MedCalc-Bench components)",355,10,4.19
+mistral,"measured (riskcalcs_core150, one case per calculator)",55,1,22.82
+mistral,"measured (riskcalcs_core150, one case per calculator)",100,1,16.92
+mistral,"measured (riskcalcs_core150, one case per calculator)",150,1,13.82
+mistral,"measured (riskcalcs_core150, one case per calculator)",200,1,11.97
+mistral,"measured (riskcalcs_core150, one case per calculator)",250,1,10.7
+mistral,"measured (riskcalcs_core150, one case per calculator)",300,1,9.77
+mistral,"measured (riskcalcs_core150, one case per calculator)",355,1,8.98
+mistral,"projected (#199 corrected, MedCalc-Bench components)",55,1,22.88
+mistral,"projected (#199 corrected, MedCalc-Bench components)",55,3,16.55
+mistral,"projected (#199 corrected, MedCalc-Bench components)",55,5,14.96
+mistral,"projected (#199 corrected, MedCalc-Bench components)",55,10,13.65
+mistral,"projected (#199 corrected, MedCalc-Bench components)",100,1,16.97
+mistral,"projected (#199 corrected, MedCalc-Bench components)",100,3,12.27
+mistral,"projected (#199 corrected, MedCalc-Bench components)",100,5,11.1
+mistral,"projected (#199 corrected, MedCalc-Bench components)",100,10,10.12
+mistral,"projected (#199 corrected, MedCalc-Bench components)",150,1,13.86
+mistral,"projected (#199 corrected, MedCalc-Bench components)",150,3,10.02
+mistral,"projected (#199 corrected, MedCalc-Bench components)",150,5,9.06
+mistral,"projected (#199 corrected, MedCalc-Bench components)",150,10,8.27
+mistral,"projected (#199 corrected, MedCalc-Bench components)",200,1,12.0
+mistral,"projected (#199 corrected, MedCalc-Bench components)",200,3,8.68
+mistral,"projected (#199 corrected, MedCalc-Bench components)",200,5,7.85
+mistral,"projected (#199 corrected, MedCalc-Bench components)",200,10,7.16
+mistral,"projected (#199 corrected, MedCalc-Bench components)",250,1,10.73
+mistral,"projected (#199 corrected, MedCalc-Bench components)",250,3,7.76
+mistral,"projected (#199 corrected, MedCalc-Bench components)",250,5,7.02
+mistral,"projected (#199 corrected, MedCalc-Bench components)",250,10,6.4
+mistral,"projected (#199 corrected, MedCalc-Bench components)",300,1,9.8
+mistral,"projected (#199 corrected, MedCalc-Bench components)",300,3,7.09
+mistral,"projected (#199 corrected, MedCalc-Bench components)",300,5,6.41
+mistral,"projected (#199 corrected, MedCalc-Bench components)",300,10,5.85
+mistral,"projected (#199 corrected, MedCalc-Bench components)",355,1,9.01
+mistral,"projected (#199 corrected, MedCalc-Bench components)",355,3,6.51
+mistral,"projected (#199 corrected, MedCalc-Bench components)",355,5,5.89
+mistral,"projected (#199 corrected, MedCalc-Bench components)",355,10,5.37
+phi35,"measured (riskcalcs_core150, one case per calculator)",55,1,18.75
+phi35,"measured (riskcalcs_core150, one case per calculator)",100,1,13.9
+phi35,"measured (riskcalcs_core150, one case per calculator)",150,1,11.35
+phi35,"measured (riskcalcs_core150, one case per calculator)",200,1,9.83
+phi35,"measured (riskcalcs_core150, one case per calculator)",250,1,8.79
+phi35,"measured (riskcalcs_core150, one case per calculator)",300,1,8.03
+phi35,"measured (riskcalcs_core150, one case per calculator)",355,1,7.38
+phi35,"projected (#199 corrected, MedCalc-Bench components)",55,1,20.16
+phi35,"projected (#199 corrected, MedCalc-Bench components)",55,3,14.55
+phi35,"projected (#199 corrected, MedCalc-Bench components)",55,5,13.14
+phi35,"projected (#199 corrected, MedCalc-Bench components)",55,10,11.98
+phi35,"projected (#199 corrected, MedCalc-Bench components)",100,1,14.95
+phi35,"projected (#199 corrected, MedCalc-Bench components)",100,3,10.79
+phi35,"projected (#199 corrected, MedCalc-Bench components)",100,5,9.75
+phi35,"projected (#199 corrected, MedCalc-Bench components)",100,10,8.88
+phi35,"projected (#199 corrected, MedCalc-Bench components)",150,1,12.21
+phi35,"projected (#199 corrected, MedCalc-Bench components)",150,3,8.81
+phi35,"projected (#199 corrected, MedCalc-Bench components)",150,5,7.96
+phi35,"projected (#199 corrected, MedCalc-Bench components)",150,10,7.25
+phi35,"projected (#199 corrected, MedCalc-Bench components)",200,1,10.57
+phi35,"projected (#199 corrected, MedCalc-Bench components)",200,3,7.63
+phi35,"projected (#199 corrected, MedCalc-Bench components)",200,5,6.89
+phi35,"projected (#199 corrected, MedCalc-Bench components)",200,10,6.28
+phi35,"projected (#199 corrected, MedCalc-Bench components)",250,1,9.46
+phi35,"projected (#199 corrected, MedCalc-Bench components)",250,3,6.82
+phi35,"projected (#199 corrected, MedCalc-Bench components)",250,5,6.16
+phi35,"projected (#199 corrected, MedCalc-Bench components)",250,10,5.62
+phi35,"projected (#199 corrected, MedCalc-Bench components)",300,1,8.63
+phi35,"projected (#199 corrected, MedCalc-Bench components)",300,3,6.23
+phi35,"projected (#199 corrected, MedCalc-Bench components)",300,5,5.63
+phi35,"projected (#199 corrected, MedCalc-Bench components)",300,10,5.13
+phi35,"projected (#199 corrected, MedCalc-Bench components)",355,1,7.94
+phi35,"projected (#199 corrected, MedCalc-Bench components)",355,3,5.73
+phi35,"projected (#199 corrected, MedCalc-Bench components)",355,5,5.17
+phi35,"projected (#199 corrected, MedCalc-Bench components)",355,10,4.72
+qwencoder,"measured (riskcalcs_core150, one case per calculator)",55,1,15.04
+qwencoder,"measured (riskcalcs_core150, one case per calculator)",100,1,11.15
+qwencoder,"measured (riskcalcs_core150, one case per calculator)",150,1,9.11
+qwencoder,"measured (riskcalcs_core150, one case per calculator)",200,1,7.89
+qwencoder,"measured (riskcalcs_core150, one case per calculator)",250,1,7.05
+qwencoder,"measured (riskcalcs_core150, one case per calculator)",300,1,6.44
+qwencoder,"measured (riskcalcs_core150, one case per calculator)",355,1,5.92
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",55,1,18.93
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",55,3,14.01
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",55,5,12.8
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",55,10,11.81
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",100,1,14.04
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",100,3,10.39
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",100,5,9.49
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",100,10,8.76
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",150,1,11.47
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",150,3,8.48
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",150,5,7.75
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",150,10,7.15
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",200,1,9.93
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",200,3,7.35
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",200,5,6.71
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",200,10,6.19
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",250,1,8.88
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",250,3,6.57
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",250,5,6.0
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",250,10,5.54
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",300,1,8.11
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",300,3,6.0
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",300,5,5.48
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",300,10,5.06
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",355,1,7.45
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",355,3,5.51
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",355,5,5.04
+qwencoder,"projected (#199 corrected, MedCalc-Bench components)",355,10,4.65

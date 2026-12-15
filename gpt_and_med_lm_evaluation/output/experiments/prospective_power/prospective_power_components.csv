@@ -1,0 +1,6 @@
+family,model,gap_pp,n_calc,cases_per_calc,n_seeds,sd_calc,sd_case,sd_seed,icc,raw_sd_calc_means,raw_sd_case_means,raw_icc,design_effect,calc_share_of_se2_now,mde80_model_now,mde80_cluster_empirical,mde80_at_355_calcs_5_cases,mde80_at_55_calcs_100_cases
+qwen,Qwen2.5-7B,3.29,55,20,5,0.251,0.4,0.208,0.237,0.267,0.41,0.252,5.79,0.882,10.09,10.09,4.62,9.6
+qwen32b,Qwen2.5-32B-AWQ,7.05,55,20,5,0.264,0.308,0.061,0.413,0.273,0.309,0.428,9.13,0.936,10.3,10.3,4.43,10.04
+mistral,Mistral-7B-v0.3,-7.62,55,20,5,0.323,0.501,0.241,0.252,0.343,0.513,0.268,6.09,0.888,12.95,12.95,5.89,12.36
+phi35,Phi-3.5-mini,4.15,55,20,5,0.283,0.443,0.206,0.252,0.301,0.453,0.268,6.09,0.887,11.37,11.37,5.18,10.85
+qwencoder,Qwen2.5-Coder-7B,12.96,55,20,5,0.284,0.403,0.202,0.284,0.299,0.413,0.297,6.64,0.904,11.28,11.28,5.04,10.84

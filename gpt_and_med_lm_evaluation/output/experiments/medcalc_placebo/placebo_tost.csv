@@ -1,0 +1,3 @@
+model,contrast,diff_pp,cluster90_pp,margin_pp,inside_margin,mde80_cluster_pp,verdict_stated
+qwen,correct - sibling_wrong,44.35,"[36.87, 51.76]",6,False,13,not equivalent: the whole 90% interval lies beyond 6 pp
+mistral,correct - sibling_wrong,22.75,"[17.75, 28.02]",6,False,8.98,not equivalent: the whole 90% interval lies beyond 6 pp

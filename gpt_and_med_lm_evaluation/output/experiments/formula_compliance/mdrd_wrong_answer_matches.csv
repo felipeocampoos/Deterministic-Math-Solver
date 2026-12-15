@@ -1,0 +1,5 @@
+family,arm,arm_name,rows,correct,wrong,wrong_with_number,match_benchmark_mdrd_175,match_ckd_epi_2021,match_ckd_epi_2009,match_mdrd_186_constant,match_mdrd_race_coef_applied_not_black,match_mdrd_no_sex_coef,wrong_pred_over_gold_median,wrong_pred_over_gold_q25,wrong_pred_over_gold_q75
+qwen,A3,Open-book arithmetic,100,5,95,95,0,1,4,6,8,5,1.502,1.349,1.694
+qwen,E4,Program-Solve,100,93,7,7,0,0,0,0,5,0,1.153,0.948,1.153
+qwen32b,A3,Open-book arithmetic,100,5,95,95,0,0,2,5,10,0,0.765,0.581,1.176
+qwen32b,E4,Program-Solve,100,100,0,0,0,0,0,0,0,0,,,

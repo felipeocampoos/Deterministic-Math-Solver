@@ -1,0 +1,2 @@
+n_case_seed,n_unique_cases,n_families,program_passes,pass_but_numerically_different_n,different_unique_cases,different_calculators,different_pct_of_program_passes,different_pct_of_all,case_cluster_bootstrap95_low,case_cluster_bootstrap95_high,difference_median_pct,difference_max_pct,difference_under_1pct_n,difference_under_1pct_pct
+8800,440,4,6452,123,26,7,1.91,1.4,1.14,2.8,0.526,4.333,79,64.23

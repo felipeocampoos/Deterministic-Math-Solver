@@ -1,0 +1,5 @@
+checkpoint,family,arm,seeds,commits,files
+Qwen2.5-7B,qwen,E4,"[42, 43, 44, 45, 46]",['a0e4ab1f85a93494994d665a3599d21cb6dab51d'],5
+Qwen2.5-7B,qwen,E5,"[42, 43, 44, 45, 46]",['a0e4ab1f85a93494994d665a3599d21cb6dab51d'],5
+Qwen2.5-32B-AWQ,qwen32b,E4,"[42, 43, 44, 45, 46]",['0bd8a8597c5f7f092c3d0564708d6b38c17ee09c'],5
+Qwen2.5-32B-AWQ,qwen32b,E5,"[42, 43, 44, 45, 46]",['0bd8a8597c5f7f092c3d0564708d6b38c17ee09c'],5

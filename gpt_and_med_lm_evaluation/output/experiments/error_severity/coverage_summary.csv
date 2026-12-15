@@ -1,0 +1,33 @@
+family,checkpoint,arm,arm_name,supported,population_rows,wrong_rows,no_scorable_value,wrong_pct,no_scorable_value_pct_of_wrong
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,False,3300,1976,0,59.88,0.0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,True,2200,1376,107,62.55,7.78
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,False,3300,3300,3300,100.0,100.0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,True,2200,281,256,12.77,91.1
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,False,3300,2930,55,88.79,1.88
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,True,2200,346,251,15.73,72.54
+mistral,Mistral-7B-v0.3,E4,Program-Solve,False,3300,2451,1339,74.27,54.63
+mistral,Mistral-7B-v0.3,E4,Program-Solve,True,2200,1320,414,60.0,31.36
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,False,3300,1900,1,57.58,0.05
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,True,2200,686,0,31.18,0.0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,False,3300,3300,3300,100.0,100.0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,True,2200,273,248,12.41,90.84
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,False,3300,2732,16,82.79,0.59
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,True,2200,505,221,22.95,43.76
+phi35,Phi-3.5-mini,E4,Program-Solve,False,3300,1671,793,50.64,47.46
+phi35,Phi-3.5-mini,E4,Program-Solve,True,2200,687,83,31.23,12.08
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,False,3300,1179,0,35.73,0.0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,True,2200,360,1,16.36,0.28
+qwen,Qwen2.5-7B,A5,Extract-Solve library,False,3300,3300,3300,100.0,100.0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,True,2200,64,34,2.91,53.12
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,False,3300,2740,130,83.03,4.74
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,True,2200,182,30,8.27,16.48
+qwen,Qwen2.5-7B,E4,Program-Solve,False,3300,1010,169,30.61,16.73
+qwen,Qwen2.5-7B,E4,Program-Solve,True,2200,348,198,15.82,56.9
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,False,3300,721,0,21.85,0.0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,True,2200,188,0,8.55,0.0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,False,3300,3300,3300,100.0,100.0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,True,2200,55,45,2.5,81.82
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,False,3300,2434,119,73.76,4.89
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,True,2200,301,45,13.68,14.95
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,False,3300,491,11,14.88,2.24
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,True,2200,30,25,1.36,83.33

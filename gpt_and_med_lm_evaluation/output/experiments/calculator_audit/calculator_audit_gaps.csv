@@ -1,0 +1,25 @@
+family,solver,reference,comparison,subset,n_calculators,n_case_seed,solver_acc,ref_acc,diff_pp,cluster95,case95,perm_p
+qwen,E4,A3,"Program-Solve - Open-book arithmetic, formula and gold variables",all,55,5500,75.31,72.02,3.29,"[-3.49, 10.38]","[0.47, 6.13]",0.0212
+qwen,E4,A3,"Program-Solve - Open-book arithmetic, formula and gold variables",not replaced,51,5100,75.65,75.45,0.2,"[-5.82, 6.41]","[-2.53, 2.92]",0.8979
+qwen,E4,A3,"Program-Solve - Open-book arithmetic, formula and gold variables",no issue identified,39,3900,75.85,76.54,-0.69,"[-7.59, 6.54]","[-3.90, 2.46]",0.6804
+qwen,E4,A4,"Program-Solve - Gold-Solve library, gold variables",all,55,5500,75.31,40.0,35.31,"[21.87, 48.11]","[31.80, 38.73]",0.0001
+qwen,E4,A4,"Program-Solve - Gold-Solve library, gold variables",not replaced,51,5100,75.65,43.14,32.51,"[18.63, 46.10]","[28.92, 36.00]",0.0001
+qwen,E4,A4,"Program-Solve - Gold-Solve library, gold variables",no issue identified,39,3900,75.85,43.59,32.26,"[15.51, 48.21]","[28.15, 36.38]",0.0001
+qwen,E5,A4,"Program-Solve + syntax - Gold-Solve library, gold variables",all,55,5500,77.95,40.0,37.95,"[25.24, 50.38]","[34.56, 41.24]",0.0001
+qwen,E5,A4,"Program-Solve + syntax - Gold-Solve library, gold variables",not replaced,51,5100,78.65,43.14,35.51,"[22.41, 48.57]","[31.96, 38.96]",0.0001
+qwen,E5,A4,"Program-Solve + syntax - Gold-Solve library, gold variables",no issue identified,39,3900,80.1,43.59,36.51,"[21.20, 51.23]","[32.59, 40.46]",0.0001
+qwen,E1,A5,"Blind Program-Solve - Extract-Solve library, both extract",all,55,5500,28.04,38.84,-10.8,"[-24.35, 2.64]","[-14.18, -7.38]",0.0001
+qwen,E1,A5,"Blind Program-Solve - Extract-Solve library, both extract",not replaced,51,5100,28.45,41.88,-13.43,"[-27.65, 0.77]","[-17.00, -9.92]",0.0001
+qwen,E1,A5,"Blind Program-Solve - Extract-Solve library, both extract",no issue identified,39,3900,27.18,42.13,-14.95,"[-31.41, 0.56]","[-18.95, -10.92]",0.0001
+qwen32b,E4,A3,"Program-Solve - Open-book arithmetic, formula and gold variables",all,55,5500,90.53,83.47,7.05,"[0.47, 14.60]","[4.71, 9.47]",0.0001
+qwen32b,E4,A3,"Program-Solve - Open-book arithmetic, formula and gold variables",not replaced,51,5100,90.57,87.16,3.41,"[-2.12, 9.78]","[1.22, 5.59]",0.003
+qwen32b,E4,A3,"Program-Solve - Open-book arithmetic, formula and gold variables",no issue identified,39,3900,91.18,86.82,4.36,"[-2.44, 12.49]","[1.79, 6.95]",0.0013
+qwen32b,E4,A4,"Program-Solve - Gold-Solve library, gold variables",all,55,5500,90.53,40.0,50.53,"[38.00, 62.80]","[47.45, 53.55]",0.0001
+qwen32b,E4,A4,"Program-Solve - Gold-Solve library, gold variables",not replaced,51,5100,90.57,43.14,47.43,"[34.88, 60.25]","[44.33, 50.53]",0.0001
+qwen32b,E4,A4,"Program-Solve - Gold-Solve library, gold variables",no issue identified,39,3900,91.18,43.59,47.59,"[32.97, 61.79]","[44.00, 51.15]",0.0001
+qwen32b,E5,A4,"Program-Solve + syntax - Gold-Solve library, gold variables",all,55,5500,90.96,40.0,50.96,"[38.47, 63.09]","[47.95, 53.98]",0.0001
+qwen32b,E5,A4,"Program-Solve + syntax - Gold-Solve library, gold variables",not replaced,51,5100,91.41,43.14,48.27,"[35.69, 60.96]","[45.16, 51.37]",0.0001
+qwen32b,E5,A4,"Program-Solve + syntax - Gold-Solve library, gold variables",no issue identified,39,3900,91.85,43.59,48.26,"[33.82, 62.28]","[44.77, 51.69]",0.0001
+qwen32b,E1,A5,"Blind Program-Solve - Extract-Solve library, both extract",all,55,5500,44.71,39.0,5.71,"[-7.96, 18.87]","[2.11, 9.29]",0.0019
+qwen32b,E1,A5,"Blind Program-Solve - Extract-Solve library, both extract",not replaced,51,5100,46.25,42.06,4.2,"[-9.94, 18.31]","[0.41, 8.00]",0.0286
+qwen32b,E1,A5,"Blind Program-Solve - Extract-Solve library, both extract",no issue identified,39,3900,45.56,42.69,2.87,"[-13.38, 18.85]","[-1.49, 7.15]",0.1979

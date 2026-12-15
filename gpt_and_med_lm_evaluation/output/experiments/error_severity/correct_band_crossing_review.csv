@@ -1,0 +1,7 @@
+id,calculator_name,gold,prediction,relative_error_pct,cutpoint_sets,cutpoints_crossed,nearest_cutpoint,gold_distance_to_cutpoint,rounding_only,families,arms,case_seed_rows,changes_management,decision_affected,comment
+10:670,QTc Fridericia Calculator,500.03636,480.4,-3.927,clinician_decision;clinician_three_tier;primary,500,500.0,0.0364,False,mistral,A3,3,,,
+10:670,QTc Fridericia Calculator,500.03636,497.9,-0.427,clinician_decision;clinician_three_tier;primary,500,500.0,0.0364,False,phi35,A3,4,,,
+10:670,QTc Fridericia Calculator,500.03636,499.35,-0.137,clinician_decision;clinician_three_tier;primary,500,500.0,0.0364,False,qwen,A3,1,,,
+10:670,QTc Fridericia Calculator,500.03636,499.38,-0.131,clinician_decision;clinician_three_tier;primary,500,500.0,0.0364,False,qwen,A3,3,,,
+10:670,QTc Fridericia Calculator,500.03636,499.48,-0.111,clinician_decision;clinician_three_tier;primary,500,500.0,0.0364,False,qwen,A3,1,,,
+13:713,QTc Hodges Calculator,498.75129,502.25,0.701,clinician_decision;clinician_three_tier;primary,500,500.0,1.2487,False,phi35,A3,5,,,

@@ -1,0 +1,62 @@
+{
+ "Body Mass Index (BMI)": {
+  "stays": 31900,
+  "candidates": 31900,
+  "agree_with_concept": 31900
+ },
+ "Mean Arterial Pressure (MAP)": {
+  "stays": 65328,
+  "candidates": 65328,
+  "agree_with_concept": 65328
+ },
+ "Anion Gap": {
+  "stays": 64539,
+  "candidates": 64539,
+  "agree_with_concept": 64539
+ },
+ "Albumin Corrected Anion Gap": {
+  "stays": 34773,
+  "candidates": 34773,
+  "agree_with_concept": 34773
+ },
+ "Serum Osmolality": {
+  "stays": 64533,
+  "candidates": 64533,
+  "agree_with_concept": 64533
+ },
+ "Calcium Correction for Hypoalbuminemia": {
+  "stays": 31412,
+  "candidates": 31412,
+  "agree_with_concept": 31412
+ },
+ "Glasgow Coma Score (GCS)": {
+  "stays": 54753,
+  "candidates": 54719,
+  "agree_with_concept": 54703
+ },
+ "SIRS Criteria": {
+  "stays": 62728,
+  "candidates": 62728,
+  "agree_with_concept": 61872
+ },
+ "Quick SOFA (qSOFA)": {
+  "stays": 55170,
+  "candidates": 55170,
+  "agree_with_concept": 55170
+ },
+ "Sequential Organ Failure Assessment (SOFA) Score": {
+  "stays": 5466,
+  "candidates": 5466,
+  "agree_with_concept": 3781
+ },
+ "MELD Na (UNOS/OPTN)": {
+  "stays": 31712,
+  "candidates": 31712,
+  "agree_with_concept": 26132
+ },
+ "Charlson Comorbidity Index (CCI)": {
+  "stays": 65366,
+  "candidates": 65366,
+  "agree_with_concept": 65366
+ }
+}

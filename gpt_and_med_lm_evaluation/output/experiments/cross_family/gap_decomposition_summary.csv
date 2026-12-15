@@ -1,0 +1,2 @@
+n_checkpoints,checkpoints,n_positive_observed_margin_valid,n_margin_valid_cluster_ci_excludes_zero,n_positive_gap,spearman_gap_vs_no_value,pearson_gap_vs_no_value,n_failed_rows_e4_correct
+8,qwencoder;qwen72b;qwen32b;medgemma4b;phi35;qwen;llama;mistral,8,4,6,-0.619,-0.729,0

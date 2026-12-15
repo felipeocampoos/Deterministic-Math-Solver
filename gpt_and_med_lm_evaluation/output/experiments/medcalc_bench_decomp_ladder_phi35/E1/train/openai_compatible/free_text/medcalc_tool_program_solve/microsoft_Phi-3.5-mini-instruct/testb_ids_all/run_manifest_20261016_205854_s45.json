@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-10-17T01:30:32.571691",
+  "script_name": "run_medcalc_bench_free_text.py",
+  "script_path": "/path/to/repo/gpt_and_med_lm_evaluation/run_medcalc_bench_free_text.py",
+  "task": "free_text",
+  "provider": "openai_compatible",
+  "model": "microsoft/Phi-3.5-mini-instruct",
+  "variant": null,
+  "runtime_seconds": 16298.037390708923,
+  "dataset": {
+    "dataset_id": "nsk7153/MedCalc-Bench-Verified",
+    "revision": "5488179295e0493424dadf584adc730a5eea7417",
+    "split": "train",
+    "input_path": "datasets/generated/medcalc_bench/train_all.csv",
+    "n_rows_loaded": 1096,
+    "n_cases_processed": 1096,
+    "checkpoint_revision": null
+  },
+  "config": {
+    "split": "train",
+    "sample_size": 0,
+    "seed": 45,
+    "retry_attempts": 3,
+    "retry_delay": 60.0,
+    "api_delay": 1.0,
+    "n_batches": 1,
+    "batch_size": 1096,
+    "sampling_mode": "unique",
+    "max_case_words": 250,
+    "one_shot_case_words": 120,
+    "method": "medcalc_tool_program_solve",
+    "icl_example_id": null,
+    "icl_seed": 42,
+    "num_candidates": 3,
+    "candidate_temperature": 0.7,
+    "max_tokens": 192,
+    "tool_extraction_max_tokens": 512,
+    "tool_extraction_max_case_words": 0,
+    "entity_mode": "none",
+    "suppress_formula": true,
+    "program_open_book": false,
+    "program_formula_given": false,
+    "program_entities_given": false,
+    "tool_fallback": "llm",
+    "calculator_subset": "all",
+    "case_ids_file": "datasets/testb/testb_ids.csv",
+    "unit_aware_extraction": false,
+    "tool_program_max_tokens": 1024,
+    "checkpoint_config_hash": "498076663cef",
+    "selective_gate_risk_policy": "balanced",
+    "selective_gate_max_tokens": 96,
+    "run_id": "20261016_205854_s45",
+    "run_started_at": "2026-10-16T20:58:54.231203"
+  },
+  "output_paths": {
+    "generated_csv": "datasets/generated/medcalc_bench/train_all.csv",
+    "timestamped_results_csv": "output/experiments/medcalc_bench_decomp_ladder_phi35/E1/train/openai_compatible/free_text/medcalc_tool_program_solve/microsoft_Phi-3.5-mini-instruct/testb_ids_all/results_20261016_205854_s45.csv",
+    "summary_report": "output/experiments/medcalc_bench_decomp_ladder_phi35/E1/train/openai_compatible/free_text/medcalc_tool_program_solve/microsoft_Phi-3.5-mini-instruct/testb_ids_all/summary_report_20261016_205854_s45.json",
+    "run_manifest": "output/experiments/medcalc_bench_decomp_ladder_phi35/E1/train/openai_compatible/free_text/medcalc_tool_program_solve/microsoft_Phi-3.5-mini-instruct/testb_ids_all/run_manifest_20261016_205854_s45.json"
+  },
+  "environment": {
+    "python_version": "3.12.14",
+    "platform": "Linux-4.18.0-553.147.1.el8_10.x86_64-x86_64-with-glibc2.28",
+    "hostname": "node3110",
+    "vllm_version": "0.28.0",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.16.1",
+    "openai_client_version": "3.6.0",
+    "cuda_runtime": "13.0",
+    "driver_version": null,
+    "gpu_names": null
+  },
+  "serving": {
+    "base_url": "http://node4503:8231/v1",
+    "served_model_arg": "microsoft/Phi-3.5-mini-instruct",
+    "models_self_report": {
+      "id": "microsoft/Phi-3.5-mini-instruct",
+      "created": 1792215034
+    }
+  },
+  "git": {
+    "repo_root": "/path/to/repo",
+    "commit_sha": "757196c29fd0cefff74cec6b2b3ebdfbb1037672",
+    "branch": "exp/testb-train-sample-32",
+    "dirty_worktree": true
+  },
+  "extra": {
+    "benchmark": "medcalc_bench",
+    "method": "medcalc_tool_program_solve",
+    "run_id": "20261016_205854_s45",
+    "icl_example_id": null,
+    "resumed_from_checkpoint": false,
+    "n_rows_loaded_from_checkpoint": 0
+  }
+}

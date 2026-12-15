@@ -1,0 +1,6 @@
+family,covered_rows,seeds,unchanged,changed,committed_correct,replay_correct,committed_acc_covered,replay_acc_covered,gained,lost,now_abstains,full_rows,committed_acc_full,replay_acc_full
+qwen,2200,5,2190,10,2136,2146,97.09,97.55,10,0,0,5500,38.84,39.02
+qwen32b,2200,5,2190,10,2145,2155,97.5,97.95,10,0,0,5500,39.0,39.18
+mistral,2200,5,2190,10,1919,1929,87.23,87.68,10,0,0,5500,34.89,35.07
+phi35,2200,5,2195,5,1927,1932,87.59,87.82,5,0,0,5500,35.04,35.13
+gptoss,2200,5,2200,0,2139,2139,97.23,97.23,0,0,0,5500,38.89,38.89

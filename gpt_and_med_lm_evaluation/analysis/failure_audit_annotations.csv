@@ -1,0 +1,161 @@
+family,id,seed,category,uncertain,formula_underspecified,subcause,justification
+qwen,12:1072,46,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 10-06-2015
+qwen,13:973,44,execution failure,False,False,name error,acute_spinal_cord_injury_causing_paralysis_in_last_month tested in the events block but never assigned
+qwen,15:975,45,execution failure,False,False,name error,inflammatory_bowel_disease tested in the other-history block but never assigned
+qwen,17:997,42,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 11-18-2022
+qwen,20:1000,46,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 07-03-2008
+qwen,3:983,42,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 02/13/2002 with slashes swapped for hyphens
+qwen,5:1065,44,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 08-21-2017
+qwen,7:1067,42,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 06/17/2003 with slashes swapped for hyphens
+qwen,8:1068,46,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 07/14/2017 with slashes swapped for hyphens
+qwen,8:988,44,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 10/23/2006 with slashes swapped for hyphens
+qwen,9:1069,46,execution failure,False,False,date parse,date.fromisoformat given the note's slash-format date 11/18/2009
+qwen,9:989,46,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 01-08-2021
+qwen,pmc-6518441-1:401,42,execution failure,False,False,name error,sex referenced in the hemoglobin branch but never assigned
+qwen,10:710,43,incorrect formula translation,False,False,,"the (heart rate - 60) term rewritten as heart rate / 60 x 1000 - 60000, an invented unit conversion the supplied formula does not contain"
+qwen,18:718,42,incorrect formula translation,False,False,,"the (heart rate - 60) term rewritten as heart rate / 60 - 1, so the correction is 1.75 x 1.9 instead of 1.75 x 115"
+qwen,pmc-3950226-1:868,44,incorrect formula translation,False,False,,"albumin term encoded as 2.5 x abs(albumin - 4), so with albumin 4.5 the correction is added where the supplied formula subtracts it"
+qwen,pmc-4528787-1:341,44,incorrect formula translation,False,False,,"MELD(i) rounded to the tenth but never multiplied by 10, so 1.8 fails the >11 gate and rounds to 2 instead of 18; bilirubin floor also skipped"
+qwen,pmc-4709961-1:614,46,incorrect formula translation,False,False,,female coefficients used but the 10-year risk uses the male baseline 0.9402 instead of the female 0.98767 the supplied formula states
+qwen,16:936,43,invalid code,False,False,no program,the response carried no Python block at all
+qwen,19:939,43,invalid code,False,False,no program,the response carried no Python block at all
+qwen,20:940,43,invalid code,False,False,no program,the response carried no Python block at all
+qwen,3:923,44,invalid code,False,False,no program,the response carried no Python block at all
+qwen,6:926,42,invalid code,False,False,no program,the response carried no Python block at all
+qwen,7:927,45,invalid code,False,False,no program,the response carried no Python block at all
+qwen,8:928,46,invalid code,False,False,truncated fence,"response hit the completion cap mid-statement, so the opening python code fence was never closed and survived extraction; the parser rejects line 1"
+qwen,13:893,42,wrong branch,False,False,,the 10-point female deduction is applied to a male patient; every other item matches gold
+qwen,13:953,45,wrong branch,False,False,,"3-point cardiovascular tier written as norepinephrine > 0.1 instead of <= 0.1, so norepinephrine 0.09 stays on the 2-point tier; the other organs match gold"
+qwen,18:978,44,wrong branch,False,False,,surgery type 'arthroscopic' matches neither named branch and falls to the +5 arthroplasty default; the supplied rule and gold give it +2
+qwen,23:379,44,wrong branch,False,False,,age 62 scored as elderly although the supplied rule and gold use age over 65; every other item matches gold
+qwen,5:945,42,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so dobutamine 2 takes the 2-point tier and the norepinephrine 0.03 tier worth 3 is never reached; the other organs match gold"
+qwen,7:947,45,wrong branch,False,False,,norepinephrine <= 0.1 folded into the 2-point cardiovascular tier instead of the 3-point tier the supplied table and gold use; the other organs match gold
+qwen,pmc-2771150-1:513,42,wrong branch,False,False,,elderly branch collapses both sexes to 0.5; the supplied table and gold give an elderly woman 0.45
+qwen,pmc-3318870-1:51,46,wrong branch,False,False,,age 63 placed in the 65 to 74 band and given its point; every other item matches gold
+qwen,pmc-5810438-1:268,44,wrong branch,False,False,,risk factors hard-coded as 1 for hypertension alone; known atherosclerotic disease should trigger the 2-point branch the supplied rule and gold apply
+qwen,12:1092,45,wrong variables or units,False,False,,"the note's US-format dates 05/11/2010 and 01/04/2011 read day-first, so the interval runs 5 Nov to 1 Apr instead of 11 May to 4 Jan"
+qwen,17:917,44,wrong branch,False,False,,"program comment records eye opening to verbal command from the note, then assigns 2 (to pain) instead of the supplied table's 3 (to voice); verbal and motor match gold"
+qwen,19:899,44,wrong variables or units,False,False,,"temperature 98.6 F compared against the Celsius thresholds and given +15; the female deduction is also applied twice, net +5 over gold"
+qwen,2:1042,42,wrong variables or units,False,False,,"hydromorphone 20 mg three times daily entered as hydrocodone with factor 1 instead of 5, and the fentanyl dose divided by 1000 before its factor"
+qwen,2:567,45,wrong variables or units,False,False,,formula encoded correctly; urine creatinine in mg/dL multiplied by an invented 0.0185 to mEq/L while plasma creatinine stays in mg/dL
+qwen,2:882,42,wrong variables or units,False,False,,"temperature 100.1 F compared against the Celsius thresholds and given +15; the female deduction is also applied twice, net +5 over gold"
+qwen,6:1026,44,wrong variables or units,False,False,,formula encoded correctly; height 78 in divided by 100 as if centimetres instead of multiplied by 0.0254
+qwen,8:888,46,wrong variables or units,False,False,,"Fahrenheit conversion written as 102.4 - 32 * 5/9, which leaves 84.6 and trips the >39.9 C item for +15; every other item matches gold"
+qwen,9:889,43,wrong variables or units,False,False,,"temperature 99.5 F compared against the Celsius thresholds and given +15; the female deduction is also applied to a male patient, net +5 over gold"
+qwen,pmc-4359532-1:3,42,wrong variables or units,False,False,,"formula and BMI branches encoded correctly; height 1.6 m turned into inches as 1.6 x 39.37 / 60, so IBW and the adjusted weight go negative"
+qwen,pmc-4359532-1:3,44,wrong variables or units,False,False,,"creatinine 85 umol/L used as if mg/dL and height 1.6 m multiplied by 0.0254 as if inches, so IBW and the adjusted weight go negative"
+qwen,pmc-4541682-1:385,43,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L multiplied by an invented 0.6 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-4541682-1:385,45,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L multiplied by an invented 0.6 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-4541682-1:385,46,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L multiplied by an invented 0.6 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-4663776-1:434,44,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L doubled to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-4663776-1:434,46,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L doubled to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-5051225-1:117,42,wrong variables or units,False,False,,"formula encoded correctly; calcium in mmol/L converted to mg/dL by multiplying by 10, gold uses the molar mass factor 4.008"
+qwen,pmc-5051225-1:117,44,wrong variables or units,False,False,,calcium 2.6 mmol/L multiplied by 10 instead of 4.008 to reach mg/dL
+qwen,pmc-5066381-2:290,43,wrong variables or units,False,False,,"platelet count converted with the wrong power of ten, so the index is off by orders of magnitude"
+qwen,pmc-5224414-1:388,45,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L divided by 1000 and multiplied by 23 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-5754342-1:553,46,wrong variables or units,False,False,,BUN converted with 0.0357 mmol/L per mg/dL instead of 0.357
+qwen,pmc-5842090-1:297,44,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^6 instead of 10^3 to reach 10^9/L
+qwen,pmc-6031073-1:872,42,wrong variables or units,False,False,,"formula encoded correctly; chloride in mmol/L multiplied by an invented 0.61 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-6031073-1:872,44,wrong variables or units,False,False,,"formula encoded correctly; chloride in mmol/L multiplied by an invented 0.61 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-6079552-1:478,45,wrong variables or units,False,False,,"age band and weights encoded correctly; diabetes recorded as none or diet-controlled is entered as uncomplicated diabetes, the one-point excess"
+qwen,pmc-6096929-1:400,42,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L multiplied by an invented 0.6 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-6311974-1:382,43,wrong variables or units,False,False,,"formula encoded correctly; sodium in mmol/L multiplied by an invented 0.6 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-6363666-1:831,42,wrong variables or units,False,False,,bicarbonate multiplied by 2 on an invented mmol/L to mEq/L conversion
+qwen,pmc-6363666-1:831,44,wrong variables or units,False,False,,"formula encoded correctly; bicarbonate in mmol/L doubled to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-6385391-1:828,43,wrong variables or units,False,False,,"formula encoded correctly; chloride in mmol/L multiplied by an invented 0.6 to reach mEq/L, where the valence of 1 makes the two units equal"
+qwen,pmc-6467431-1:863,45,wrong variables or units,False,False,,"formula encoded correctly; chloride multiplied by an invented 0.6 and bicarbonate by 0.024 on the way from mmol/L to mEq/L, where the two units are equal"
+qwen,pmc-6925761-1:281,43,wrong variables or units,False,False,,"platelet count converted with the wrong power of ten, so the index is off by orders of magnitude"
+qwen,pmc-7362490-1:307,44,wrong variables or units,False,False,,"exudate on tonsils assumed present although the note does not mention it; gold treats it as absent, the other items match"
+qwen,pmc-7535632-1:118,42,wrong variables or units,False,False,,calcium 2.24 mmol/L multiplied by 10 instead of 4.008 to reach mg/dL
+qwen,pmc-7535632-1:118,44,wrong variables or units,False,False,,"formula encoded correctly; calcium in mmol/L converted to mg/dL by multiplying by 10, gold uses the molar mass factor 4.008"
+qwen,pmc-7544303-1:425,43,wrong variables or units,False,False,,"formula encoded correctly; BUN in mmol/L multiplied by 28.01 instead of 2.802 for mg/dL, and glucose in mmol/L used as if mg/dL"
+qwen,pmc-7571607-1:551,46,wrong variables or units,False,False,,"BUN converted with 0.028076 instead of 0.357, so a BUN of 78 mg/dL scores nothing"
+qwen,pmc-8212850-1:296,44,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^6 instead of 10^3 to reach 10^9/L
+qwen,pmc-8236776-1:550,42,wrong variables or units,False,False,,BUN converted with 0.0357 mmol/L per mg/dL instead of 0.357
+qwen,pmc-8340372-1:830,45,wrong variables or units,False,False,,"formula encoded correctly; sodium, chloride and bicarbonate in mmol/L each multiplied by an invented 0.6 to reach mEq/L"
+qwen,pmc-8383533-4:291,46,wrong variables or units,False,False,,"platelet count converted with the wrong power of ten, so the index is off by orders of magnitude"
+qwen,pmc-8474094-1:16,42,wrong variables or units,False,False,,"BMI branches encoded correctly; IBW computed from height 160 cm as if inches, so IBW is 280 kg and the min picks actual weight where gold uses IBW 56.9 kg"
+qwen,pmc-8677960-1:860,43,wrong variables or units,False,False,,formula encoded correctly; albumin 10 g/L divided by 100 instead of 10 to reach g/dL
+qwen,pmc-8708478-1:479,42,wrong variables or units,False,False,,"age hard-coded as 55 although the extracted entities give 63, so the age block gives 1 instead of 2; the comorbidity items match gold"
+qwen,trec-cds-2014-1:267,43,wrong variables or units,False,False,,ECG hard-coded as non-specific changes (+1) although the extracted entities and gold record it as normal; the other items match
+qwen,usmle-8066:306,43,wrong variables or units,False,False,,"exudate on tonsils assumed present although the note does not mention it; gold treats it as absent, the other items match"
+qwen32b,12:1092,45,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 01-04-2011
+qwen32b,12:1092,46,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 01-04-2011
+qwen32b,14:1094,43,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 04/07/2022
+qwen32b,15:935,44,execution failure,False,False,name error,"glasgow_coma_scale_points misspelled as glglasgow_coma_scale_points in the sum, so the name is never defined"
+qwen32b,15:935,45,execution failure,False,False,name error,"glasgow_coma_scale_points misspelled as glglasgow_coma_scale_points in the sum, so the name is never defined"
+qwen32b,20:960,46,execution failure,False,False,name error,Hypotension tested in the cardiovascular block but never assigned
+qwen32b,8:1068,43,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 07-14-2017
+qwen32b,8:1068,46,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 07-14-2017
+qwen32b,9:1089,43,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 09-10-2024
+qwen32b,9:1089,44,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 09-10-2024
+qwen32b,9:1089,45,execution failure,False,False,date parse,date.fromisoformat given the note's US-format date 09-10-2024
+qwen32b,pmc-4531576-1:507,44,execution failure,False,False,name error,"age, sex, weight and Sodium referenced as if the entity dict were in scope but never assigned"
+qwen32b,pmc-4531576-1:507,46,execution failure,False,False,name error,"age, sex, weight and Sodium referenced as if the entity dict were in scope but never assigned"
+qwen32b,pmc-8020123-1:480,44,execution failure,False,False,name error,"diabetes_with_end_organ_damage misspelled with a double underscore in the sum, so the name is never defined"
+qwen32b,pmc-8020123-1:480,45,execution failure,False,False,name error,"diabetes_with_end_organ_damage misspelled with a double underscore in the sum, so the name is never defined"
+qwen32b,11:356,42,incorrect formula translation,False,False,,"the x10 scaling of MELD(i) is applied only to the gate test; the sodium equation and the returned value use the unscaled 2.33, giving 7 instead of 25"
+qwen32b,pmc-3701851-1:344,46,incorrect formula translation,False,False,,the x10 scaling of MELD(i) is applied only to the gate test; the returned value is the unscaled 2.29 rounded to 2 instead of 23
+qwen32b,pmc-3741440-1:343,43,incorrect formula translation,False,False,,"MELD(i) rounded to the tenth but never multiplied by 10, so 2.6 fails the >11 gate and is returned as 3 instead of 26"
+qwen32b,pmc-4528787-1:341,44,incorrect formula translation,False,False,,the x10 scaling of MELD(i) is applied only to the gate test; the returned value is the unscaled 1.83 rounded to 2 instead of 18
+qwen32b,1:941,42,invalid code,False,False,invalid python,"the else branch of the cardiovascular block holds only a comment, so the parser rejects the empty block at line 62"
+qwen32b,1:941,43,invalid code,False,False,invalid python,"the else branch of the cardiovascular block holds only a comment, so the parser rejects the empty block at line 62"
+qwen32b,1:941,44,invalid code,False,False,invalid python,"the else branch of the cardiovascular block holds only a comment, so the parser rejects the empty block at line 62"
+qwen32b,1:941,45,invalid code,False,False,invalid python,"the else branch of the cardiovascular block holds only a comment, so the parser rejects the empty block at line 62"
+qwen32b,1:941,46,invalid code,False,False,invalid python,"the else branch of the cardiovascular block holds only a comment, so the parser rejects the empty block at line 62"
+qwen32b,10:950,42,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so MAP 47 takes the 1-point tier and the norepinephrine 0.07 tier worth 3 is never reached; the other organs match gold"
+qwen32b,12:932,44,wrong branch,False,False,,"age 63 given the 65 to 74 band's 5 points instead of 3, the two-point excess; every other item matches gold"
+qwen32b,13:953,45,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so MAP 62 takes the 1-point tier and the norepinephrine 0.09 tier worth 3 is never reached; the other organs match gold"
+qwen32b,14:954,44,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so dopamine 2.3 takes the 2-point tier and the norepinephrine 0.1 tier worth 3 is never reached; the other organs match gold"
+qwen32b,15:955,44,wrong branch,False,False,,"cardiovascular block returns 1 for any hypotension before testing norepinephrine 0.11, which the supplied table and gold score 4; the other organs match gold"
+qwen32b,16:936,43,wrong branch,False,False,,respiratory rate 29 placed in the 12 to <25 band for 0 where the supplied table and gold give 25 to <35 one point; every other item matches gold
+qwen32b,17:937,42,wrong branch,False,False,,creatinine 1.6 mg/dL with acute renal failure given the 2.0 to <3.5 band's 6 points instead of 4; every other item matches gold
+qwen32b,19:939,43,wrong branch,False,False,,"age 61 given the 65 to 74 band's 5 points instead of 3, the two-point excess; every other item matches gold"
+qwen32b,20:940,43,wrong branch,False,False,,"respiratory rate 31 given 3 points instead of 1 and potassium 3.3 given 0 instead of 1; net one point over gold, every other item matches"
+qwen32b,3:923,44,wrong branch,False,False,,white cell count 12.5 x10^3/mm3 given 2 points where the 3 to <15 band and gold give 0; every other item matches gold
+qwen32b,3:923,46,wrong branch,False,False,,white cell count 12.5 x10^3/mm3 given 2 points where the 3 to <15 band and gold give 0; every other item matches gold
+qwen32b,4:944,44,wrong branch,False,False,,"dopamine <= 5 tier given 1 point instead of 2 and tested before the norepinephrine 0.02 tier worth 3, which is never reached; the other organs match gold"
+qwen32b,5:945,42,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so MAP 63 takes the 1-point tier and the norepinephrine 0.03 tier worth 3 is never reached; the other organs match gold"
+qwen32b,5:945,45,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so MAP 63 takes the 1-point tier and the norepinephrine 0.03 tier worth 3 is never reached; the other organs match gold"
+qwen32b,6:926,42,wrong branch,False,False,,A-a gradient 180 with FiO2 55% given the 200 to 349 band's 2 points where the supplied table and gold give 0; every other item matches gold
+qwen32b,7:927,45,wrong branch,False,False,,"creatinine 1.7 mg/dL with acute renal failure given 6 points instead of 4, and white cells 10.1 x10^3 given 1 instead of 0; the rest matches gold"
+qwen32b,7:947,45,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so MAP 60 takes the 1-point tier and the norepinephrine 0.04 tier worth 3 is never reached; the other organs match gold"
+qwen32b,7:947,46,wrong branch,False,False,,"cardiovascular tiers tested lowest first, so MAP 60 takes the 1-point tier and the norepinephrine 0.04 tier worth 3 is never reached; the other organs match gold"
+qwen32b,9:929,43,wrong branch,False,False,,creatinine 1.9 mg/dL with acute renal failure given the 2.0 to <3.5 band's 6 points instead of 4; every other item matches gold
+qwen32b,pmc-3304613-1:211,46,wrong branch,False,False,,"encephalopathy value 'No Encephalopathy' compared against the literal 'none', so the chain falls through to 3 points instead of 1"
+qwen32b,pmc-4157480-1:56,46,wrong branch,False,False,,age 62 placed in the 65 to 74 band and given its point; every other item matches gold
+qwen32b,pmc-5810438-1:268,44,wrong branch,False,False,,known atherosclerotic disease counted as one factor among two instead of triggering the 2-point branch the supplied rule and gold apply
+qwen32b,pmc-7678762-1:205,43,wrong branch,False,False,,albumin of exactly 2.8 scored 3 by a <= test; gold puts 2.8 in the 2.8 to 3.5 band worth 2
+qwen32b,pmc-7678762-1:205,44,wrong branch,False,False,,"albumin exactly 2.8 g/dL scored 3 by an albumin <= 2.8 test; the supplied bands put 2.8 in the 2-point range, as gold does"
+qwen32b,10:230,45,wrong variables or units,False,False,,"calf swelling set true from a 1.3 cm difference the note reports (38.5 vs 37.2 cm); gold scores the >3 cm item absent, the other items match"
+qwen32b,19:899,44,wrong variables or units,False,False,,temperature 98.6 F compared against the Celsius thresholds and given +15; every other item matches gold
+qwen32b,7:369,45,wrong variables or units,False,False,,"prior major bleeding set true from an epistaxis episode in the note; the extracted entities and gold score it absent, the one-point excess"
+qwen32b,9:889,43,wrong variables or units,False,False,,temperature 99.5 F compared against the Celsius thresholds and given +15; every other item matches gold
+qwen32b,pmc-4327960-1:310,45,wrong variables or units,False,True,,cough item scored 0 because the note does not mention cough; gold treats unmentioned cough as absent and adds the point
+qwen32b,pmc-4606587-1:250,44,wrong variables or units,False,False,,"five of the six RCRI criteria declared missing and dropped, and creatinine 25 mg/dL divided by 1000"
+qwen32b,pmc-5051225-2:114,42,wrong variables or units,False,False,,"formula encoded correctly; calcium in mmol/L converted to mg/dL by multiplying by 40, gold uses the molar mass factor 4.008"
+qwen32b,pmc-5051225-2:114,43,wrong variables or units,False,False,,"formula encoded correctly; calcium in mmol/L converted to mg/dL by multiplying by 40, gold uses the molar mass factor 4.008"
+qwen32b,pmc-5051225-2:114,44,wrong variables or units,False,False,,"formula encoded correctly; calcium in mmol/L converted to mg/dL by multiplying by 40, gold uses the molar mass factor 4.008"
+qwen32b,pmc-5051225-2:114,45,wrong variables or units,False,False,,"formula encoded correctly; calcium in mmol/L converted to mg/dL by multiplying by 40, gold uses the molar mass factor 4.008"
+qwen32b,pmc-5051225-2:114,46,wrong variables or units,False,False,,"formula encoded correctly; calcium in mmol/L converted to mg/dL by multiplying by 40, gold uses the molar mass factor 4.008"
+qwen32b,pmc-5066381-2:290,43,wrong variables or units,False,False,,"platelet count converted with the wrong power of ten, so the index is off by orders of magnitude"
+qwen32b,pmc-5842090-1:297,42,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^9 instead of 10^3 to reach 10^9/L
+qwen32b,pmc-5842090-1:297,44,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^9 instead of 10^3 to reach 10^9/L
+qwen32b,pmc-6079552-1:478,45,wrong variables or units,False,False,,"age band and weights encoded correctly; diabetes recorded as none or diet-controlled is entered as uncomplicated diabetes, the one-point excess"
+qwen32b,pmc-6925761-1:281,43,wrong variables or units,False,False,,"platelet count converted with the wrong power of ten, so the index is off by orders of magnitude"
+qwen32b,pmc-6940333-1:292,45,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^6 instead of 10^3 to reach 10^9/L
+qwen32b,pmc-7524929-1:282,43,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^5 instead of 10^3 to reach 10^9/L
+qwen32b,pmc-8240763-1:299,46,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^5 instead of 10^3 to reach 10^9/L
+qwen32b,pmc-8252205-1:406,43,wrong variables or units,False,False,,hepatic disease set true although the extracted entities and gold record it as absent; that item is exactly the two-point excess
+qwen32b,pmc-8309678-1:298,44,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^5 instead of 10^3 to reach 10^9/L
+qwen32b,pmc-8383533-4:291,42,wrong variables or units,False,False,,formula encoded correctly; platelets per uL divided by 10^5 instead of 10^3 to reach 10^9/L
+qwen32b,pmc-8383533-4:291,46,wrong variables or units,False,False,,"platelet count converted with the wrong power of ten, so the index is off by orders of magnitude"
+qwen32b,pmc-8628097-1:483,42,wrong variables or units,False,True,,no-cough item scored 0 because the note does not mention cough; gold treats unmentioned cough as absent and adds the point
+qwen32b,pmc-8628097-1:483,45,wrong variables or units,False,True,,no-cough item scored 0 because the note does not mention cough; gold treats unmentioned cough as absent and adds the point
+qwen32b,pmc-8708478-1:479,42,wrong variables or units,False,False,,"age hard-coded as 55 although the extracted entities give 63, so the age block gives 1 instead of 2; the comorbidity items match gold"
+qwen32b,usmle-1375:493,44,wrong variables or units,False,True,,no-cough item left out because the note does not mention cough; gold treats unmentioned cough as absent and adds the point
+qwen32b,usmle-414:498,43,wrong variables or units,False,False,,fever in the past 24 h set true from a temperature of 37.7 C that the note does not call a fever; gold scores it absent
+qwen32b,usmle-4327:316,43,wrong variables or units,False,True,,cough item scored 0 because the note does not mention cough; gold treats unmentioned cough as absent and adds the point
+qwen32b,usmle-6356:308,46,wrong variables or units,False,False,,"tonsillar exudate or swelling inferred present from erythematous oropharynx although the note mentions neither; cough (assumed absent, +1), age, fever and nodes match gold"
+qwen32b,usmle-8066:306,43,wrong variables or units,False,True,,cough item scored 0 because the note does not mention cough; gold treats unmentioned cough as absent and adds the point
+qwen32b,usmle-8066:306,46,wrong variables or units,False,True,,cough item scored 0 because the note does not mention cough; gold treats unmentioned cough as absent and adds the point

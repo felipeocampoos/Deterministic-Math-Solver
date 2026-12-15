@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-10-21T07:04:55.075273",
+  "n_cases": 783,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "method": "medcalc_tool_program_solve",
+  "metrics": {
+    "accuracy": 0.6130268199233716,
+    "numeric_parse_rate": 0.9361430395913155,
+    "blank_prediction_rate": 0.06385696040868455,
+    "accuracy_by_output_type": {
+      "decimal": 0.6666666666666666,
+      "integer": 0.5606060606060606
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 733,
+      "numeric_parse_failed": 50
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 253,
+      "numeric_parse_failed": 50
+    },
+    "selection_source_counts": {
+      "tool_computed": 733,
+      "tool_abstained": 50
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 351.0178799489144,
+    "average_completion_token_proxy": 151.86334610472542,
+    "tool_computed_rate": 0.9361430395913155,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "tool_abstained": 0.0,
+      "tool_computed": 0.654843110504775
+    },
+    "accuracy_by_category": {
+      "\u4e00\u822c\u901a\u7528": 0.8347826086956521,
+      "\u5185\u5206\u6ccc\u75c5\u5b66": 0.4857142857142857,
+      "\u547c\u5438\u75c5\u5b66": 0.7333333333333333,
+      "\u5fc3\u8840\u7ba1\u75c5\u5b66": 0.639344262295082,
+      "\u6025\u5371\u91cd\u75c7": 0.32894736842105265,
+      "\u611f\u67d3\u75c5\u5b66": 0.675,
+      "\u6d88\u5316\u75c5\u5b66": 0.6888888888888889,
+      "\u795e\u7ecf\u75c5\u5b66": 0.0,
+      "\u80be\u810f\u75c5\u5b66": 0.41509433962264153,
+      "\u9ebb\u9189\u5b66": 0.0
+    },
+    "accuracy_by_note_type": {
+      "CMedCalc-Bench equation (real Chinese record)": 0.6666666666666666,
+      "CMedCalc-Bench score (real Chinese record)": 0.5606060606060606
+    },
+    "accuracy_by_calculator": {
+      "Bazett\u516c\u5f0f\uff08\u6821\u6b63QT\u95f4\u671f\u516c\u5f0f\uff09": 0.0,
+      "Bedside Schwartz\u516c\u5f0f\uff08\u513f\u7ae5\u80be\u5c0f\u7403\u6ee4\u8fc7\u7387\u4f30\u7b97\uff09": 1.0,
+      "CKD-EPI\u80be\u5c0f\u7403\u6ee4\u8fc7\u7387\u4f30\u7b97\u516c\u5f0f": 0.8421052631578947,
+      "Durate\u516c\u5f0f\uff08\u5185\u751f\u808c\u9150\u6e05\u9664\u7387\u516c\u5f0f\uff09": 0.18181818181818182,
+      "Glasgow\u660f\u8ff7\u8bc4\u5206": 0.6875,
+      "Harris-Benedict\u516c\u5f0f\uff08\u57fa\u7840\u80fd\u8017\u516c\u5f0fBEE\uff09": 1.0,
+      "MDRD\u7b80\u5316\u516c\u5f0f\uff08\u80be\u5c0f\u7403\u6ee4\u8fc7\u7387\u7b80\u5316\u516c\u5f0f\uff09\u5e38\u7528\u5355\u4f4d": 0.05555555555555555,
+      "MDRD\u808c\u9150\u6e05\u9664\u7387\u8ba1\u7b97\u516c\u5f0f": 0.3333333333333333,
+      "TIMI\u98ce\u9669\u6307\u6570": 1.0,
+      "\u0394\u8109\u538b": 1.0,
+      "\u4e3b\u8981\u5fc3\u810f\u4e8b\u4ef6HEART\u8bc4\u5206": 0.6,
+      "\u4e8c\u6c27\u5316\u78b3\u603b\u91cf(TCO\u2082)": 1.0,
+      "\u4f53\u8868\u9762\u79ef\u8ba1\u7b97\u5668": 1.0,
+      "\u4f53\u91cd\u6307\u6570(BMI)": 1.0,
+      "\u4fee\u8ba2\u7248\u5fc3\u810f\u98ce\u9669\u6307\u6570\uff08\u672f\u524d\u98ce\u9669\u8bc4\u4f30\uff09": 0.95,
+      "\u5168\u8eab\u708e\u75c7\u53cd\u5e94\u7efc\u5408\u5f81\uff08SIRS\uff09\u8bca\u65ad\u6807\u51c6": 0.6,
+      "\u51dd\u8840\u9176\u539f\u65f6\u95f4-\u80c6\u7ea2\u7d20\u5224\u522b\u51fd\u6570(Maddrey\u5224\u522b\u51fd\u6570\uff0cMDF)": 0.2,
+      "\u52a8\u8109\u8840\u6c27\u5206\u538b\u9884\u6d4b\u503c\uff08\u6839\u636e\u5e74\u9f84\u3001\u4f53\u4f4d\u4f30\u7b97\uff09": 1.0,
+      "\u5417\u5561\u6beb\u514b\u5f53\u91cf\u8ba1\u7b97\u5668": 0.0,
+      "\u55dc\u4e2d\u6027\u7c92\u7ec6\u80de\u7edd\u5bf9\u503c": 1.0,
+      "\u5927\u51fa\u8840\u98ce\u9669HAS-BLED\u8bc4\u5206": 0.65,
+      "\u5b9e\u9645\u78b3\u9178\u6c22\u76d0\uff08AB\uff09": 1.0,
+      "\u5e73\u5747\u52a8\u8109\u538b": 0.6,
+      "\u5e8f\u8d2f\u5668\u5b98\u8870\u7aed\u8bc4\u4f30\uff08SOFA\uff09\u8bc4\u5206": 0.1,
+      "\u5f17\u660e\u7ff0\u51a0\u5fc3\u75c5\u98ce\u9669\u8bc4\u5206": 0.0,
+      "\u6025\u6027\u751f\u7406\u4e0e\u6162\u6027\u5065\u5eb7\u8bc4\u5206II\uff08APACHE II\uff09": 0.0,
+      "\u623f\u98a4\u5352\u4e2d\u98ce\u9669CHA2DS2-VASc\u8bc4\u5206": 0.7,
+      "\u67e5\u5c14\u68ee\u5408\u5e76\u75c7\u6307\u6570\uff08CCI\uff09": 0.3,
+      "\u6807\u51c6\u78b3\u9178\u6c22\u76d0\uff08SB\uff09": 1.0,
+      "\u683c\u62c9\u65af\u54e5-\u5e03\u62c9\u5947\u798f\u5fb7\u51fa\u8840\u8bc4\u5206\uff08GBS\uff09": 0.9,
+      "\u6c27\u5408\u6307\u6570": 0.9,
+      "\u6df1\u9759\u8109\u8840\u6813Wells\u8bc4\u5206": 0.8,
+      "\u7528\u529b\u547c\u5438\u4e00\u79d2\u7387": 1.0,
+      "\u767d\u86cb\u767d/\u7403\u86cb\u767d\u6bd4\u503c\uff08\u767d\u7403\u6bd4\uff09": 0.9333333333333333,
+      "\u78b3\u9178\u6c22\u76d0": 0.75,
+      "\u793e\u533a\u83b7\u5f97\u6027\u80ba\u708e\u4e25\u91cd\u7a0b\u5ea6\u6307\u6570\uff08PSI\uff09\u8bc4\u5206": 0.4,
+      "\u7cd6\u76ae\u8d28\u6fc0\u7d20\u7b49\u6548\u5242\u91cf\u6362\u7b97": 0.1,
+      "\u7ef4\u6301\u6db2\u4f53\u91cf\u8ba1\u7b97": 0.8888888888888888,
+      "\u7f8e\u56fd\u56fd\u7acb\u536b\u751f\u7814\u7a76\u9662\u5352\u4e2d\u91cf\u8868(NIHSS)": 0.0,
+      "\u808c\u9150\u6e05\u9664\u7387\uff08Cockcroft-Gault\u516c\u5f0f\uff09": 0.7222222222222222,
+      "\u809d\u786c\u5316Child-Pugh\u5206\u7ea7\u8bc4\u5206": 0.6,
+      "\u80ba\u6813\u585ePERC\u6392\u9664\u6807\u51c6": 0.95,
+      "\u80ba\u6813\u585eWells\u8bc4\u5206": 0.75,
+      "\u80ba\u708e\u4e25\u91cd\u7a0b\u5ea6CURB-65\u8bc4\u5206": 0.75,
+      "\u80be\u5c0f\u7403\u6ee4\u8fc7\u7387Cockroft-Gault\u516c\u5f0f\uff08\u7537\u6027\uff09": 0.0,
+      "\u81ea\u7531\u6c34\u7f3a\u5931\u91cf\u8ba1\u7b97": 0.15,
+      "\u8840\u6d46\u6e17\u900f\u538b": 0.6,
+      "\u94a0\u6392\u6cc4\u5206\u6570\uff08FENa\uff09": 0.8,
+      "\u94fe\u7403\u83cc\u54bd\u708eCentor\u8bc4\u5206\uff08\u6539\u826f\u7248/McIsaac\u6807\u51c6\uff09": 0.7,
+      "\u94fe\u7403\u83cc\u54bd\u708eFeverPAIN\u8bc4\u5206": 0.65,
+      "\u9634\u79bb\u5b50\u95f4\u9699": 1.0,
+      "\u9759\u8109\u8840\u6813\u6813\u585eCaprini\u98ce\u9669\u8bc4\u4f30\u91cf\u8868\uff082005\u7248\uff09": 0.15
+    }
+  },
+  "runtime_seconds": 2851.8766379356384
+}

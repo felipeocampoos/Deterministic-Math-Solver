@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-09-02T05:05:13.700219",
+  "n_cases": 440,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2.5-32B-Instruct-AWQ",
+  "method": "medcalc_tool_extract_solve",
+  "metrics": {
+    "accuracy": 0.975,
+    "numeric_parse_rate": 0.9763157894736842,
+    "accuracy_by_output_type": {
+      "date": 1.0,
+      "decimal": 0.9710526315789474
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 371,
+      "date_exact": 60,
+      "numeric_parse_failed": 9
+    },
+    "failure_reason_counts": {
+      "numeric_parse_failed": 9,
+      "outside_tolerance": 2
+    },
+    "selection_source_counts": {
+      "tool_computed": 431,
+      "tool_abstained": 9
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 514.1454545454545,
+    "average_completion_token_proxy": 52.275,
+    "tool_computed_rate": 0.9795454545454545,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "tool_abstained": 0.0,
+      "tool_computed": 0.9953596287703016
+    },
+    "accuracy_by_category": {
+      "date": 1.0,
+      "lab test": 0.9541666666666667,
+      "physical": 1.0
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.9614035087719298,
+      "Synthetic": 1.0,
+      "Template": 1.0
+    },
+    "accuracy_by_calculator": {
+      "Albumin Corrected Anion Gap": 0.95,
+      "Albumin Corrected Delta Gap": 1.0,
+      "Albumin Corrected Delta Ratio": 0.95,
+      "Anion Gap": 1.0,
+      "Body Mass Index (BMI)": 1.0,
+      "Body Surface Area Calculator": 1.0,
+      "Calcium Correction for Hypoalbuminemia": 1.0,
+      "Creatinine Clearance (Cockcroft-Gault Equation)": 0.85,
+      "Delta Gap": 0.8,
+      "Delta Ratio": 1.0,
+      "Estimated Date of Conception": 1.0,
+      "Estimated Due Date": 1.0,
+      "Estimated Gestational Age": 1.0,
+      "Fractional Excretion of Sodium (FENa)": 1.0,
+      "Free Water Deficit": 0.95,
+      "Mean Arterial Pressure (MAP)": 1.0,
+      "QTc Bazett Calculator": 1.0,
+      "QTc Framingham Calculator": 1.0,
+      "QTc Fridericia Calculator": 1.0,
+      "QTc Hodges Calculator": 1.0,
+      "Serum Osmolality": 0.95,
+      "Sodium Correction for Hyperglycemia": 1.0
+    }
+  },
+  "runtime_seconds": 3077.7270550727844
+}

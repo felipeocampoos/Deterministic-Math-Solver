@@ -1,0 +1,5 @@
+mode,n_cases,prompt_hash_equal_to_correct,calculators_left_unchanged,cases_with_text_changed_outside_the_block,cases_with_wrong_block
+sibling_wrong,1100,0,,0,0
+unrelated_fluent,1100,0,,0,0
+name_obfuscated,1100,20,Steroid Conversion Calculator,0,0
+shuffled_tokens,1100,0,,0,0

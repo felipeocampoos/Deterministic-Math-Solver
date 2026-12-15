@@ -1,0 +1,36 @@
+family,id,seed,calculator_name,committed_status,committed_answer,replay_status,replay_answer,gold_answer,committed_correct,replay_correct
+qwen,pmc-5458001-1:823,42,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen,pmc-8531789-1:501,42,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen,pmc-8531789-1:501,44,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen,pmc-5458001-1:823,44,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen,pmc-5458001-1:823,43,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen,pmc-8531789-1:501,43,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen,pmc-5458001-1:823,45,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen,pmc-8531789-1:501,45,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen,pmc-5458001-1:823,46,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen,pmc-8531789-1:501,46,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen32b,pmc-5458001-1:823,42,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen32b,pmc-8531789-1:501,42,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen32b,pmc-8531789-1:501,44,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen32b,pmc-5458001-1:823,44,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen32b,pmc-5458001-1:823,43,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen32b,pmc-8531789-1:501,43,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen32b,pmc-5458001-1:823,45,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen32b,pmc-8531789-1:501,45,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+qwen32b,pmc-5458001-1:823,46,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+qwen32b,pmc-8531789-1:501,46,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+mistral,pmc-5458001-1:823,42,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+mistral,pmc-4359532-1:3,42,Creatinine Clearance (Cockcroft-Gault Equation),computed,0.65,computed,57.68,57.68059,False,True
+mistral,pmc-5458001-1:823,43,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+mistral,pmc-4359532-1:3,43,Creatinine Clearance (Cockcroft-Gault Equation),computed,0.65,computed,57.68,57.68059,False,True
+mistral,pmc-5458001-1:823,44,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+mistral,pmc-4359532-1:3,44,Creatinine Clearance (Cockcroft-Gault Equation),computed,0.65,computed,57.68,57.68059,False,True
+mistral,pmc-5458001-1:823,45,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+mistral,pmc-4359532-1:3,45,Creatinine Clearance (Cockcroft-Gault Equation),computed,0.65,computed,57.68,57.68059,False,True
+mistral,pmc-4359532-1:3,46,Creatinine Clearance (Cockcroft-Gault Equation),computed,0.65,computed,57.68,57.68059,False,True
+mistral,pmc-5458001-1:823,46,Albumin Corrected Anion Gap,computed,-48,computed,15,15.0,False,True
+phi35,pmc-8531789-1:501,42,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+phi35,pmc-8531789-1:501,43,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+phi35,pmc-8531789-1:501,44,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+phi35,pmc-8531789-1:501,45,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True
+phi35,pmc-8531789-1:501,46,Free Water Deficit,computed,-1.83,computed,-0.83,-0.82813,False,True

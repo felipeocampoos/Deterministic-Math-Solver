@@ -1,0 +1,197 @@
+family,arm,calculator,stale_pairs,denom_pairs,denom_cases,stale_cases,n_calc,rate,cluster95,upper,upper_method
+qwen,A1,APACHE II Score,0,2,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+qwen,A1,Adjusted Body Weight,3,17,10,3,1,17.65,"[17.65, 17.65]",17.65,cluster bootstrap
+qwen,A1,Albumin Corrected Anion Gap,1,13,4,1,1,7.69,"[7.69, 7.69]",7.69,cluster bootstrap
+qwen,A1,Albumin Corrected Delta Gap,0,0,0,0,0,,,,no denominator
+qwen,A1,Albumin Corrected Delta Ratio,0,0,0,0,0,,,,no denominator
+qwen,A1,Anion Gap,0,14,3,0,1,0.0,"[0.00, 0.00]",70.76,CP on distinct cases
+qwen,A1,Body Mass Index (BMI),0,80,16,0,1,0.0,"[0.00, 0.00]",20.59,CP on distinct cases
+qwen,A1,Body Surface Area Calculator,0,69,14,0,1,0.0,"[0.00, 0.00]",23.16,CP on distinct cases
+qwen,A1,CKD-EPI Equations for Glomerular Filtration Rate,0,0,0,0,0,,,,no denominator
+qwen,A1,Child-Pugh Score for Cirrhosis Mortality,1,4,4,1,1,25.0,"[25.00, 25.00]",25.0,cluster bootstrap
+qwen,A1,Creatinine Clearance (Cockcroft-Gault Equation),0,3,3,0,1,0.0,"[0.00, 0.00]",70.76,CP on distinct cases
+qwen,A1,Delta Gap,0,3,3,0,1,0.0,"[0.00, 0.00]",70.76,CP on distinct cases
+qwen,A1,Delta Ratio,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+qwen,A1,Estimated Due Date,1,3,1,1,1,33.33,"[33.33, 33.33]",33.33,cluster bootstrap
+qwen,A1,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,0,0,0,0,0,,,,no denominator
+qwen,A1,Fractional Excretion of Sodium (FENa),0,0,0,0,0,,,,no denominator
+qwen,A1,Framingham Risk Score for Hard Coronary Heart Disease,0,0,0,0,0,,,,no denominator
+qwen,A1,Free Water Deficit,0,0,0,0,0,,,,no denominator
+qwen,A1,Ideal Body Weight,2,15,9,2,1,13.33,"[13.33, 13.33]",13.33,cluster bootstrap
+qwen,A1,LDL Calculated,0,10,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+qwen,A1,MDRD GFR Equation,0,0,0,0,0,,,,no denominator
+qwen,A1,Maintenance Fluids Calculations,0,6,4,0,1,0.0,"[0.00, 0.00]",60.24,CP on distinct cases
+qwen,A1,Mean Arterial Pressure (MAP),0,69,15,0,1,0.0,"[0.00, 0.00]",21.8,CP on distinct cases
+qwen,A1,Morphine Milligram Equivalents (MME) Calculator,0,8,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+qwen,A1,PSI Score: Pneumonia Severity Index for CAP,0,0,0,0,0,,,,no denominator
+qwen,A1,QTc Bazett Calculator,0,89,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A1,QTc Hodges Calculator,0,39,13,0,1,0.0,"[0.00, 0.00]",24.71,CP on distinct cases
+qwen,A1,QTc Rautaharju Calculator,2,26,8,1,1,7.69,"[7.69, 7.69]",7.69,cluster bootstrap
+qwen,A1,SIRS Criteria,5,24,7,3,1,20.83,"[20.83, 20.83]",20.83,cluster bootstrap
+qwen,A1,Sequential Organ Failure Assessment (SOFA) Score,0,0,0,0,0,,,,no denominator
+qwen,A1,Target weight,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A1,other (< 10 edits),8,27,14,6,7,29.63,"[7.41, 51.85]",51.85,cluster bootstrap
+qwen,A3,APACHE II Score,0,0,0,0,0,,,,no denominator
+qwen,A3,Adjusted Body Weight,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A3,Albumin Corrected Anion Gap,0,81,17,0,1,0.0,"[0.00, 0.00]",19.51,CP on distinct cases
+qwen,A3,Albumin Corrected Delta Gap,0,95,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,A3,Albumin Corrected Delta Ratio,0,89,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+qwen,A3,Anion Gap,0,88,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+qwen,A3,Body Mass Index (BMI),0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A3,Body Surface Area Calculator,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A3,CKD-EPI Equations for Glomerular Filtration Rate,0,8,3,0,1,0.0,"[0.00, 0.00]",70.76,CP on distinct cases
+qwen,A3,Child-Pugh Score for Cirrhosis Mortality,20,32,8,5,1,62.5,"[62.50, 62.50]",62.5,cluster bootstrap
+qwen,A3,Creatinine Clearance (Cockcroft-Gault Equation),0,68,15,0,1,0.0,"[0.00, 0.00]",21.8,CP on distinct cases
+qwen,A3,Delta Gap,0,91,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,A3,Delta Ratio,0,90,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+qwen,A3,Estimated Due Date,0,0,0,0,0,,,,no denominator
+qwen,A3,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,0,51,14,0,1,0.0,"[0.00, 0.00]",23.16,CP on distinct cases
+qwen,A3,Fractional Excretion of Sodium (FENa),0,82,17,0,1,0.0,"[0.00, 0.00]",19.51,CP on distinct cases
+qwen,A3,Framingham Risk Score for Hard Coronary Heart Disease,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+qwen,A3,Free Water Deficit,0,35,10,0,1,0.0,"[0.00, 0.00]",30.85,CP on distinct cases
+qwen,A3,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A3,Ideal Body Weight,5,95,19,1,1,5.26,"[5.26, 5.26]",5.26,cluster bootstrap
+qwen,A3,LDL Calculated,0,74,16,0,1,0.0,"[0.00, 0.00]",20.59,CP on distinct cases
+qwen,A3,MDRD GFR Equation,0,6,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+qwen,A3,Maintenance Fluids Calculations,0,90,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+qwen,A3,Mean Arterial Pressure (MAP),0,95,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,A3,Morphine Milligram Equivalents (MME) Calculator,0,60,12,0,1,0.0,"[0.00, 0.00]",26.46,CP on distinct cases
+qwen,A3,PSI Score: Pneumonia Severity Index for CAP,2,33,8,2,1,6.06,"[6.06, 6.06]",6.06,cluster bootstrap
+qwen,A3,QTc Bazett Calculator,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A3,QTc Hodges Calculator,0,65,13,0,1,0.0,"[0.00, 0.00]",24.71,CP on distinct cases
+qwen,A3,QTc Rautaharju Calculator,0,85,17,0,1,0.0,"[0.00, 0.00]",19.51,CP on distinct cases
+qwen,A3,SIRS Criteria,1,53,11,1,1,1.89,"[1.89, 1.89]",1.89,cluster bootstrap
+qwen,A3,Sequential Organ Failure Assessment (SOFA) Score,5,18,5,3,1,27.78,"[27.78, 27.78]",27.78,cluster bootstrap
+qwen,A3,Target weight,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,A3,other (< 10 edits),2,162,36,2,12,1.23,"[0.00, 3.57]",3.57,cluster bootstrap
+qwen,E4,APACHE II Score,0,0,0,0,0,,,,no denominator
+qwen,E4,Adjusted Body Weight,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,E4,Albumin Corrected Anion Gap,0,77,17,0,1,0.0,"[0.00, 0.00]",19.51,CP on distinct cases
+qwen,E4,Albumin Corrected Delta Gap,0,95,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,E4,Albumin Corrected Delta Ratio,0,71,15,0,1,0.0,"[0.00, 0.00]",21.8,CP on distinct cases
+qwen,E4,Anion Gap,0,90,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+qwen,E4,Body Mass Index (BMI),0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,E4,Body Surface Area Calculator,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,E4,CKD-EPI Equations for Glomerular Filtration Rate,0,60,13,0,1,0.0,"[0.00, 0.00]",24.71,CP on distinct cases
+qwen,E4,Child-Pugh Score for Cirrhosis Mortality,8,29,7,3,1,27.59,"[27.59, 27.59]",27.59,cluster bootstrap
+qwen,E4,Creatinine Clearance (Cockcroft-Gault Equation),0,74,16,0,1,0.0,"[0.00, 0.00]",20.59,CP on distinct cases
+qwen,E4,Delta Gap,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,E4,Delta Ratio,0,82,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+qwen,E4,Estimated Due Date,0,0,0,0,0,,,,no denominator
+qwen,E4,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,0,18,5,0,1,0.0,"[0.00, 0.00]",52.18,CP on distinct cases
+qwen,E4,Fractional Excretion of Sodium (FENa),0,88,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,E4,Framingham Risk Score for Hard Coronary Heart Disease,0,83,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,E4,Free Water Deficit,0,94,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,E4,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,E4,Ideal Body Weight,0,91,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,E4,LDL Calculated,0,75,15,0,1,0.0,"[0.00, 0.00]",21.8,CP on distinct cases
+qwen,E4,MDRD GFR Equation,0,91,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,E4,Maintenance Fluids Calculations,0,90,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+qwen,E4,Mean Arterial Pressure (MAP),0,95,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+qwen,E4,Morphine Milligram Equivalents (MME) Calculator,0,80,16,0,1,0.0,"[0.00, 0.00]",20.59,CP on distinct cases
+qwen,E4,PSI Score: Pneumonia Severity Index for CAP,7,26,7,4,1,26.92,"[26.92, 26.92]",26.92,cluster bootstrap
+qwen,E4,QTc Bazett Calculator,0,100,20,0,1,0.0,"[0.00, 0.00]",16.84,CP on distinct cases
+qwen,E4,QTc Hodges Calculator,0,60,12,0,1,0.0,"[0.00, 0.00]",26.46,CP on distinct cases
+qwen,E4,QTc Rautaharju Calculator,0,85,17,0,1,0.0,"[0.00, 0.00]",19.51,CP on distinct cases
+qwen,E4,SIRS Criteria,0,41,11,0,1,0.0,"[0.00, 0.00]",28.49,CP on distinct cases
+qwen,E4,Sequential Organ Failure Assessment (SOFA) Score,1,6,2,1,1,16.67,"[16.67, 16.67]",16.67,cluster bootstrap
+qwen,E4,Target weight,0,72,15,0,1,0.0,"[0.00, 0.00]",21.8,CP on distinct cases
+qwen,E4,other (< 10 edits),3,174,39,2,12,1.72,"[0.00, 6.92]",6.92,cluster bootstrap
+mistral,A1,APACHE II Score,1,1,1,1,1,100.0,"[100.00, 100.00]",100.0,cluster bootstrap
+mistral,A1,Adjusted Body Weight,2,28,12,2,1,7.14,"[7.14, 7.14]",7.14,cluster bootstrap
+mistral,A1,Albumin Corrected Anion Gap,1,2,2,1,1,50.0,"[50.00, 50.00]",50.0,cluster bootstrap
+mistral,A1,Albumin Corrected Delta Gap,0,0,0,0,0,,,,no denominator
+mistral,A1,Albumin Corrected Delta Ratio,0,0,0,0,0,,,,no denominator
+mistral,A1,Anion Gap,1,11,3,1,1,9.09,"[9.09, 9.09]",9.09,cluster bootstrap
+mistral,A1,Body Mass Index (BMI),0,62,16,0,1,0.0,"[0.00, 0.00]",20.59,CP on distinct cases
+mistral,A1,Body Surface Area Calculator,9,30,11,7,1,30.0,"[30.00, 30.00]",30.0,cluster bootstrap
+mistral,A1,CKD-EPI Equations for Glomerular Filtration Rate,0,3,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A1,Child-Pugh Score for Cirrhosis Mortality,0,2,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A1,Creatinine Clearance (Cockcroft-Gault Equation),1,4,2,1,1,25.0,"[25.00, 25.00]",25.0,cluster bootstrap
+mistral,A1,Delta Gap,0,0,0,0,0,,,,no denominator
+mistral,A1,Delta Ratio,0,0,0,0,0,,,,no denominator
+mistral,A1,Estimated Due Date,0,0,0,0,0,,,,no denominator
+mistral,A1,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,0,4,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A1,Fractional Excretion of Sodium (FENa),0,0,0,0,0,,,,no denominator
+mistral,A1,Framingham Risk Score for Hard Coronary Heart Disease,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,A1,Free Water Deficit,0,0,0,0,0,,,,no denominator
+mistral,A1,Ideal Body Weight,0,14,8,0,1,0.0,"[0.00, 0.00]",36.94,CP on distinct cases
+mistral,A1,LDL Calculated,0,6,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A1,MDRD GFR Equation,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,A1,Maintenance Fluids Calculations,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,A1,Mean Arterial Pressure (MAP),0,21,11,0,1,0.0,"[0.00, 0.00]",28.49,CP on distinct cases
+mistral,A1,Morphine Milligram Equivalents (MME) Calculator,0,8,4,0,1,0.0,"[0.00, 0.00]",60.24,CP on distinct cases
+mistral,A1,PSI Score: Pneumonia Severity Index for CAP,0,0,0,0,0,,,,no denominator
+mistral,A1,QTc Bazett Calculator,3,67,20,2,1,4.48,"[4.48, 4.48]",4.48,cluster bootstrap
+mistral,A1,QTc Hodges Calculator,0,2,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A1,QTc Rautaharju Calculator,1,6,4,1,1,16.67,"[16.67, 16.67]",16.67,cluster bootstrap
+mistral,A1,SIRS Criteria,5,19,8,4,1,26.32,"[26.32, 26.32]",26.32,cluster bootstrap
+mistral,A1,Sequential Organ Failure Assessment (SOFA) Score,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,A1,Target weight,2,28,14,1,1,7.14,"[7.14, 7.14]",7.14,cluster bootstrap
+mistral,A1,other (< 10 edits),3,19,10,2,6,15.79,"[0.00, 33.33]",33.33,cluster bootstrap
+mistral,A3,APACHE II Score,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,A3,Adjusted Body Weight,3,54,14,2,1,5.56,"[5.56, 5.56]",5.56,cluster bootstrap
+mistral,A3,Albumin Corrected Anion Gap,0,50,11,0,1,0.0,"[0.00, 0.00]",28.49,CP on distinct cases
+mistral,A3,Albumin Corrected Delta Gap,1,53,14,1,1,1.89,"[1.89, 1.89]",1.89,cluster bootstrap
+mistral,A3,Albumin Corrected Delta Ratio,0,29,8,0,1,0.0,"[0.00, 0.00]",36.94,CP on distinct cases
+mistral,A3,Anion Gap,0,58,12,0,1,0.0,"[0.00, 0.00]",26.46,CP on distinct cases
+mistral,A3,Body Mass Index (BMI),0,85,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+mistral,A3,Body Surface Area Calculator,0,3,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A3,CKD-EPI Equations for Glomerular Filtration Rate,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,A3,Child-Pugh Score for Cirrhosis Mortality,5,6,2,1,1,83.33,"[83.33, 83.33]",83.33,cluster bootstrap
+mistral,A3,Creatinine Clearance (Cockcroft-Gault Equation),2,4,2,1,1,50.0,"[50.00, 50.00]",50.0,cluster bootstrap
+mistral,A3,Delta Gap,0,52,11,0,1,0.0,"[0.00, 0.00]",28.49,CP on distinct cases
+mistral,A3,Delta Ratio,0,32,7,0,1,0.0,"[0.00, 0.00]",40.96,CP on distinct cases
+mistral,A3,Estimated Due Date,0,0,0,0,0,,,,no denominator
+mistral,A3,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,0,11,4,0,1,0.0,"[0.00, 0.00]",60.24,CP on distinct cases
+mistral,A3,Fractional Excretion of Sodium (FENa),0,25,8,0,1,0.0,"[0.00, 0.00]",36.94,CP on distinct cases
+mistral,A3,Framingham Risk Score for Hard Coronary Heart Disease,0,4,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A3,Free Water Deficit,0,4,3,0,1,0.0,"[0.00, 0.00]",70.76,CP on distinct cases
+mistral,A3,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),4,85,18,1,1,4.71,"[4.71, 4.71]",4.71,cluster bootstrap
+mistral,A3,Ideal Body Weight,2,72,17,1,1,2.78,"[2.78, 2.78]",2.78,cluster bootstrap
+mistral,A3,LDL Calculated,1,60,12,1,1,1.67,"[1.67, 1.67]",1.67,cluster bootstrap
+mistral,A3,MDRD GFR Equation,0,2,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,A3,Maintenance Fluids Calculations,0,60,12,0,1,0.0,"[0.00, 0.00]",26.46,CP on distinct cases
+mistral,A3,Mean Arterial Pressure (MAP),0,85,17,0,1,0.0,"[0.00, 0.00]",19.51,CP on distinct cases
+mistral,A3,Morphine Milligram Equivalents (MME) Calculator,0,63,13,0,1,0.0,"[0.00, 0.00]",24.71,CP on distinct cases
+mistral,A3,PSI Score: Pneumonia Severity Index for CAP,2,6,2,2,1,33.33,"[33.33, 33.33]",33.33,cluster bootstrap
+mistral,A3,QTc Bazett Calculator,5,37,9,1,1,13.51,"[13.51, 13.51]",13.51,cluster bootstrap
+mistral,A3,QTc Hodges Calculator,1,22,7,1,1,4.55,"[4.55, 4.55]",4.55,cluster bootstrap
+mistral,A3,QTc Rautaharju Calculator,0,3,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,A3,SIRS Criteria,3,25,6,1,1,12.0,"[12.00, 12.00]",12.0,cluster bootstrap
+mistral,A3,Sequential Organ Failure Assessment (SOFA) Score,2,12,5,2,1,16.67,"[16.67, 16.67]",16.67,cluster bootstrap
+mistral,A3,Target weight,11,95,19,4,1,11.58,"[11.58, 11.58]",11.58,cluster bootstrap
+mistral,A3,other (< 10 edits),25,120,29,6,10,20.83,"[3.33, 44.59]",44.59,cluster bootstrap
+mistral,E4,APACHE II Score,0,0,0,0,0,,,,no denominator
+mistral,E4,Adjusted Body Weight,0,3,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,E4,Albumin Corrected Anion Gap,0,17,5,0,1,0.0,"[0.00, 0.00]",52.18,CP on distinct cases
+mistral,E4,Albumin Corrected Delta Gap,0,22,5,0,1,0.0,"[0.00, 0.00]",52.18,CP on distinct cases
+mistral,E4,Albumin Corrected Delta Ratio,0,12,4,0,1,0.0,"[0.00, 0.00]",60.24,CP on distinct cases
+mistral,E4,Anion Gap,0,22,5,0,1,0.0,"[0.00, 0.00]",52.18,CP on distinct cases
+mistral,E4,Body Mass Index (BMI),0,37,10,0,1,0.0,"[0.00, 0.00]",30.85,CP on distinct cases
+mistral,E4,Body Surface Area Calculator,0,25,6,0,1,0.0,"[0.00, 0.00]",45.93,CP on distinct cases
+mistral,E4,CKD-EPI Equations for Glomerular Filtration Rate,0,5,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,E4,Child-Pugh Score for Cirrhosis Mortality,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,E4,Creatinine Clearance (Cockcroft-Gault Equation),0,20,4,0,1,0.0,"[0.00, 0.00]",60.24,CP on distinct cases
+mistral,E4,Delta Gap,0,38,9,0,1,0.0,"[0.00, 0.00]",33.63,CP on distinct cases
+mistral,E4,Delta Ratio,0,31,7,0,1,0.0,"[0.00, 0.00]",40.96,CP on distinct cases
+mistral,E4,Estimated Due Date,0,8,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,E4,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,0,6,2,0,1,0.0,"[0.00, 0.00]",84.19,CP on distinct cases
+mistral,E4,Fractional Excretion of Sodium (FENa),0,36,9,0,1,0.0,"[0.00, 0.00]",33.63,CP on distinct cases
+mistral,E4,Framingham Risk Score for Hard Coronary Heart Disease,0,50,13,0,1,0.0,"[0.00, 0.00]",24.71,CP on distinct cases
+mistral,E4,Free Water Deficit,0,27,8,0,1,0.0,"[0.00, 0.00]",36.94,CP on distinct cases
+mistral,E4,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),0,34,11,0,1,0.0,"[0.00, 0.00]",28.49,CP on distinct cases
+mistral,E4,Ideal Body Weight,0,12,6,0,1,0.0,"[0.00, 0.00]",45.93,CP on distinct cases
+mistral,E4,LDL Calculated,5,83,17,1,1,6.02,"[6.02, 6.02]",6.02,cluster bootstrap
+mistral,E4,MDRD GFR Equation,0,42,12,0,1,0.0,"[0.00, 0.00]",26.46,CP on distinct cases
+mistral,E4,Maintenance Fluids Calculations,0,88,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+mistral,E4,Mean Arterial Pressure (MAP),0,95,19,0,1,0.0,"[0.00, 0.00]",17.65,CP on distinct cases
+mistral,E4,Morphine Milligram Equivalents (MME) Calculator,0,16,5,0,1,0.0,"[0.00, 0.00]",52.18,CP on distinct cases
+mistral,E4,PSI Score: Pneumonia Severity Index for CAP,0,12,4,0,1,0.0,"[0.00, 0.00]",60.24,CP on distinct cases
+mistral,E4,QTc Bazett Calculator,0,75,18,0,1,0.0,"[0.00, 0.00]",18.53,CP on distinct cases
+mistral,E4,QTc Hodges Calculator,0,12,3,0,1,0.0,"[0.00, 0.00]",70.76,CP on distinct cases
+mistral,E4,QTc Rautaharju Calculator,0,55,12,0,1,0.0,"[0.00, 0.00]",26.46,CP on distinct cases
+mistral,E4,SIRS Criteria,0,12,5,0,1,0.0,"[0.00, 0.00]",52.18,CP on distinct cases
+mistral,E4,Sequential Organ Failure Assessment (SOFA) Score,0,1,1,0,1,0.0,"[0.00, 0.00]",97.5,CP on distinct cases
+mistral,E4,Target weight,0,57,13,0,1,0.0,"[0.00, 0.00]",24.71,CP on distinct cases
+mistral,E4,other (< 10 edits),3,84,23,1,9,3.57,"[0.00, 16.90]",16.9,cluster bootstrap

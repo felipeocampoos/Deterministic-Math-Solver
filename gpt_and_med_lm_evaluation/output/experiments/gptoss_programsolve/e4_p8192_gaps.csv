@@ -1,0 +1,13 @@
+contrast,seeds,measures,n_calc,n_cases,solver_acc_pp,ref_acc_pp,diff_pp,case95_pp,cluster95_pp,perm_p
+E4_p8192 - A3full,42-46,"matched headline: Program-Solve minus Open-book arithmetic, whole note",55,1100,96.75,97.55,-0.8,"[-1.73, 0.11]","[-2.95, 1.15]",0.0919
+E4_p8192 - E4_p2048,42-46,what the 2048 program-token cap cost,55,1100,96.75,93.02,3.73,"[2.65, 4.89]","[0.16, 8.67]",0.0001
+E1 - E4_p8192,42-46,blind minus formula-given Program-Solve,55,1100,70.51,96.75,-26.24,"[-28.75, -23.89]","[-34.89, -18.35]",0.0001
+E4_p2048_vllm028 - E4_p2048,42,"serving stack (vLLM, torch, transformers, openai client, Python), new minus committed, same flags, seed 42",55,1100,92.36,93.18,-0.82,"[-2.00, 0.45]","[-1.82, 0.09]",0.2518
+E1_p8192 - E4_p8192,42-46,blind minus formula-given Program-Solve at the same 8192 program-token budget and serving stack,55,1100,70.93,96.75,-25.82,"[-28.35, -23.44]","[-34.42, -17.93]",0.0001
+E1_p8192 - E1,42-46,what the 4096 program-token cap cost the blind arm (also crosses the serving stack),55,1100,70.93,70.51,0.42,"[-0.64, 1.45]","[-0.38, 1.22]",0.4494
+A3full - A3w250_cat2,42-46,"what a 250-word note costs Open-book arithmetic, both on the current formula catalogue",55,1100,97.55,97.24,0.31,"[-0.25, 0.87]","[-0.31, 1.07]",0.3118
+E4_p8192 - A3w250_cat2,42-46,"Program-Solve minus Open-book arithmetic at a 250-word note, both on the current formula catalogue",55,1100,96.75,97.24,-0.49,"[-1.45, 0.49]","[-2.65, 1.71]",0.3325
+A3full_rule - A3full,42-46,"whole-note Open-book arithmetic rerun under the empty-response rule on vLLM 0.28.0, minus the #234 arm (vLLM 0.26.0): rule and serving stack together",55,1100,97.04,97.55,-0.51,"[-0.98, -0.05]","[-1.16, 0.04]",0.0373
+E4_p8192 - A3full_rule,42-46,check on one serving stack and one rule: Program-Solve minus the rerun whole-note Open-book arm,55,1100,96.75,97.04,-0.29,"[-1.24, 0.65]","[-2.49, 1.98]",0.565
+E1_p8192 - A3full_rule,42-46,"Blind Program-Solve minus whole-note Open-book arithmetic, one serving stack and one rule",55,1100,70.93,97.04,-26.11,"[-28.65, -23.60]","[-34.96, -18.04]",0.0001
+A3full_rule - A3w250_cat2,42-46,"what a 250-word note costs Open-book arithmetic, one rule and one serving stack",55,1100,97.04,97.24,-0.2,"[-0.73, 0.31]","[-0.69, 0.27]",0.5006

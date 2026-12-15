@@ -1,0 +1,76 @@
+set,arm,seed,task,client_launches,calls,empty_first_attempt,empty_second_attempt,empty_third_attempt,empty_predictions,non_empty_content_failures,tracebacks
+Test-B,A3,42,tb_t0,1,1117,12,9,7,7,0,0
+Test-B,A3,43,tb_t1,1,1122,15,11,7,7,0,0
+Test-B,A3,44,tb_t2,1,1124,15,13,11,11,0,0
+Test-B,A3,45,tb_t3,1,1124,16,12,9,9,0,0
+Test-B,A3,46,tb_t4,1,1124,14,14,12,12,0,0
+Test-B,E1,42,tb_t10,1,1096,0,0,0,0,0,0
+Test-B,E1,43,tb_t11,1,1096,0,0,0,0,0,0
+Test-B,E1,44,tb_t12,1,1096,0,0,0,0,0,0
+Test-B,E1,45,tb_t13,1,1096,0,0,0,0,0,0
+Test-B,E1,46,tb_t14,1,1096,0,0,0,0,0,0
+Test-B,E4,42,tb_t5,1,1096,0,0,0,0,0,0
+Test-B,E4,43,tb_t6,1,1096,0,0,0,0,0,0
+Test-B,E4,44,tb_t7,1,1096,0,0,0,0,0,0
+Test-B,E4,45,tb_t8,1,1096,0,0,0,0,0,0
+Test-B,E4,46,tb_t9,1,1096,0,0,0,0,0,0
+"test set, 250-word Open-book, current catalogue",A3,42,a3w_t0,1,1113,8,5,2,2,0,0
+"test set, 250-word Open-book, current catalogue",A3,43,a3w_t1,1,1115,8,7,2,2,0,0
+"test set, 250-word Open-book, current catalogue",A3,44,a3w_t2,1,1118,11,7,4,4,0,0
+"test set, 250-word Open-book, current catalogue",A3,45,a3w_t3,1,1106,4,2,2,2,0,0
+"test set, 250-word Open-book, current catalogue",A3,46,a3w_t4,1,1119,11,8,5,5,0,0
+"test set, repair arm",E4R,42,e4r_t0,1,1110,0,0,0,0,0,0
+"test set, repair arm",E4R,43,e4r_t1,1,1108,0,0,0,0,0,0
+"test set, repair arm",E4R,44,e4r_t2,1,1108,0,0,0,0,0,0
+"test set, repair arm",E4R,45,e4r_t3,1,1112,0,0,0,0,0,0
+"test set, repair arm",E4R,46,e4r_t4,1,1106,0,0,0,0,0,0
+"test set, whole-note Open-book rerun",A3,42,rr_t0,1,1118,12,6,3,3,0,0
+"test set, whole-note Open-book rerun",A3,43,rr_t1,1,1111,9,2,1,1,0,0
+"test set, whole-note Open-book rerun",A3,44,rr_t2,1,1116,10,6,3,3,0,0
+"test set, whole-note Open-book rerun",A3,45,rr_t3,1,1113,10,3,0,0,0,0
+"test set, whole-note Open-book rerun",A3,46,rr_t4,1,1116,11,5,3,3,0,0
+CMedCalc-Bench,A3,42,cmed_t0,2,783,0,0,0,0,0,0
+CMedCalc-Bench,A3,43,cmed_t1,2,783,0,0,0,0,0,0
+CMedCalc-Bench,A3,44,cmed_t2,2,783,0,0,0,0,0,0
+CMedCalc-Bench,A3,45,cmed_t3,2,783,0,0,0,0,0,0
+CMedCalc-Bench,A3,46,cmed_t4,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E1,42,cmed_t10,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E1,43,cmed_t11,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E1,44,cmed_t12,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E1,45,cmed_t13,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E1,46,cmed_t14,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E4,42,cmed_t5,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E4,43,cmed_t6,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E4,44,cmed_t7,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E4,45,cmed_t8,2,783,0,0,0,0,0,0
+CMedCalc-Bench,E4,46,cmed_t9,2,783,0,0,0,0,0,0
+MIMIC-IV v1,A3,42,mim1_t0,2,226,0,0,0,0,0,0
+MIMIC-IV v1,A3,43,mim1_t1,2,226,0,0,0,0,0,0
+MIMIC-IV v1,A3,44,mim1_t2,2,226,0,0,0,0,0,0
+MIMIC-IV v1,A3,45,mim1_t3,2,226,0,0,0,0,0,0
+MIMIC-IV v1,A3,46,mim1_t4,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E1,42,mim1_t10,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E1,43,mim1_t11,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E1,44,mim1_t12,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E1,45,mim1_t13,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E1,46,mim1_t14,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E4,42,mim1_t5,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E4,43,mim1_t6,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E4,44,mim1_t7,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E4,45,mim1_t8,2,226,0,0,0,0,0,0
+MIMIC-IV v1,E4,46,mim1_t9,2,226,0,0,0,0,0,0
+MIMIC-IV v2,A3,42,mim2_t0,2,260,0,0,0,0,0,0
+MIMIC-IV v2,A3,43,mim2_t1,2,259,0,0,0,0,0,0
+MIMIC-IV v2,A3,44,mim2_t2,2,259,0,0,0,0,0,0
+MIMIC-IV v2,A3,45,mim2_t3,2,259,0,0,0,0,0,0
+MIMIC-IV v2,A3,46,mim2_t4,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E1,42,mim2_t10,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E1,43,mim2_t11,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E1,44,mim2_t12,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E1,45,mim2_t13,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E1,46,mim2_t14,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E4,42,mim2_t5,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E4,43,mim2_t6,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E4,44,mim2_t7,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E4,45,mim2_t8,2,259,0,0,0,0,0,0
+MIMIC-IV v2,E4,46,mim2_t9,2,259,0,0,0,0,0,0

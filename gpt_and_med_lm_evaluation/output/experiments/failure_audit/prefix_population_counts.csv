@@ -1,0 +1,43 @@
+checkpoint,family,set,outcome,outcome_name,count,denominator
+Qwen2.5-7B,qwen,supported,no_program,no program returned,0,2200
+Qwen2.5-7B,qwen,supported,parser_rejected,parser rejected,46,2200
+Qwen2.5-7B,qwen,supported,allowlist_rejected,allow-list rejected,0,2200
+Qwen2.5-7B,qwen,supported,runtime_error,runtime error,215,2200
+Qwen2.5-7B,qwen,supported,wrong_return_kind,wrong return kind,0,2200
+Qwen2.5-7B,qwen,supported,wrong_value,returned a wrong value,639,2200
+Qwen2.5-7B,qwen,supported,correct,correct,1300,2200
+Qwen2.5-7B,qwen,unsupported,no_program,no program returned,54,3300
+Qwen2.5-7B,qwen,unsupported,parser_rejected,parser rejected,76,3300
+Qwen2.5-7B,qwen,unsupported,allowlist_rejected,allow-list rejected,14,3300
+Qwen2.5-7B,qwen,unsupported,runtime_error,runtime error,96,3300
+Qwen2.5-7B,qwen,unsupported,wrong_return_kind,wrong return kind,5,3300
+Qwen2.5-7B,qwen,unsupported,wrong_value,returned a wrong value,1534,3300
+Qwen2.5-7B,qwen,unsupported,correct,correct,1521,3300
+Qwen2.5-7B,qwen,all,no_program,no program returned,54,5500
+Qwen2.5-7B,qwen,all,parser_rejected,parser rejected,122,5500
+Qwen2.5-7B,qwen,all,allowlist_rejected,allow-list rejected,14,5500
+Qwen2.5-7B,qwen,all,runtime_error,runtime error,311,5500
+Qwen2.5-7B,qwen,all,wrong_return_kind,wrong return kind,5,5500
+Qwen2.5-7B,qwen,all,wrong_value,returned a wrong value,2173,5500
+Qwen2.5-7B,qwen,all,correct,correct,2821,5500
+Qwen2.5-32B-AWQ,qwen32b,supported,no_program,no program returned,0,2200
+Qwen2.5-32B-AWQ,qwen32b,supported,parser_rejected,parser rejected,0,2200
+Qwen2.5-32B-AWQ,qwen32b,supported,allowlist_rejected,allow-list rejected,0,2200
+Qwen2.5-32B-AWQ,qwen32b,supported,runtime_error,runtime error,34,2200
+Qwen2.5-32B-AWQ,qwen32b,supported,wrong_return_kind,wrong return kind,0,2200
+Qwen2.5-32B-AWQ,qwen32b,supported,wrong_value,returned a wrong value,607,2200
+Qwen2.5-32B-AWQ,qwen32b,supported,correct,correct,1559,2200
+Qwen2.5-32B-AWQ,qwen32b,unsupported,no_program,no program returned,0,3300
+Qwen2.5-32B-AWQ,qwen32b,unsupported,parser_rejected,parser rejected,173,3300
+Qwen2.5-32B-AWQ,qwen32b,unsupported,allowlist_rejected,allow-list rejected,0,3300
+Qwen2.5-32B-AWQ,qwen32b,unsupported,runtime_error,runtime error,7,3300
+Qwen2.5-32B-AWQ,qwen32b,unsupported,wrong_return_kind,wrong return kind,0,3300
+Qwen2.5-32B-AWQ,qwen32b,unsupported,wrong_value,returned a wrong value,1155,3300
+Qwen2.5-32B-AWQ,qwen32b,unsupported,correct,correct,1965,3300
+Qwen2.5-32B-AWQ,qwen32b,all,no_program,no program returned,0,5500
+Qwen2.5-32B-AWQ,qwen32b,all,parser_rejected,parser rejected,173,5500
+Qwen2.5-32B-AWQ,qwen32b,all,allowlist_rejected,allow-list rejected,0,5500
+Qwen2.5-32B-AWQ,qwen32b,all,runtime_error,runtime error,41,5500
+Qwen2.5-32B-AWQ,qwen32b,all,wrong_return_kind,wrong return kind,0,5500
+Qwen2.5-32B-AWQ,qwen32b,all,wrong_value,returned a wrong value,1762,5500
+Qwen2.5-32B-AWQ,qwen32b,all,correct,correct,3524,5500

@@ -1,0 +1,13 @@
+{
+ "source_repo": "Zhihong-Zhu/CMedCalc-Bench",
+ "source_commit": "3212ff1d3606012581129aa79760ef90574ea605",
+ "source_files": [
+  "data/equation.json",
+  "data/score.json"
+ ],
+ "license": "No licence file in the repository; README (Ethics & Disclaimer): research evaluation only, data curated from publicly available case materials and anonymised clinician-authored vignettes, no PHI. The authors have not been contacted. Project owner decision, 1 Nov 2026 (#220): the numeric subset stays in this repository for research evaluation only under that statement; any other use (commercial use, model training, redistribution outside this repository) needs the authors' permission.",
+ "adapter": "adapters/cmedcalc_adapter.py",
+ "paper": "Zhang, Zhu and Wu, CMedCalc-Bench, EMNLP 2025 main, DOI 10.18653/v1/2025.emnlp-main.1302",
+ "rule": "equation cases: source value as decimal gold with a 5 percent band, Chinese formula text as the formula; score cases: integer (or half-point) gold scored exactly, English rule text of the matching MedCalc-Bench calculator as the formula; gold variables = the source's input_params_final / extracted_entities_final as a Python literal; dates, gestational ages, ranges and several-valued answers dropped; semantic and uncomputable subsets not included",
+ "language": "notes and calculator names in Chinese; questions and score rules in English"
+}

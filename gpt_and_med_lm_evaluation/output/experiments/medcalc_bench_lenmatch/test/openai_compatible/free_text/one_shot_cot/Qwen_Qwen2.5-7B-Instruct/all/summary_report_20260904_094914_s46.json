@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-09-04T12:38:57.551225",
+  "n_cases": 1100,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "method": "one_shot_cot",
+  "metrics": {
+    "accuracy": 0.2972727272727273,
+    "numeric_parse_rate": 0.9942307692307693,
+    "accuracy_by_output_type": {
+      "date": 0.16666666666666666,
+      "decimal": 0.35294117647058826,
+      "integer": 0.21388888888888888
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 1034,
+      "date_exact": 60,
+      "numeric_parse_failed": 6
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 717,
+      "date_mismatch": 50,
+      "numeric_parse_failed": 6
+    },
+    "selection_source_counts": {
+      "single_pass": 1100
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 418.04636363636365,
+    "average_completion_token_proxy": 182.91181818181818,
+    "tool_computed_rate": 0.0,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "single_pass": 0.2972727272727273
+    },
+    "accuracy_by_category": {
+      "date": 0.16666666666666666,
+      "diagnosis": 0.4,
+      "dosage": 0.075,
+      "lab test": 0.2736842105263158,
+      "physical": 0.5375,
+      "risk": 0.17083333333333334,
+      "severity": 0.2
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.3224852071005917,
+      "Synthetic": 0.1715686274509804,
+      "Template": 0.33636363636363636
+    },
+    "accuracy_by_calculator": {
+      "APACHE II Score": 0.1,
+      "Adjusted Body Weight": 0.15,
+      "Albumin Corrected Anion Gap": 0.5,
+      "Albumin Corrected Delta Gap": 0.0,
+      "Albumin Corrected Delta Ratio": 0.0,
+      "Anion Gap": 1.0,
+      "Body Mass Index (BMI)": 1.0,
+      "Body Surface Area Calculator": 0.8,
+      "CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk": 0.1,
+      "CKD-EPI Equations for Glomerular Filtration Rate": 0.1,
+      "CURB-65 Score for Pneumonia Severity": 0.55,
+      "Calcium Correction for Hypoalbuminemia": 0.85,
+      "Caprini Score for Venous Thromboembolism (2005)": 0.0,
+      "Centor Score (Modified/McIsaac) for Strep Pharyngitis": 0.3,
+      "Charlson Comorbidity Index (CCI)": 0.25,
+      "Child-Pugh Score for Cirrhosis Mortality": 0.25,
+      "Creatinine Clearance (Cockcroft-Gault Equation)": 0.2,
+      "Delta Gap": 0.1,
+      "Delta Ratio": 0.0,
+      "Estimated Date of Conception": 0.1,
+      "Estimated Due Date": 0.0,
+      "Estimated Gestational Age": 0.4,
+      "FeverPAIN Score for Strep Pharyngitis": 0.3,
+      "Fibrosis-4 (FIB-4) Index for Liver Fibrosis": 0.0,
+      "Fractional Excretion of Sodium (FENa)": 0.9,
+      "Framingham Risk Score for Hard Coronary Heart Disease": 0.1,
+      "Free Water Deficit": 0.05,
+      "Glasgow Coma Score (GCS)": 0.25,
+      "Glasgow-Blatchford Bleeding Score (GBS)": 0.05,
+      "HAS-BLED Score for Major Bleeding Risk": 0.3,
+      "HEART Score for Major Cardiac Events": 0.05,
+      "HOMA-IR (Homeostatic Model Assessment for Insulin Resistance)": 0.0,
+      "Ideal Body Weight": 0.35,
+      "LDL Calculated": 0.75,
+      "MDRD GFR Equation": 0.0,
+      "MELD Na (UNOS/OPTN)": 0.0,
+      "Maintenance Fluids Calculations": 0.1,
+      "Mean Arterial Pressure (MAP)": 1.0,
+      "Morphine Milligram Equivalents (MME) Calculator": 0.15,
+      "PERC Rule for Pulmonary Embolism": 0.4,
+      "PSI Score: Pneumonia Severity Index for CAP": 0.0,
+      "QTc Bazett Calculator": 0.0,
+      "QTc Framingham Calculator": 0.65,
+      "QTc Fridericia Calculator": 0.15,
+      "QTc Hodges Calculator": 0.95,
+      "QTc Rautaharju Calculator": 0.3,
+      "Revised Cardiac Risk Index for Pre-Operative Risk": 0.25,
+      "SIRS Criteria": 0.5,
+      "Sequential Organ Failure Assessment (SOFA) Score": 0.0,
+      "Serum Osmolality": 0.5,
+      "Sodium Correction for Hyperglycemia": 0.15,
+      "Steroid Conversion Calculator": 0.0,
+      "Target weight": 1.0,
+      "Wells' Criteria for DVT": 0.2,
+      "Wells' Criteria for Pulmonary Embolism": 0.2
+    }
+  },
+  "runtime_seconds": 10181.77652812004
+}

@@ -1,0 +1,80 @@
+family,checkpoint,arm,arm_name,output_type,metric_kind,wrong_rows,scorable_rows,median_absolute_error,p90_absolute_error,sign_flips,order_of_magnitude
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,date,date_days,193,193,73.0,361.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,date,no scorable value,107,0,,,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,1901,1901,65.609,9678.243,137,439
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,zero_gold_absolute,12,12,1.0,441.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,integer,integer_points,1139,1139,2.0,15.0,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,decimal,no scorable value,1756,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,decimal,relative_pct,25,25,114.286,2406.181,15,5
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,integer,no scorable value,1800,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,no scorable value,305,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,1397,1397,90.934,1606.113,74,342
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,zero_gold_absolute,11,11,3.0,5.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,integer,integer_points,1562,1562,3.0,18.9,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,integer,no scorable value,1,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,date,date_days,134,134,87.0,1807.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,date,no scorable value,39,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,no scorable value,790,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,relative_pct,1319,1319,715.365,99900.0,244,616
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,zero_gold_absolute,13,13,2.0,28971.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,integer,integer_points,552,552,2.0,33.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,integer,no scorable value,924,0,,,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,date,date_days,276,276,55.0,307.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,1176,1176,88.762,1408.672,132,308
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,zero_gold_absolute,10,10,2.5,3.2,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,integer,integer_points,1123,1123,3.0,30.0,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,date,no scorable value,151,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,decimal,no scorable value,1597,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,decimal,relative_pct,25,25,100.0,120.98,5,5
+phi35,Phi-3.5-mini,A5,Extract-Solve library,integer,no scorable value,1800,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,date,date_days,1,1,1.0,1.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,date,no scorable value,147,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,no scorable value,90,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,1451,1451,89.286,1476.001,31,472
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,zero_gold_absolute,11,11,3.0,4.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,integer,integer_points,1537,1537,3.0,15.4,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,date,date_days,147,147,266.0,266.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,date,no scorable value,51,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,no scorable value,230,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,831,831,100.0,7042.847,172,246
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,zero_gold_absolute,10,10,2.5,4.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,integer,integer_points,494,494,2.0,10.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,integer,no scorable value,595,0,,,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,date,date_days,196,196,29.0,100.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,date,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,642,642,52.739,1397.006,64,143
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,integer,integer_points,700,700,1.0,7.0,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,date,date_days,5,5,87.0,87.0,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,decimal,no scorable value,1534,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,decimal,relative_pct,25,25,114.286,420.0,10,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,integer,no scorable value,1800,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,date,date_days,34,34,5.0,87.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,no scorable value,146,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,1256,1256,86.5,2421.457,76,304
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,zero_gold_absolute,9,9,3.0,4.2,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,integer,integer_points,1463,1463,3.0,17.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,integer,no scorable value,14,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,date,date_days,5,5,91.0,91.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,date,no scorable value,196,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,no scorable value,18,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,391,391,90.425,99900.0,18,134
+qwen,Qwen2.5-7B,E4,Program-Solve,integer,integer_points,595,595,1.0,5.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,integer,no scorable value,153,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,date,date_days,141,141,21.0,30.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,405,405,50.911,2370.966,30,87
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,integer,integer_points,363,363,1.0,10.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,decimal,no scorable value,1545,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,decimal,relative_pct,10,10,270.49,420.0,5,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,integer,no scorable value,1800,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,date,date_days,22,22,2.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,no scorable value,148,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,1176,1176,84.829,5679.71,18,337
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,zero_gold_absolute,10,10,2.75,3.1,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,integer,integer_points,1363,1363,2.0,14.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,integer,no scorable value,16,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,date,no scorable value,20,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,no scorable value,5,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,relative_pct,146,146,9899.993,99999917.732,5,101
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,integer,integer_points,339,339,1.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,integer,no scorable value,11,0,,,0,0

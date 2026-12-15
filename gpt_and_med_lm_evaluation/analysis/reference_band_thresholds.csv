@@ -1,0 +1,18 @@
+calculator_name,cutpoints,higher_at_equal,basis,band_provenance,source
+Anion Gap,8;12,true;false,repository formula catalogue states normal range 8-12,prompt-derived,calculator_formulas.py
+Body Mass Index (BMI),18.5;25;30,true;true;true,repository formula catalogue classification boundaries,prompt-derived,calculator_formulas.py
+Fibrosis-4 (FIB-4) Index for Liver Fibrosis,1.3;2.67,true;false,repository formula catalogue interpretation boundaries,prompt-derived,calculator_formulas.py
+Fractional Excretion of Sodium (FENa),1;2,true;true,repository formula catalogue interpretation boundaries,prompt-derived,calculator_formulas.py
+QTc Bazett Calculator,500,false,clinical-standard QTc prolongation threshold (over 500 ms); not in the per-calculator prompt text and these calculators are not in FORMULA_ALIASES,clinical-standard,clinical convention (not shown to the models)
+QTc Framingham Calculator,500,false,clinical-standard QTc prolongation threshold (over 500 ms); not in the per-calculator prompt text and these calculators are not in FORMULA_ALIASES,clinical-standard,clinical convention (not shown to the models)
+QTc Fridericia Calculator,500,false,clinical-standard QTc prolongation threshold (over 500 ms); not in the per-calculator prompt text and these calculators are not in FORMULA_ALIASES,clinical-standard,clinical convention (not shown to the models)
+QTc Hodges Calculator,500,false,clinical-standard QTc prolongation threshold (over 500 ms); not in the per-calculator prompt text and these calculators are not in FORMULA_ALIASES,clinical-standard,clinical convention (not shown to the models)
+QTc Rautaharju Calculator,500,false,clinical-standard QTc prolongation threshold (over 500 ms); not in the per-calculator prompt text and these calculators are not in FORMULA_ALIASES,clinical-standard,clinical convention (not shown to the models)
+Wells' Criteria for DVT,1;2,true;true,repository formula catalogue states score >=2 high; 1 moderate; <=0 low,prompt-derived,calculator_formulas.py
+CURB-65 Score for Pneumonia Severity,2;3,true;true,repository formula catalogue disposition boundaries,prompt-derived,calculator_formulas.py
+Centor Score (Modified/McIsaac) for Strep Pharyngitis,2;4,true;true,repository formula catalogue test/treat boundaries,prompt-derived,calculator_formulas.py
+Child-Pugh Score for Cirrhosis Mortality,7;10,true;true,repository formula catalogue class boundaries,prompt-derived,calculator_formulas.py
+HAS-BLED Score for Major Bleeding Risk,3,true,repository formula catalogue high-risk boundary,prompt-derived,calculator_formulas.py
+PERC Rule for Pulmonary Embolism,1,true,repository formula catalogue zero-versus-positive rule,prompt-derived,calculator_formulas.py
+SIRS Criteria,2,true,repository formula catalogue positive-screen boundary,prompt-derived,calculator_formulas.py
+Wells' Criteria for Pulmonary Embolism,2;6,true;false,repository formula catalogue low/moderate/high boundaries,prompt-derived,calculator_formulas.py

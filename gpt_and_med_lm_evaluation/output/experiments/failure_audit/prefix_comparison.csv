@@ -1,0 +1,15 @@
+checkpoint,category,prefix,corrected,change
+Qwen2.5-32B-AWQ,alias defect (retired),20,0,-20
+Qwen2.5-32B-AWQ,execution failure,20,15,-5
+Qwen2.5-32B-AWQ,formula underspecified (retired),25,0,-25
+Qwen2.5-32B-AWQ,incorrect formula translation,2,4,2
+Qwen2.5-32B-AWQ,invalid code,0,5,5
+Qwen2.5-32B-AWQ,wrong branch,1,24,23
+Qwen2.5-32B-AWQ,wrong variables or units,12,32,20
+Qwen2.5-7B,alias defect (retired),15,0,-15
+Qwen2.5-7B,execution failure,20,13,-7
+Qwen2.5-7B,formula underspecified (retired),23,0,-23
+Qwen2.5-7B,incorrect formula translation,1,5,4
+Qwen2.5-7B,invalid code,0,7,7
+Qwen2.5-7B,wrong branch,4,10,6
+Qwen2.5-7B,wrong variables or units,17,45,28

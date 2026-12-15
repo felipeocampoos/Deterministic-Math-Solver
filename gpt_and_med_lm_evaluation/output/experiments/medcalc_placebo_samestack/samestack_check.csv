@@ -1,0 +1,15 @@
+kind,model,contrast,n_cases,n_seeds,a_acc_pp,b_acc_pp,diff_pp,cluster95_pp,case95_pp,excludes_zero,R,R_ci95,verdict
+same-stack,qwen,sibling_wrong - no_formula,1100,5,28.05,29.09,-1.04,"[-5.73, 3.38]","[-3.18, 1.15]",False,,,
+same-stack,qwen,correct - no_formula,1100,5,71.35,29.09,42.25,"[32.87, 51.75]","[39.24, 45.27]",True,,,
+same-stack,qwen,correct - sibling_wrong,1100,5,71.35,28.05,43.29,"[34.38, 52.18]","[40.16, 46.38]",True,,,
+same-stack,qwen,R(sibling_wrong),1100,5,28.05,29.09,,,,,-0.025,"[-0.15, 0.08]",collapses
+drift,qwen,no_formula: same-stack - committed,1100,5,29.09,29.2,-0.11,"[-0.96, 0.73]","[-1.04, 0.82]",False,,,
+drift,qwen,correct: same-stack - committed,1100,5,71.35,71.47,-0.13,"[-1.02, 0.75]","[-1.07, 0.82]",False,,,
+drift,qwen,sibling_wrong: same-stack - committed,1100,5,28.05,27.13,0.93,"[-0.38, 2.24]","[-0.07, 1.98]",False,,,
+same-stack,mistral,sibling_wrong - no_formula,1100,5,15.95,21.11,-5.16,"[-9.00, -1.56]","[-7.53, -2.78]",True,,,
+same-stack,mistral,correct - no_formula,1100,5,38.82,21.11,17.71,"[11.27, 24.24]","[14.69, 20.75]",True,,,
+same-stack,mistral,correct - sibling_wrong,1100,5,38.82,15.95,22.87,"[16.71, 29.29]","[19.96, 25.80]",True,,,
+same-stack,mistral,R(sibling_wrong),1100,5,15.95,21.11,,,,,-0.292,"[-0.67, -0.08]",collapses
+drift,mistral,no_formula: same-stack - committed,1100,5,21.11,21.18,-0.07,"[-1.13, 1.00]","[-1.07, 0.93]",False,,,
+drift,mistral,correct: same-stack - committed,1100,5,38.82,39.09,-0.27,"[-1.49, 0.93]","[-1.44, 0.87]",False,,,
+drift,mistral,sibling_wrong: same-stack - committed,1100,5,15.95,16.35,-0.4,"[-1.36, 0.55]","[-1.36, 0.60]",False,,,

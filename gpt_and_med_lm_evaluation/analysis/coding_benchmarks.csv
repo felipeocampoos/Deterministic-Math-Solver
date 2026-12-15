@@ -1,0 +1,5 @@
+family,checkpoint,humaneval,mbpp,source,accessed,note
+qwen,Qwen2.5-7B-Instruct,84.8,79.2,https://qwenlm.github.io/blog/qwen2.5-llm/,2026-10-12,Qwen's own evaluation of the bf16 instruct model
+qwen32b,Qwen2.5-32B-Instruct,88.4,84.0,https://qwenlm.github.io/blog/qwen2.5-llm/,2026-10-12,Qwen's own evaluation of the bf16 instruct model; the paper serves the AWQ 4-bit build
+mistral,Mistral-7B-Instruct-v0.3,35.4,50.4,https://huggingface.co/microsoft/Phi-3.5-mini-instruct,2026-10-12,HumanEval 0-shot and MBPP 3-shot as run by Microsoft for its comparison table
+phi35,Phi-3.5-mini-instruct,62.8,69.6,https://huggingface.co/microsoft/Phi-3.5-mini-instruct,2026-10-12,HumanEval 0-shot and MBPP 3-shot from the model card

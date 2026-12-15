@@ -1,0 +1,31 @@
+checkpoint,family,arm,set,category,count,denominator
+Qwen2.5-7B,qwen,E5,supported,needs reading,224,2200
+Qwen2.5-7B,qwen,E5,supported,invalid code,0,2200
+Qwen2.5-7B,qwen,E5,supported,execution failure,56,2200
+Qwen2.5-7B,qwen,E5,supported,answer-format failure,0,2200
+Qwen2.5-7B,qwen,E5,supported,correct,1920,2200
+Qwen2.5-7B,qwen,E5,unsupported,needs reading,749,3300
+Qwen2.5-7B,qwen,E5,unsupported,invalid code,110,3300
+Qwen2.5-7B,qwen,E5,unsupported,execution failure,72,3300
+Qwen2.5-7B,qwen,E5,unsupported,answer-format failure,2,3300
+Qwen2.5-7B,qwen,E5,unsupported,correct,2367,3300
+Qwen2.5-7B,qwen,E5,all,needs reading,973,5500
+Qwen2.5-7B,qwen,E5,all,invalid code,110,5500
+Qwen2.5-7B,qwen,E5,all,execution failure,128,5500
+Qwen2.5-7B,qwen,E5,all,answer-format failure,2,5500
+Qwen2.5-7B,qwen,E5,all,correct,4287,5500
+Qwen2.5-32B-AWQ,qwen32b,E5,supported,needs reading,10,2200
+Qwen2.5-32B-AWQ,qwen32b,E5,supported,invalid code,0,2200
+Qwen2.5-32B-AWQ,qwen32b,E5,supported,execution failure,24,2200
+Qwen2.5-32B-AWQ,qwen32b,E5,supported,answer-format failure,0,2200
+Qwen2.5-32B-AWQ,qwen32b,E5,supported,correct,2166,2200
+Qwen2.5-32B-AWQ,qwen32b,E5,unsupported,needs reading,450,3300
+Qwen2.5-32B-AWQ,qwen32b,E5,unsupported,invalid code,8,3300
+Qwen2.5-32B-AWQ,qwen32b,E5,unsupported,execution failure,5,3300
+Qwen2.5-32B-AWQ,qwen32b,E5,unsupported,answer-format failure,0,3300
+Qwen2.5-32B-AWQ,qwen32b,E5,unsupported,correct,2837,3300
+Qwen2.5-32B-AWQ,qwen32b,E5,all,needs reading,460,5500
+Qwen2.5-32B-AWQ,qwen32b,E5,all,invalid code,8,5500
+Qwen2.5-32B-AWQ,qwen32b,E5,all,execution failure,29,5500
+Qwen2.5-32B-AWQ,qwen32b,E5,all,answer-format failure,0,5500
+Qwen2.5-32B-AWQ,qwen32b,E5,all,correct,5003,5500

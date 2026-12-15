@@ -1,0 +1,21 @@
+calculator,category
+Estimated Gestational Age,date
+SIRS Criteria,diagnosis
+Albumin Corrected Delta Gap,lab test
+Corrected Calcium,lab test
+Fractional Excretion of Sodium (FENa),lab test
+Free Water Deficit,lab test
+Glomerular Filtration Rate (eGFR),lab test
+LDL Calculated,lab test
+MDRD GFR Equation,lab test
+Body Mass Index (BMI),physical
+Ideal Body Weight,physical
+Maintenance Fluids (Holliday-Segar),physical
+QTc Fridericia Calculator,physical
+Target weight,physical
+CHA2DS2-VASc Score,risk
+CURB-65 Score,risk
+Caprini Score for VTE,risk
+HAS-BLED Score,risk
+Wells Criteria for Pulmonary Embolism,risk
+Glasgow Coma Scale,severity

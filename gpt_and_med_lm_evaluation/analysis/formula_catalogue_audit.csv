@@ -1,0 +1,56 @@
+calculator,status_before,missing_or_wrong,change_made,status_after
+Adjusted Body Weight,incomplete,Ideal body weight formula and its sex branch absent; adds a precondition the benchmark ignores.,"Inlined the two ideal weight formulas, dropped the precondition.",complete
+Albumin Corrected Anion Gap,wrong,"Aliased onto plain Anion Gap, which sometimes applied the albumin correction to plain Anion Gap cases too and gave this calculator no dedicated text of its own.",Gave it its own formula text and removed the plain Anion Gap correction sentence.,complete
+Albumin Corrected Delta Gap,complete,none,none,complete
+Albumin Corrected Delta Ratio,complete,none,none,complete
+Anion Gap,complete,none,none,complete
+APACHE II Score,incomplete,No cutoff for any of the twelve physiology variables; age and chronic health bands misstated; coma scale contribution absent.,Added every band and the coma scale rule.,complete
+Body Mass Index (BMI),complete,none,none,complete
+Body Surface Area Calculator,incomplete,"Offers a second formula that disagrees, without saying which the benchmark uses.",Kept the root formula the benchmark uses and named it.,complete
+CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,complete,none,none,complete
+Calcium Correction for Hypoalbuminemia,complete,none,none,complete
+Caprini Score for Venous Thromboembolism (2005),wrong,Surgery-type branch missing; plaster cast given two weights; seven items absent or misweighted.,Replaced with the benchmark's six groups and weights.,complete
+Centor Score (Modified/McIsaac) for Strep Pharyngitis,complete,none,none,complete
+Charlson Comorbidity Index (CCI),incomplete,Age band worth up to four points absent; graded weights flattened.,Added the five age bands and restated every weight as a branch.,complete
+Child-Pugh Score for Cirrhosis Mortality,complete,none,none,complete
+CKD-EPI Equations for Glomerular Filtration Rate,complete,none,none,complete
+Creatinine Clearance (Cockcroft-Gault Equation),wrong,Weight chosen by an obesity rule; the benchmark chooses it from body mass index.,Replaced with the three index branches and the ideal weight formula.,complete
+CURB-65 Score for Pneumonia Severity,complete,none,none,complete
+Delta Gap,complete,none,none,complete
+Delta Ratio,complete,none,none,complete
+Estimated Date of Conception,complete,none,none,complete
+Estimated Due Date,incomplete,Cycle-length shift absent.,Added the shift by cycle length minus twenty-eight days.,complete
+Estimated Gestational Age,complete,none,none,complete
+FeverPAIN Score for Strep Pharyngitis,complete,none,none,complete
+Fibrosis-4 (FIB-4) Index for Liver Fibrosis,complete,none,none,complete
+Fractional Excretion of Sodium (FENa),complete,none,none,complete
+Framingham Risk Score for Hard Coronary Heart Disease,wrong,Described as a points table and lookup; the benchmark runs a sex-specific regression.,"Replaced with both coefficient sets, the age caps and the risk conversions.",complete
+Free Water Deficit,incomplete,"Two of five body water fractions absent, with no age boundary.",Added all five fractions and the age boundaries.,complete
+Glasgow Coma Score (GCS),incomplete,Convention for a component not mentioned or not testable absent.,Added the full-score convention for such components.,complete
+Glasgow-Blatchford Bleeding Score (GBS),incomplete,"Point ranges given for urea, hemoglobin and pressure without their thresholds.",Added every threshold for the three graded items.,complete
+HAS-BLED Score for Major Bleeding Risk,incomplete,"Thresholds for renal, liver, unstable clotting and alcohol absent.",Added the four thresholds.,complete
+HEART Score for Major Cardiac Events,incomplete,Components given as ranges without the branch that assigns the value.,Added the branch definitions for all five components.,complete
+HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),complete,none,none,complete
+Ideal Body Weight,complete,none,none,complete
+LDL Calculated,complete,none,none,complete
+Maintenance Fluids Calculations,wrong,States the daily rule divided by twenty-four; the benchmark uses the hourly rule.,Replaced with the hourly rule and its two weight boundaries.,complete
+MDRD GFR Equation,complete,none,none,complete
+Mean Arterial Pressure (MAP),complete,none,none,complete
+MELD Na (UNOS/OPTN),incomplete,"Only the sodium adjustment: base equation, bounds, dialysis rule, rounding, gate and cap absent.","Added the bounds, base equation, gate and cap.",complete
+Morphine Milligram Equivalents (MME) Calculator,incomplete,None of the eleven conversion factors given.,Added the eleven factors.,complete
+PERC Rule for Pulmonary Embolism,wrong,Criteria stated in the negative as a rule-out; the benchmark counts the positive criteria.,Restated the criteria as positive and made the answer their count.,complete
+PSI Score: Pneumonia Severity Index for CAP,wrong,Two comorbidity weights too low; the examination and laboratory items named only as groups.,Replaced with all twenty items and their weights.,complete
+QTc Bazett Calculator,incomplete,Does not derive the interval between beats from the heart rate.,Added that convention.,complete
+QTc Framingham Calculator,incomplete,Does not derive the interval between beats from the heart rate.,Added that convention.,complete
+QTc Fridericia Calculator,incomplete,Does not derive the interval between beats from the heart rate.,Added that convention.,complete
+QTc Hodges Calculator,complete,none,none,complete
+QTc Rautaharju Calculator,wrong,Described as a sex-aware correction with unnamed constants; the benchmark uses neither.,Replaced with the benchmark's expression in heart rate.,complete
+Revised Cardiac Risk Index for Pre-Operative Risk,complete,none,none,complete
+Sequential Organ Failure Assessment (SOFA) Score,incomplete,Six organ systems named with ranges but no cutoffs.,"Added every cutoff, with the ventilation and urine output branches.",complete
+Serum Osmolality,wrong,"Aliased onto Osmolal Gap, framed around a measured-minus-calculated gap that needs a measured value the note never supplies, instead of the plain calculated value the benchmark scores.",Gave it its own formula text for the plain calculated value.,complete
+SIRS Criteria,complete,none,none,complete
+Sodium Correction for Hyperglycemia,wrong,Correction constant is 0.016 per unit; the benchmark uses 0.024.,Replaced the constant and named the source.,complete
+Steroid Conversion Calculator,incomplete,"Three of the eight equivalent doses absent, and no conversion step.",Added the three doses and the conversion step.,complete
+Target weight,incomplete,"No formula at all, only a pointer to the question.",Replaced with the target index times height squared.,complete
+Wells' Criteria for DVT,complete,none,none,complete
+Wells' Criteria for Pulmonary Embolism,complete,none,none,complete

@@ -1,0 +1,166 @@
+mapping_seed,target,category,source,forced,same_formula_string
+0,APACHE II Score,risk,Wells Criteria for Pulmonary Embolism,False,False
+0,Adjusted Body Weight,physical,Ideal Body Weight,False,False
+0,Albumin Corrected Anion Gap,lab test,MDRD GFR Equation,False,False
+0,Albumin Corrected Delta Gap,lab test,Fibrosis-4 (FIB-4) Index,False,False
+0,Albumin Corrected Delta Ratio,lab test,Framingham Risk Score,False,False
+0,Anion Gap,lab test,Glomerular Filtration Rate (eGFR),False,False
+0,Body Mass Index (BMI),physical,QTc Rautaharju Calculator,False,False
+0,Body Surface Area,physical,QTc Hodges Calculator,False,False
+0,CHA2DS2-VASc Score,risk,CURB-65 Score,False,False
+0,CURB-65 Score,risk,HEART Score,False,False
+0,Caprini Score for VTE,risk,Glasgow-Blatchford Score,False,False
+0,Centor Criteria (Modified/McIsaac),severity,PSI/PORT Score,False,False
+0,Charlson Comorbidity Index (CCI),risk,APACHE II Score,False,False
+0,Child-Pugh Score,severity,Centor Criteria (Modified/McIsaac),False,False
+0,Corrected Calcium,lab test,Free Water Deficit,False,False
+0,Creatinine Clearance (Cockcroft-Gault),lab test,Anion Gap,False,False
+0,Delta Gap,lab test,Creatinine Clearance (Cockcroft-Gault),False,False
+0,Delta Ratio,lab test,Delta Gap,False,False
+0,Estimated Date of Conception,date,Estimated Due Date,False,False
+0,Estimated Due Date,date,Estimated Gestational Age,False,False
+0,Estimated Gestational Age,date,Estimated Date of Conception,False,False
+0,FeverPAIN Score for Strep Pharyngitis,diagnosis,SIRS Criteria,False,False
+0,Fibrosis-4 (FIB-4) Index,lab test,Albumin Corrected Anion Gap,False,False
+0,Fractional Excretion of Sodium (FENa),lab test,MELD Na (UNOS/OPTN),False,False
+0,Framingham Risk Score,lab test,Sodium Correction for Hyperglycemia,False,False
+0,Free Water Deficit,lab test,Serum Osmolality,False,False
+0,Glasgow Coma Scale,severity,Child-Pugh Score,False,False
+0,Glasgow-Blatchford Score,risk,SOFA Score,False,False
+0,Glomerular Filtration Rate (eGFR),lab test,Corrected Calcium,False,False
+0,HAS-BLED Score,risk,Caprini Score for VTE,False,False
+0,HEART Score,risk,HAS-BLED Score,False,False
+0,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),lab test,LDL Calculated,False,False
+0,Ideal Body Weight,physical,Body Surface Area,False,False
+0,LDL Calculated,lab test,Fractional Excretion of Sodium (FENa),False,False
+0,MDRD GFR Equation,lab test,Delta Ratio,False,False
+0,MELD Na (UNOS/OPTN),lab test,Albumin Corrected Delta Ratio,False,False
+0,Maintenance Fluids (Holliday-Segar),physical,Adjusted Body Weight,False,False
+0,Mean Arterial Pressure (MAP),physical,Maintenance Fluids (Holliday-Segar),False,False
+0,Morphine Milligram Equivalents (MME) Calculator,dosage,Steroid Conversion Calculator,True,False
+0,PERC Rule for PE,diagnosis,FeverPAIN Score for Strep Pharyngitis,False,False
+0,PSI/PORT Score,severity,Glasgow Coma Scale,False,False
+0,QTc Bazett Calculator,physical,Target weight,False,False
+0,QTc Framingham Calculator,physical,QTc Bazett Calculator,False,False
+0,QTc Fridericia Calculator,physical,Mean Arterial Pressure (MAP),False,False
+0,QTc Hodges Calculator,physical,QTc Framingham Calculator,False,False
+0,QTc Rautaharju Calculator,physical,Body Mass Index (BMI),False,False
+0,Revised Cardiac Risk Index for Pre-Operative Risk,risk,Wells Criteria for DVT,False,False
+0,SIRS Criteria,diagnosis,PERC Rule for PE,False,False
+0,SOFA Score,risk,Revised Cardiac Risk Index for Pre-Operative Risk,False,False
+0,Serum Osmolality,lab test,Albumin Corrected Delta Gap,False,False
+0,Sodium Correction for Hyperglycemia,lab test,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),False,False
+0,Steroid Conversion Calculator,dosage,Morphine Milligram Equivalents (MME) Calculator,True,False
+0,Target weight,physical,QTc Fridericia Calculator,False,False
+0,Wells Criteria for DVT,risk,CHA2DS2-VASc Score,False,False
+0,Wells Criteria for Pulmonary Embolism,risk,Charlson Comorbidity Index (CCI),False,False
+1,APACHE II Score,risk,Revised Cardiac Risk Index for Pre-Operative Risk,False,False
+1,Adjusted Body Weight,physical,QTc Bazett Calculator,False,False
+1,Albumin Corrected Anion Gap,lab test,Serum Osmolality,False,False
+1,Albumin Corrected Delta Gap,lab test,Glomerular Filtration Rate (eGFR),False,False
+1,Albumin Corrected Delta Ratio,lab test,MELD Na (UNOS/OPTN),False,False
+1,Anion Gap,lab test,Delta Gap,False,False
+1,Body Mass Index (BMI),physical,QTc Hodges Calculator,False,False
+1,Body Surface Area,physical,Mean Arterial Pressure (MAP),False,False
+1,CHA2DS2-VASc Score,risk,Wells Criteria for Pulmonary Embolism,False,False
+1,CURB-65 Score,risk,SOFA Score,False,False
+1,Caprini Score for VTE,risk,Charlson Comorbidity Index (CCI),False,False
+1,Centor Criteria (Modified/McIsaac),severity,Child-Pugh Score,False,False
+1,Charlson Comorbidity Index (CCI),risk,Wells Criteria for DVT,False,False
+1,Child-Pugh Score,severity,Glasgow Coma Scale,False,False
+1,Corrected Calcium,lab test,Fibrosis-4 (FIB-4) Index,False,False
+1,Creatinine Clearance (Cockcroft-Gault),lab test,Albumin Corrected Delta Ratio,False,False
+1,Delta Gap,lab test,Framingham Risk Score,False,False
+1,Delta Ratio,lab test,Free Water Deficit,False,False
+1,Estimated Date of Conception,date,Estimated Gestational Age,False,False
+1,Estimated Due Date,date,Estimated Date of Conception,False,False
+1,Estimated Gestational Age,date,Estimated Due Date,False,False
+1,FeverPAIN Score for Strep Pharyngitis,diagnosis,PERC Rule for PE,False,False
+1,Fibrosis-4 (FIB-4) Index,lab test,Delta Ratio,False,False
+1,Fractional Excretion of Sodium (FENa),lab test,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),False,False
+1,Framingham Risk Score,lab test,MDRD GFR Equation,False,False
+1,Free Water Deficit,lab test,Creatinine Clearance (Cockcroft-Gault),False,False
+1,Glasgow Coma Scale,severity,PSI/PORT Score,False,False
+1,Glasgow-Blatchford Score,risk,Caprini Score for VTE,False,False
+1,Glomerular Filtration Rate (eGFR),lab test,Albumin Corrected Delta Gap,False,False
+1,HAS-BLED Score,risk,APACHE II Score,False,False
+1,HEART Score,risk,Glasgow-Blatchford Score,False,False
+1,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),lab test,Anion Gap,False,False
+1,Ideal Body Weight,physical,Body Mass Index (BMI),False,False
+1,LDL Calculated,lab test,Corrected Calcium,False,False
+1,MDRD GFR Equation,lab test,LDL Calculated,False,False
+1,MELD Na (UNOS/OPTN),lab test,Fractional Excretion of Sodium (FENa),False,False
+1,Maintenance Fluids (Holliday-Segar),physical,Body Surface Area,False,False
+1,Mean Arterial Pressure (MAP),physical,Adjusted Body Weight,False,False
+1,Morphine Milligram Equivalents (MME) Calculator,dosage,Steroid Conversion Calculator,True,False
+1,PERC Rule for PE,diagnosis,SIRS Criteria,False,False
+1,PSI/PORT Score,severity,Centor Criteria (Modified/McIsaac),False,False
+1,QTc Bazett Calculator,physical,Target weight,False,False
+1,QTc Framingham Calculator,physical,QTc Fridericia Calculator,False,False
+1,QTc Fridericia Calculator,physical,QTc Rautaharju Calculator,False,False
+1,QTc Hodges Calculator,physical,QTc Framingham Calculator,False,False
+1,QTc Rautaharju Calculator,physical,Maintenance Fluids (Holliday-Segar),False,False
+1,Revised Cardiac Risk Index for Pre-Operative Risk,risk,HEART Score,False,False
+1,SIRS Criteria,diagnosis,FeverPAIN Score for Strep Pharyngitis,False,False
+1,SOFA Score,risk,CURB-65 Score,False,False
+1,Serum Osmolality,lab test,Sodium Correction for Hyperglycemia,False,False
+1,Sodium Correction for Hyperglycemia,lab test,Albumin Corrected Anion Gap,False,False
+1,Steroid Conversion Calculator,dosage,Morphine Milligram Equivalents (MME) Calculator,True,False
+1,Target weight,physical,Ideal Body Weight,False,False
+1,Wells Criteria for DVT,risk,CHA2DS2-VASc Score,False,False
+1,Wells Criteria for Pulmonary Embolism,risk,HAS-BLED Score,False,False
+2,APACHE II Score,risk,Charlson Comorbidity Index (CCI),False,False
+2,Adjusted Body Weight,physical,Target weight,False,False
+2,Albumin Corrected Anion Gap,lab test,Free Water Deficit,False,False
+2,Albumin Corrected Delta Gap,lab test,MDRD GFR Equation,False,False
+2,Albumin Corrected Delta Ratio,lab test,Fractional Excretion of Sodium (FENa),False,False
+2,Anion Gap,lab test,Albumin Corrected Delta Gap,False,False
+2,Body Mass Index (BMI),physical,Adjusted Body Weight,False,False
+2,Body Surface Area,physical,Body Mass Index (BMI),False,False
+2,CHA2DS2-VASc Score,risk,Wells Criteria for Pulmonary Embolism,False,False
+2,CURB-65 Score,risk,SOFA Score,False,False
+2,Caprini Score for VTE,risk,Revised Cardiac Risk Index for Pre-Operative Risk,False,False
+2,Centor Criteria (Modified/McIsaac),severity,Glasgow Coma Scale,False,False
+2,Charlson Comorbidity Index (CCI),risk,Glasgow-Blatchford Score,False,False
+2,Child-Pugh Score,severity,Centor Criteria (Modified/McIsaac),False,False
+2,Corrected Calcium,lab test,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),False,False
+2,Creatinine Clearance (Cockcroft-Gault),lab test,Corrected Calcium,False,False
+2,Delta Gap,lab test,Fibrosis-4 (FIB-4) Index,False,False
+2,Delta Ratio,lab test,LDL Calculated,False,False
+2,Estimated Date of Conception,date,Estimated Due Date,False,False
+2,Estimated Due Date,date,Estimated Gestational Age,False,False
+2,Estimated Gestational Age,date,Estimated Date of Conception,False,False
+2,FeverPAIN Score for Strep Pharyngitis,diagnosis,SIRS Criteria,False,False
+2,Fibrosis-4 (FIB-4) Index,lab test,Delta Ratio,False,False
+2,Fractional Excretion of Sodium (FENa),lab test,Sodium Correction for Hyperglycemia,False,False
+2,Framingham Risk Score,lab test,MELD Na (UNOS/OPTN),False,False
+2,Free Water Deficit,lab test,Albumin Corrected Anion Gap,False,False
+2,Glasgow Coma Scale,severity,PSI/PORT Score,False,False
+2,Glasgow-Blatchford Score,risk,HEART Score,False,False
+2,Glomerular Filtration Rate (eGFR),lab test,Creatinine Clearance (Cockcroft-Gault),False,False
+2,HAS-BLED Score,risk,Caprini Score for VTE,False,False
+2,HEART Score,risk,APACHE II Score,False,False
+2,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),lab test,Delta Gap,False,False
+2,Ideal Body Weight,physical,QTc Hodges Calculator,False,False
+2,LDL Calculated,lab test,Serum Osmolality,False,False
+2,MDRD GFR Equation,lab test,Glomerular Filtration Rate (eGFR),False,False
+2,MELD Na (UNOS/OPTN),lab test,Anion Gap,False,False
+2,Maintenance Fluids (Holliday-Segar),physical,QTc Bazett Calculator,False,False
+2,Mean Arterial Pressure (MAP),physical,QTc Framingham Calculator,False,False
+2,Morphine Milligram Equivalents (MME) Calculator,dosage,Steroid Conversion Calculator,True,False
+2,PERC Rule for PE,diagnosis,FeverPAIN Score for Strep Pharyngitis,False,False
+2,PSI/PORT Score,severity,Child-Pugh Score,False,False
+2,QTc Bazett Calculator,physical,Ideal Body Weight,False,False
+2,QTc Framingham Calculator,physical,QTc Rautaharju Calculator,False,False
+2,QTc Fridericia Calculator,physical,Maintenance Fluids (Holliday-Segar),False,False
+2,QTc Hodges Calculator,physical,QTc Fridericia Calculator,False,False
+2,QTc Rautaharju Calculator,physical,Mean Arterial Pressure (MAP),False,False
+2,Revised Cardiac Risk Index for Pre-Operative Risk,risk,CURB-65 Score,False,False
+2,SIRS Criteria,diagnosis,PERC Rule for PE,False,False
+2,SOFA Score,risk,Wells Criteria for DVT,False,False
+2,Serum Osmolality,lab test,Framingham Risk Score,False,False
+2,Sodium Correction for Hyperglycemia,lab test,Albumin Corrected Delta Ratio,False,False
+2,Steroid Conversion Calculator,dosage,Morphine Milligram Equivalents (MME) Calculator,True,False
+2,Target weight,physical,Body Surface Area,False,False
+2,Wells Criteria for DVT,risk,CHA2DS2-VASc Score,False,False
+2,Wells Criteria for Pulmonary Embolism,risk,HAS-BLED Score,False,False

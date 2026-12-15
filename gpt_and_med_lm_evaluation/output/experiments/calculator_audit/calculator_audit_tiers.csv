@@ -1,0 +1,7 @@
+family,tier,group,A3_acc,n_case_seed,E1_acc,E4_acc,n_calculators
+qwen,A,no issue identified,76.54,3900,27.18,75.85,39
+qwen,C,other concern,71.92,1200,32.58,75.0,12
+qwen,S,replaced by guideline,28.25,400,22.75,71.0,4
+qwen32b,A,no issue identified,86.82,3900,45.56,91.18,39
+qwen32b,C,other concern,88.25,1200,48.5,88.58,12
+qwen32b,S,replaced by guideline,36.5,400,25.0,90.0,4

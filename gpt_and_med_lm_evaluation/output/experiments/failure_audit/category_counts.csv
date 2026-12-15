@@ -1,0 +1,11 @@
+checkpoint,family,stratum,category,count,uncertain,formula_underspecified,sample_size
+Qwen2.5-32B-AWQ,qwen32b,error,execution failure,15,0,0,20
+Qwen2.5-32B-AWQ,qwen32b,error,invalid code,5,0,0,20
+Qwen2.5-32B-AWQ,qwen32b,needs_reading,incorrect formula translation,4,0,0,60
+Qwen2.5-32B-AWQ,qwen32b,needs_reading,wrong branch,24,0,0,60
+Qwen2.5-32B-AWQ,qwen32b,needs_reading,wrong variables or units,32,0,7,60
+Qwen2.5-7B,qwen,error,execution failure,13,0,0,20
+Qwen2.5-7B,qwen,error,invalid code,7,0,0,20
+Qwen2.5-7B,qwen,needs_reading,incorrect formula translation,5,0,0,60
+Qwen2.5-7B,qwen,needs_reading,wrong branch,10,0,0,60
+Qwen2.5-7B,qwen,needs_reading,wrong variables or units,45,0,0,60

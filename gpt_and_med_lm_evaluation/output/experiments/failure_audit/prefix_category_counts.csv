@@ -1,0 +1,15 @@
+checkpoint,family,stratum,category,count,uncertain,sample_size
+Qwen2.5-32B-AWQ,qwen32b,runtime_error,r_date_error,9,0,20
+Qwen2.5-32B-AWQ,qwen32b,runtime_error,r_name_error,11,0,20
+Qwen2.5-32B-AWQ,qwen32b,wrong_value,a_formula_transcription,2,0,60
+Qwen2.5-32B-AWQ,qwen32b,wrong_value,b_wrong_variable_or_unit,12,0,60
+Qwen2.5-32B-AWQ,qwen32b,wrong_value,c_wrong_branch_or_boundary,1,0,60
+Qwen2.5-32B-AWQ,qwen32b,wrong_value,e_other_alias_formula,20,0,60
+Qwen2.5-32B-AWQ,qwen32b,wrong_value,e_other_formula_underspecified,25,2,60
+Qwen2.5-7B,qwen,runtime_error,r_date_error,8,0,20
+Qwen2.5-7B,qwen,runtime_error,r_name_error,12,0,20
+Qwen2.5-7B,qwen,wrong_value,a_formula_transcription,1,0,60
+Qwen2.5-7B,qwen,wrong_value,b_wrong_variable_or_unit,17,0,60
+Qwen2.5-7B,qwen,wrong_value,c_wrong_branch_or_boundary,4,0,60
+Qwen2.5-7B,qwen,wrong_value,e_other_alias_formula,15,0,60
+Qwen2.5-7B,qwen,wrong_value,e_other_formula_underspecified,23,0,60

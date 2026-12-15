@@ -1,0 +1,6 @@
+order,category,resolved,rule
+1,correct,mechanical,is_correct is true
+2,invalid code,mechanical,"tool_status in {program_invalid, program_rejected}: no program, or refused before execution"
+3,execution failure,mechanical,tool_status == program_error: the sandbox ran the program and it raised
+4,answer-format failure,mechanical,"tool_status == program_bad_return, or a non-numeric program_answer_kind for a decimal or integer case, or computed with no parsed_prediction"
+5,needs reading,by reading,"a scorable value came back and missed the gold answer; split by hand into incorrect formula translation, wrong variables or units, wrong branch"

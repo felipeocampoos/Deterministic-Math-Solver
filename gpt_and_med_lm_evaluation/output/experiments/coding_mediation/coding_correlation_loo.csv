@@ -1,0 +1,13 @@
+dropped,mediator,pearson,spearman
+qwen,valid_program_rate,0.9715760402165265,1.0
+qwen,humaneval,0.9505932381913003,1.0
+qwen,mbpp,0.9681737878635336,1.0
+qwen32b,valid_program_rate,0.9431457721644076,0.5
+qwen32b,humaneval,0.8649425241752392,0.5
+qwen32b,mbpp,0.9215810333645148,0.5
+mistral,valid_program_rate,0.7034935038558884,0.5
+mistral,humaneval,0.42192812118421374,0.5
+mistral,mbpp,0.5962247570932935,0.5
+phi35,valid_program_rate,0.9976204160501946,1.0
+phi35,humaneval,0.9822499535777338,1.0
+phi35,mbpp,0.9931566233574651,1.0

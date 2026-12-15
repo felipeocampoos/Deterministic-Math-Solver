@@ -1,0 +1,44 @@
+family,checkpoint,arm,arm_name,calculator_name,variant,revised_cutpoints,scorable_rows,crossings_current,crossings_revised,crossing_pct_current,crossing_pct_revised,low_n
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Anion Gap,decision_cutpoint,12>,10,5,5,50.0,50.0,True
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Anion Gap,decision_cutpoint,12>,29,25,25,86.21,86.21,False
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Anion Gap,decision_cutpoint,12>,68,63,63,92.65,92.65,False
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Anion Gap,decision_cutpoint,12>,40,25,25,62.5,62.5,False
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Anion Gap,decision_cutpoint,12>,5,0,0,0.0,0.0,True
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Anion Gap,decision_cutpoint,12>,14,9,9,64.29,64.29,True
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Anion Gap,decision_cutpoint,12>,38,0,0,0.0,0.0,False
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Anion Gap,decision_cutpoint,12>,14,10,10,71.43,71.43,True
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Anion Gap,decision_cutpoint,12>,5,5,5,100.0,100.0,True
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Anion Gap,decision_cutpoint,12>,61,59,59,96.72,96.72,False
+phi35,Phi-3.5-mini,E4,Program-Solve,Anion Gap,decision_cutpoint,12>,5,5,5,100.0,100.0,True
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Wells' Criteria for DVT,decision_cutpoint,2>=,30,10,10,33.33,33.33,False
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for DVT,decision_cutpoint,2>=,83,41,39,49.4,46.99,False
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for DVT,decision_cutpoint,2>=,9,2,2,22.22,22.22,True
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Wells' Criteria for DVT,decision_cutpoint,2>=,5,0,0,0.0,0.0,True
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for DVT,decision_cutpoint,2>=,77,18,18,23.38,23.38,False
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Wells' Criteria for DVT,decision_cutpoint,2>=,15,0,0,0.0,0.0,True
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for DVT,decision_cutpoint,2>=,61,14,14,22.95,22.95,False
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for DVT,decision_cutpoint,2>=,83,34,33,40.96,39.76,False
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for DVT,decision_cutpoint,2>=,62,52,52,83.87,83.87,False
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for DVT,decision_cutpoint,2>=,39,10,10,25.64,25.64,False
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for DVT,decision_cutpoint,2>=,85,33,32,38.82,37.65,False
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for DVT,decision_cutpoint,2>=,46,9,5,19.57,10.87,False
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,24,10,5,41.67,20.83,False
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,76,27,28,35.53,36.84,False
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,32,20,5,62.5,15.62,False
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,50,22,26,44.0,52.0,False
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,29,14,9,48.28,31.03,False
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,85,46,40,54.12,47.06,False
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,38,23,12,60.53,31.58,False
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,53,44,27,83.02,50.94,False
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,78,40,27,51.28,34.62,False
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,decision_cutpoint,4>,46,46,11,100.0,23.91,False
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,24,10,10,41.67,41.67,False
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,76,27,43,35.53,56.58,False
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,32,20,25,62.5,78.12,False
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,50,22,34,44.0,68.0,False
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,29,14,19,48.28,65.52,False
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,85,46,63,54.12,74.12,False
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,38,23,35,60.53,92.11,False
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,53,44,52,83.02,98.11,False
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,78,40,52,51.28,66.67,False
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,three_tier_plus_decision_cutpoint,2>=;4>;6>,46,46,46,100.0,100.0,False

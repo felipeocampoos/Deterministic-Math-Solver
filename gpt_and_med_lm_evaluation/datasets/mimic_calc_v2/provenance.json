@@ -1,0 +1,12 @@
+{
+ "clinical": "MIMIC-IV v3.1 (hosp, icu), PhysioNet, credentialed access under the PhysioNet DUA",
+ "notes": "MIMIC-IV-Note v2.2 (discharge summaries), PhysioNet, same DUA",
+ "concepts": "mimic-code concepts (MIT-LCP/mimic-code, mimiciv_derived schema) built into DuckDB",
+ "licence": "PhysioNet Credentialed Health Data License 1.5.0; cases never leave the cluster, only this script, counts and result CSVs are published",
+ "set": "v2",
+ "seed": 20261028,
+ "per_calculator": 20,
+ "max_note_words": 1500,
+ "tolerance": 0.05,
+ "ldl_concept_tolerance_mg_dl": 1.0
+}

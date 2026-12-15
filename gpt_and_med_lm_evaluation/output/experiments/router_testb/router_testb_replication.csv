@@ -1,0 +1,19 @@
+family,model,testb_T1_share,testb_T1_acc,testb_T2_share,testb_T2_acc,testb_T1_minus_T2,testb_cluster95,test_T1_acc,test_T2_acc,test_T1_minus_T2,separates_on_testb,variant
+qwen,Qwen2.5-7B,29.54,89.38,27.14,45.19,44.18,"[33.41, 54.82]",92.7,47.33,45.37,True,gold (measured)
+qwen,Qwen2.5-7B,30.84,89.82,27.41,45.41,44.42,"[33.90, 54.95]",92.84,47.33,45.51,True,extract
+qwen32b,Qwen2.5-32B-AWQ,42.61,95.59,16.59,65.46,30.13,"[15.13, 48.49]",95.79,56.4,39.39,True,gold (measured)
+qwen32b,Qwen2.5-32B-AWQ,43.98,95.31,16.77,65.83,29.48,"[14.56, 48.03]",95.87,56.4,39.47,True,extract
+mistral,Mistral-7B-v0.3,7.85,81.63,29.65,24.25,57.38,"[45.24, 67.92]",75.75,31.21,44.54,True,gold (measured)
+mistral,Mistral-7B-v0.3,9.47,84.78,32.06,24.59,60.19,"[49.11, 69.75]",77.12,31.17,45.95,True,extract
+phi35,Phi-3.5-mini,17.19,85.35,28.03,46.42,38.93,"[25.77, 51.02]",86.91,48.46,38.45,True,gold (measured)
+phi35,Phi-3.5-mini,19.38,85.78,31.04,43.27,42.51,"[29.62, 54.50]",87.8,44.85,42.95,True,extract
+qwencoder,Qwen2.5-Coder-7B,26.06,92.51,26.13,55.24,37.27,"[23.94, 51.08]",92.81,62.82,29.99,True,gold (measured)
+qwencoder,Qwen2.5-Coder-7B,26.44,91.93,26.92,54.98,36.94,"[23.95, 50.07]",92.99,62.73,30.26,True,extract
+qwen72b,Qwen2.5-72B-AWQ,40.73,95.52,16.2,67.34,28.18,"[12.06, 48.14]",98.13,65.82,32.31,True,gold (measured)
+qwen72b,Qwen2.5-72B-AWQ,41.35,95.37,16.2,67.34,28.02,"[11.99, 48.67]",98.13,66.03,32.1,True,extract
+llama,Llama-3.1-8B,21.11,87.9,27.41,42.94,44.96,"[33.63, 56.64]",85.29,40.51,44.78,True,gold (measured)
+llama,Llama-3.1-8B,21.62,88.19,27.97,42.73,45.46,"[34.51, 56.86]",85.39,40.31,45.08,True,extract
+medgemma4b,MedGemma-4B,15.78,79.19,28.12,38.61,40.58,"[26.17, 53.17]",85.18,41.82,43.36,True,gold (measured)
+medgemma4b,MedGemma-4B,15.89,79.33,28.21,38.81,40.52,"[26.06, 53.39]",85.18,41.82,43.36,True,extract
+medgemma27b,MedGemma-27B,37.48,93.87,18.12,59.82,34.05,"[19.42, 50.05]",95.14,57.25,37.89,True,gold (measured)
+medgemma27b,MedGemma-27B,38.01,93.66,18.25,60.1,33.56,"[18.86, 49.09]",95.16,57.25,37.91,True,extract

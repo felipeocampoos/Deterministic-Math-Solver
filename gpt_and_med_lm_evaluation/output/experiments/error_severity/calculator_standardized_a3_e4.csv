@@ -1,0 +1,14 @@
+family,checkpoint,output_type,metric_kind,shared_calculators,a3_median_of_calculator_medians,e4_median_of_calculator_medians,median_calculator_difference,calculators_e4_larger,calculators_e4_larger_pct
+mistral,Mistral-7B-v0.3,date,date_days,3,65.0,87.0,30.0,2,66.67
+mistral,Mistral-7B-v0.3,decimal,relative_pct,31,48.12,400.3,60.696,23,74.19
+mistral,Mistral-7B-v0.3,decimal,zero_gold_absolute,2,221.0,14486.5,14265.5,2,100.0
+mistral,Mistral-7B-v0.3,integer,integer_points,17,1.0,2.0,0.0,6,35.29
+phi35,Phi-3.5-mini,date,date_days,2,141.0,150.0,9.0,1,50.0
+phi35,Phi-3.5-mini,decimal,relative_pct,25,74.8,90.0,9.908,16,64.0
+phi35,Phi-3.5-mini,decimal,zero_gold_absolute,1,2.5,2.5,0.0,0,0.0
+phi35,Phi-3.5-mini,integer,integer_points,17,2.0,1.0,0.0,2,11.76
+qwen,Qwen2.5-7B,date,date_days,1,28.0,91.0,63.0,1,100.0
+qwen,Qwen2.5-7B,decimal,relative_pct,17,58.333,68.692,-7.147,7,41.18
+qwen,Qwen2.5-7B,integer,integer_points,16,1.0,1.0,0.0,3,18.75
+qwen32b,Qwen2.5-32B-AWQ,decimal,relative_pct,5,50.0,90.323,0.69,3,60.0
+qwen32b,Qwen2.5-32B-AWQ,integer,integer_points,14,1.0,1.0,0.0,5,35.71

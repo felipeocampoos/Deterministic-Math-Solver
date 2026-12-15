@@ -1,0 +1,13 @@
+{
+  "Qwen/Qwen2-7B-Instruct": "f2826a00ceef68f0f2b946d945ecc0477ce4450c",
+  "Qwen/Qwen2.5-32B-Instruct-AWQ": "5c7cb76a268fc6cfbb9c4777eb24ba6e27f9ee6c",
+  "Qwen/Qwen2.5-72B-Instruct-AWQ": "698703eae6604af048a3d2f509995dc302088217",
+  "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "Qwen/Qwen2.5-Coder-7B-Instruct": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "google/medgemma-27b-text-it": "5b667cf2ddcf064085bc90952edb35a0edbfb79c",
+  "google/medgemma-4b-it": "290cda5eeccbee130f987c4ad74a59ae6f196408",
+  "meta-llama/Llama-3.1-8B-Instruct": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "microsoft/Phi-3.5-mini-instruct": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "mistralai/Mistral-7B-Instruct-v0.3": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "openai/gpt-oss-120b": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a"
+}

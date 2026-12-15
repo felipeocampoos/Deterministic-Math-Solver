@@ -1,0 +1,5 @@
+comparison,families,agree,pct_agreement,kappa,statistic
+Angelo vs Tjasa,12,11,91.7,0.8,Cohen
+Angelo vs Feras,13,12,92.3,0.755,Cohen
+Tjasa vs Feras,12,10,83.3,0.571,Cohen
+all three,12,10,83.3,0.704,Fleiss

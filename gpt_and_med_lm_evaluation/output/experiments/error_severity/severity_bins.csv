@@ -1,0 +1,203 @@
+family,checkpoint,arm,arm_name,output_type,metric_kind,severity_bin,count,wrong_rows,pct_of_wrong
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,date,date_days,1-6 days,11,300,3.67
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,date,date_days,7-30 days,28,300,9.33
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,date,date_days,>30 days,154,300,51.33
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,date,no scorable value,no scorable value,107,300,35.67
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,25-100%,674,1913,35.23
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,5-25%,439,1913,22.95
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,>100%,212,1913,11.08
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,>=10x over,303,1913,15.84
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,>=10x under,102,1913,5.33
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,predicted 0,34,1913,1.78
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,relative_pct,sign flip,137,1913,7.16
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,zero_gold_absolute,<=1,7,1913,0.37
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,decimal,zero_gold_absolute,>=5,5,1913,0.26
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,integer,integer_points,<=1,555,1139,48.73
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,integer,integer_points,>1-<5,303,1139,26.6
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,integer,integer_points,>=5,281,1139,24.67
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,decimal,no scorable value,no scorable value,1756,1781,98.6
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,decimal,relative_pct,25-100%,5,1781,0.28
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,decimal,relative_pct,>=10x under,5,1781,0.28
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,decimal,relative_pct,sign flip,15,1781,0.84
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,integer,no scorable value,no scorable value,1800,1800,100.0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,no scorable value,no scorable value,305,1713,17.81
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,25-100%,516,1713,30.12
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,5-25%,187,1713,10.92
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,>100%,278,1713,16.23
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,>=10x over,193,1713,11.27
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,>=10x under,140,1713,8.17
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,predicted 0,9,1713,0.53
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,relative_pct,sign flip,74,1713,4.32
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,zero_gold_absolute,>1-<5,8,1713,0.47
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,decimal,zero_gold_absolute,>=5,3,1713,0.18
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,integer,integer_points,<=1,447,1563,28.6
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,integer,integer_points,>1-<5,573,1563,36.66
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,integer,integer_points,>=5,542,1563,34.68
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,integer,no scorable value,no scorable value,1,1563,0.06
+mistral,Mistral-7B-v0.3,E4,Program-Solve,date,date_days,1-6 days,5,173,2.89
+mistral,Mistral-7B-v0.3,E4,Program-Solve,date,date_days,7-30 days,47,173,27.17
+mistral,Mistral-7B-v0.3,E4,Program-Solve,date,date_days,>30 days,82,173,47.4
+mistral,Mistral-7B-v0.3,E4,Program-Solve,date,no scorable value,no scorable value,39,173,22.54
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,no scorable value,no scorable value,790,2122,37.23
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,relative_pct,25-100%,245,2122,11.55
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,relative_pct,5-25%,69,2122,3.25
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,relative_pct,>100%,145,2122,6.83
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,relative_pct,>=10x over,452,2122,21.3
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,relative_pct,>=10x under,164,2122,7.73
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,relative_pct,sign flip,244,2122,11.5
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,zero_gold_absolute,>1-<5,9,2122,0.42
+mistral,Mistral-7B-v0.3,E4,Program-Solve,decimal,zero_gold_absolute,>=5,4,2122,0.19
+mistral,Mistral-7B-v0.3,E4,Program-Solve,integer,integer_points,<=1,230,1476,15.58
+mistral,Mistral-7B-v0.3,E4,Program-Solve,integer,integer_points,>1-<5,173,1476,11.72
+mistral,Mistral-7B-v0.3,E4,Program-Solve,integer,integer_points,>=5,149,1476,10.09
+mistral,Mistral-7B-v0.3,E4,Program-Solve,integer,no scorable value,no scorable value,924,1476,62.6
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,date,date_days,1-6 days,22,276,7.97
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,date,date_days,7-30 days,71,276,25.72
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,date,date_days,>30 days,183,276,66.3
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,no scorable value,no scorable value,1,1187,0.08
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,25-100%,443,1187,37.32
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,5-25%,190,1187,16.01
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,>100%,103,1187,8.68
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,>=10x over,104,1187,8.76
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,>=10x under,180,1187,15.16
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,predicted 0,24,1187,2.02
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,relative_pct,sign flip,132,1187,11.12
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,zero_gold_absolute,>1-<5,9,1187,0.76
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,decimal,zero_gold_absolute,>=5,1,1187,0.08
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,integer,integer_points,<=1,408,1123,36.33
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,integer,integer_points,>1-<5,356,1123,31.7
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,integer,integer_points,>=5,359,1123,31.97
+phi35,Phi-3.5-mini,A5,Extract-Solve library,date,no scorable value,no scorable value,151,151,100.0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,decimal,no scorable value,no scorable value,1597,1622,98.46
+phi35,Phi-3.5-mini,A5,Extract-Solve library,decimal,relative_pct,25-100%,10,1622,0.62
+phi35,Phi-3.5-mini,A5,Extract-Solve library,decimal,relative_pct,>100%,5,1622,0.31
+phi35,Phi-3.5-mini,A5,Extract-Solve library,decimal,relative_pct,predicted 0,5,1622,0.31
+phi35,Phi-3.5-mini,A5,Extract-Solve library,decimal,relative_pct,sign flip,5,1622,0.31
+phi35,Phi-3.5-mini,A5,Extract-Solve library,integer,no scorable value,no scorable value,1800,1800,100.0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,date,date_days,1-6 days,1,148,0.68
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,date,no scorable value,no scorable value,147,148,99.32
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,no scorable value,no scorable value,90,1552,5.8
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,25-100%,533,1552,34.34
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,5-25%,220,1552,14.18
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,>100%,195,1552,12.56
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,>=10x over,196,1552,12.63
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,>=10x under,262,1552,16.88
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,predicted 0,14,1552,0.9
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,relative_pct,sign flip,31,1552,2.0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,decimal,zero_gold_absolute,>1-<5,11,1552,0.71
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,integer,integer_points,<=1,493,1537,32.08
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,integer,integer_points,>1-<5,484,1537,31.49
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,integer,integer_points,>=5,560,1537,36.43
+phi35,Phi-3.5-mini,E4,Program-Solve,date,date_days,1-6 days,19,198,9.6
+phi35,Phi-3.5-mini,E4,Program-Solve,date,date_days,7-30 days,1,198,0.51
+phi35,Phi-3.5-mini,E4,Program-Solve,date,date_days,>30 days,127,198,64.14
+phi35,Phi-3.5-mini,E4,Program-Solve,date,no scorable value,no scorable value,51,198,25.76
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,no scorable value,no scorable value,230,1071,21.48
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,25-100%,195,1071,18.21
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,5-25%,123,1071,11.48
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,>100%,95,1071,8.87
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,>=10x over,148,1071,13.82
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,>=10x under,89,1071,8.31
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,predicted 0,9,1071,0.84
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,relative_pct,sign flip,172,1071,16.06
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,zero_gold_absolute,<=1,5,1071,0.47
+phi35,Phi-3.5-mini,E4,Program-Solve,decimal,zero_gold_absolute,>1-<5,5,1071,0.47
+phi35,Phi-3.5-mini,E4,Program-Solve,integer,integer_points,<=1,205,1089,18.82
+phi35,Phi-3.5-mini,E4,Program-Solve,integer,integer_points,>1-<5,183,1089,16.8
+phi35,Phi-3.5-mini,E4,Program-Solve,integer,integer_points,>=5,106,1089,9.73
+phi35,Phi-3.5-mini,E4,Program-Solve,integer,no scorable value,no scorable value,595,1089,54.64
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,date,date_days,1-6 days,33,197,16.75
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,date,date_days,7-30 days,93,197,47.21
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,date,date_days,>30 days,70,197,35.53
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,date,no scorable value,no scorable value,1,197,0.51
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,25-100%,232,642,36.14
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,5-25%,174,642,27.1
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,>100%,29,642,4.52
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,>=10x over,79,642,12.31
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,>=10x under,39,642,6.07
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,predicted 0,25,642,3.89
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,decimal,relative_pct,sign flip,64,642,9.97
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,integer,integer_points,<=1,387,700,55.29
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,integer,integer_points,>1-<5,183,700,26.14
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,integer,integer_points,>=5,130,700,18.57
+qwen,Qwen2.5-7B,A5,Extract-Solve library,date,date_days,>30 days,5,5,100.0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,decimal,no scorable value,no scorable value,1534,1559,98.4
+qwen,Qwen2.5-7B,A5,Extract-Solve library,decimal,relative_pct,25-100%,10,1559,0.64
+qwen,Qwen2.5-7B,A5,Extract-Solve library,decimal,relative_pct,>100%,5,1559,0.32
+qwen,Qwen2.5-7B,A5,Extract-Solve library,decimal,relative_pct,sign flip,10,1559,0.64
+qwen,Qwen2.5-7B,A5,Extract-Solve library,integer,no scorable value,no scorable value,1800,1800,100.0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,date,date_days,1-6 days,21,34,61.76
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,date,date_days,7-30 days,8,34,23.53
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,date,date_days,>30 days,5,34,14.71
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,no scorable value,no scorable value,146,1411,10.35
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,25-100%,468,1411,33.17
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,5-25%,227,1411,16.09
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,>100%,181,1411,12.83
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,>=10x over,192,1411,13.61
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,>=10x under,58,1411,4.11
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,predicted 0,54,1411,3.83
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,relative_pct,sign flip,76,1411,5.39
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,zero_gold_absolute,>1-<5,8,1411,0.57
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,decimal,zero_gold_absolute,>=5,1,1411,0.07
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,integer,integer_points,<=1,456,1477,30.87
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,integer,integer_points,>1-<5,517,1477,35.0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,integer,integer_points,>=5,490,1477,33.18
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,integer,no scorable value,no scorable value,14,1477,0.95
+qwen,Qwen2.5-7B,E4,Program-Solve,date,date_days,>30 days,5,201,2.49
+qwen,Qwen2.5-7B,E4,Program-Solve,date,no scorable value,no scorable value,196,201,97.51
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,no scorable value,no scorable value,18,409,4.4
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,25-100%,140,409,34.23
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,5-25%,59,409,14.43
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,>100%,40,409,9.78
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,>=10x over,98,409,23.96
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,>=10x under,34,409,8.31
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,predicted 0,2,409,0.49
+qwen,Qwen2.5-7B,E4,Program-Solve,decimal,relative_pct,sign flip,18,409,4.4
+qwen,Qwen2.5-7B,E4,Program-Solve,integer,integer_points,<=1,364,748,48.66
+qwen,Qwen2.5-7B,E4,Program-Solve,integer,integer_points,>1-<5,148,748,19.79
+qwen,Qwen2.5-7B,E4,Program-Solve,integer,integer_points,>=5,83,748,11.1
+qwen,Qwen2.5-7B,E4,Program-Solve,integer,no scorable value,no scorable value,153,748,20.45
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,date,date_days,1-6 days,36,141,25.53
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,date,date_days,7-30 days,92,141,65.25
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,date,date_days,>30 days,13,141,9.22
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,25-100%,148,405,36.54
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,5-25%,103,405,25.43
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,>100%,37,405,9.14
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,>=10x over,44,405,10.86
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,>=10x under,14,405,3.46
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,predicted 0,29,405,7.16
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,decimal,relative_pct,sign flip,30,405,7.41
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,integer,integer_points,<=1,250,363,68.87
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,integer,integer_points,>1-<5,63,363,17.36
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,integer,integer_points,>=5,50,363,13.77
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,decimal,no scorable value,no scorable value,1545,1555,99.36
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,decimal,relative_pct,>100%,5,1555,0.32
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,decimal,relative_pct,sign flip,5,1555,0.32
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,integer,no scorable value,no scorable value,1800,1800,100.0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,date,date_days,1-6 days,21,22,95.45
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,date,date_days,7-30 days,1,22,4.55
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,no scorable value,no scorable value,148,1334,11.09
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,25-100%,441,1334,33.06
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,5-25%,216,1334,16.19
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,>100%,164,1334,12.29
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,>=10x over,198,1334,14.84
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,>=10x under,134,1334,10.04
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,predicted 0,5,1334,0.37
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,relative_pct,sign flip,18,1334,1.35
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,decimal,zero_gold_absolute,>1-<5,10,1334,0.75
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,integer,integer_points,<=1,445,1379,32.27
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,integer,integer_points,>1-<5,464,1379,33.65
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,integer,integer_points,>=5,454,1379,32.92
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,integer,no scorable value,no scorable value,16,1379,1.16
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,date,no scorable value,no scorable value,20,20,100.0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,no scorable value,no scorable value,5,151,3.31
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,relative_pct,25-100%,30,151,19.87
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,relative_pct,5-25%,5,151,3.31
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,relative_pct,>100%,5,151,3.31
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,relative_pct,>=10x over,80,151,52.98
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,relative_pct,>=10x under,21,151,13.91
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,decimal,relative_pct,sign flip,5,151,3.31
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,integer,integer_points,<=1,183,350,52.29
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,integer,integer_points,>1-<5,141,350,40.29
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,integer,integer_points,>=5,15,350,4.29
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,integer,no scorable value,no scorable value,11,350,3.14

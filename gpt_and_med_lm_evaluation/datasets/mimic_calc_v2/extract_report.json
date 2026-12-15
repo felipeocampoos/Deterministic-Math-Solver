@@ -1,0 +1,89 @@
+{
+ "CKD-EPI Equations for Glomerular Filtration Rate": {
+  "stays": 64566,
+  "candidates": 64566,
+  "agree_with_concept": 64566
+ },
+ "Sodium Correction for Hyperglycemia": {
+  "stays": 64538,
+  "candidates": 64538,
+  "agree_with_concept": 64538
+ },
+ "Delta Gap": {
+  "stays": 64539,
+  "candidates": 64539,
+  "agree_with_concept": 64539
+ },
+ "Delta Ratio": {
+  "stays": 64539,
+  "candidates": 57503,
+  "agree_with_concept": 57503
+ },
+ "Albumin Corrected Delta Gap": {
+  "stays": 34773,
+  "candidates": 34773,
+  "agree_with_concept": 34773
+ },
+ "Albumin Corrected Delta Ratio": {
+  "stays": 34773,
+  "candidates": 31326,
+  "agree_with_concept": 31326
+ },
+ "Fibrosis-4 (FIB-4) Index for Liver Fibrosis": {
+  "stays": 42343,
+  "candidates": 42343,
+  "agree_with_concept": 42343
+ },
+ "Free Water Deficit": {
+  "stays": 63160,
+  "candidates": 63160,
+  "agree_with_concept": 63160
+ },
+ "Body Surface Area Calculator": {
+  "stays": 31900,
+  "candidates": 31900,
+  "agree_with_concept": 31900
+ },
+ "Ideal Body Weight": {
+  "stays": 32103,
+  "candidates": 32103,
+  "agree_with_concept": 32103
+ },
+ "Adjusted Body Weight": {
+  "stays": 31900,
+  "candidates": 31900,
+  "agree_with_concept": 31900
+ },
+ "Creatinine Clearance (Cockcroft-Gault Equation)": {
+  "stays": 31721,
+  "candidates": 31458,
+  "agree_with_concept": 31458
+ },
+ "LDL Calculated": {
+  "stays": 7695,
+  "candidates": 7695,
+  "agree_with_concept": 7687
+ },
+ "_lipid_itemids": [
+  [
+   50904,
+   "Cholesterol, HDL",
+   "Blood"
+  ],
+  [
+   50905,
+   "Cholesterol, LDL, Calculated",
+   "Blood"
+  ],
+  [
+   50907,
+   "Cholesterol, Total",
+   "Blood"
+  ],
+  [
+   51000,
+   "Triglycerides",
+   "Blood"
+  ]
+ ]
+}

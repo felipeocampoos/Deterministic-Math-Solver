@@ -1,0 +1,31 @@
+item,riskcalc_id,title,specialty_first,input_profile,n_inputs,citations
+C01,15862409,CADILLAC Risk Score for Mortality After Primary Percutaneous Coronary Intervention (PCI),Cardiology,mixed,7.0,402
+C02,18519550,EGSYS Score for Cardiac Syncope,Cardiology,boolean_only,5.0,213
+C03,21757117,ATRIA Risk Score for Warfarin-Associated Hemorrhage,Cardiology,mixed,5.0,638
+C04,23415494,Frailty Index (FI) Risk Calculator,Cardiology,numeric,2.0,488
+C05,23916938,JCSA Risk Score for Vasospastic Angina Patients,Cardiology,boolean_only,7.0,127
+C06,11057848,Acute Pulmonary Embolism Adverse Outcome Risk Score,Emergency Medicine,boolean_only,6.0,249
+C07,21600687,COAST Score for Acute Traumatic Coagulopathy (ATC),Emergency Medicine,mixed,5.0,53
+C08,10833486,Liver Fibrosis Risk Score in Overweight Patients,Gastroenterology,numeric,4.0,734
+C09,21966488,Hepatocellular Carcinoma Recurrence Risk Score,Gastroenterology,mixed,3.0,75
+C10,23659947,Lymph Node Metastases Prediction in Early Esophageal Adenocarcinoma,Gastroenterology,mixed,4.0,64
+C11,27296942,CSPEB Risk Score Calculator,Gastroenterology,boolean_only,4.0,66
+C12,28212256,HEHE-LT Risk Score Calculator,Gastroenterology,boolean_only,3.0,58
+C13,24804971,Multidimensional Frailty Score for Postoperative Mortality Risk,Geriatrics,boolean_only,7.0,263
+C14,19718055,Primary Myelofibrosis Transplant Score (PMTS),Hematology,numeric,3.0,108
+C15,22740447,Biologic Prognostic Model for Diffuse Large B-Cell Lymphoma,Hematology,mixed,3.0,46
+C16,23033268,International Prognostic Score of Thrombosis in Essential Thrombocythemia (IPSET-thrombosis),Hematology,boolean_only,4.0,380
+C17,28314711,HERDOO2 Rule Calculator,Hematology,boolean_only,4.0,145
+C18,12626979,Yeast Isolation Predictive Score in Peritonitis Patients,Infectious Disease,boolean_only,4.0,129
+C19,12767958,Acute Pyelonephritis Mortality Prediction Calculator,Infectious Disease,mixed,5.0,77
+C20,18976070,Preoperative Prognostic Scoring System for Hemispheric Low-Grade Gliomas,Neurology,mixed,4.0,165
+C21,29669875,BAT Score for Predicting Hematoma Expansion,Neurology,boolean_only,3.0,75
+C22,15641036,M. D. Anderson Prognostic Index (MDAPI),Oncology,boolean_only,4.0,92
+C23,16679162,AIDS-Associated Kaposi's Sarcoma Prognostic Index,Oncology,mixed,4.0,70
+C24,18673436,Colorectal Liver Metastases Survival Prediction Score,Oncology,boolean_only,3.0,105
+C25,25681967,International Metastatic Renal Cell Carcinoma Database Consortium (IMDC) Prognostic Model,Oncology,mixed,6.0,264
+C26,28826074,The Gustave Roussy Immune Score (GRIm-Score),Oncology,numeric,4.0,112
+C27,17998184,Instability Severity Index Score (ISIS),Orthopedic Surgery,boolean_only,5.0,535
+C28,11603534,Spinal Instability Score for Post-Tubercular Kyphosis in Children,Pediatrics,boolean_only,4.0,107
+C29,18779186,Ventilator-Associated Pneumonia PIRO Score Calculator,Pulmonology,boolean_only,4.0,73
+C30,27624516,Surgical Site Infection (SSI) Risk Score after Pancreaticoduodenectomy,Surgery,boolean_only,2.0,37

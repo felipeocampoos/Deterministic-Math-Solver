@@ -1,0 +1,379 @@
+{
+ "coverage": {
+  "qwen2/A1": {
+   "pairs": 3025,
+   "cases": 605,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  "qwen2/A3": {
+   "pairs": 3025,
+   "cases": 605,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  "qwen2/E4": {
+   "pairs": 3025,
+   "cases": 605,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  }
+ },
+ "control_outside_window": {
+  "qwen": {
+   "stale_pairs": 35,
+   "denom_pairs": 48,
+   "denom_cases": 33,
+   "stale_cases": 21,
+   "n_calc": 18,
+   "rate": 72.92,
+   "cluster95": "[56.25, 86.79]",
+   "upper": 86.79,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2": {
+   "stale_pairs": 20,
+   "denom_pairs": 26,
+   "denom_cases": 15,
+   "stale_cases": 14,
+   "n_calc": 13,
+   "rate": 76.92,
+   "cluster95": "[64.00, 88.24]",
+   "upper": 88.24,
+   "upper_method": "cluster bootstrap"
+  }
+ },
+ "same_family": {
+  "qwen": {
+   "stale_pairs": 23,
+   "denom_pairs": 622,
+   "denom_cases": 175,
+   "stale_cases": 18,
+   "n_calc": 28,
+   "rate": 3.7,
+   "cluster95": "[1.44, 8.66]",
+   "upper": 8.66,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2": {
+   "stale_pairs": 22,
+   "denom_pairs": 318,
+   "denom_cases": 117,
+   "stale_cases": 15,
+   "n_calc": 24,
+   "rate": 6.92,
+   "cluster95": "[2.43, 16.42]",
+   "upper": 16.42,
+   "upper_method": "cluster bootstrap"
+  },
+  "difference": {
+   "diff_pp": -3.22,
+   "cluster95": "[-10.01, 0.75]",
+   "valid_draws": 10000,
+   "verdict": "no resolved difference in stale-answer rate",
+   "cluster_97.5": "[-11.48, 1.26]"
+  }
+ },
+ "secondary": {
+  "qwen2/A3": {
+   "stale_pairs": 24,
+   "denom_pairs": 1865,
+   "denom_cases": 407,
+   "stale_cases": 12,
+   "n_calc": 39,
+   "rate": 1.29,
+   "cluster95": "[0.26, 2.72]",
+   "upper": 3.15,
+   "upper_method": "cluster bootstrap",
+   "upper_98.75": 3.01,
+   "recomputes_from_supplied_inputs": true
+  },
+  "qwen2/E4": {
+   "stale_pairs": 10,
+   "denom_pairs": 1865,
+   "denom_cases": 420,
+   "stale_cases": 7,
+   "n_calc": 40,
+   "rate": 0.54,
+   "cluster95": "[0.11, 1.19]",
+   "upper": 1.36,
+   "upper_method": "cluster bootstrap",
+   "upper_98.75": 1.31,
+   "recomputes_from_supplied_inputs": true
+  }
+ },
+ "accuracy_drop_original_minus_edited": {
+  "qwen2/A1": {
+   "n_cases": 605,
+   "n_seeds": 5,
+   "n_calc": 44,
+   "n_case_seed": 3025,
+   "solver_acc": 11.37,
+   "ref_acc": 10.51,
+   "diff_pp": 0.86,
+   "wins": 130,
+   "losses": 104,
+   "mcnemar_p": 0.102,
+   "perm_p": 0.1586,
+   "case95": "[-0.30, 2.02]",
+   "cluster95": "[-0.62, 2.27]",
+   "case90": "[-0.10, 1.82]",
+   "cluster90": "[-0.38, 2.05]",
+   "tost3_case": true,
+   "tost3_cluster": true,
+   "spd_case": 1.82,
+   "spd_cluster": 2.05,
+   "mde80_iid": 1.64,
+   "mde80_cluster": 2.15,
+   "sd_calc": 0.052,
+   "sd_case": 0.191,
+   "sd_seed": 0.266,
+   "icc": 0.025,
+   "design_effect": 1.32,
+   "n_eff": 459,
+   "perm_p_holm": 0.1959
+  },
+  "qwen2/A3": {
+   "n_cases": 605,
+   "n_seeds": 5,
+   "n_calc": 44,
+   "n_case_seed": 3025,
+   "solver_acc": 61.65,
+   "ref_acc": 59.31,
+   "diff_pp": 2.35,
+   "wins": 255,
+   "losses": 184,
+   "mcnemar_p": 0.000816,
+   "perm_p": 0.0718,
+   "case95": "[-0.23, 4.83]",
+   "cluster95": "[-1.22, 6.28]",
+   "case90": "[0.20, 4.40]",
+   "cluster90": "[-0.66, 5.59]",
+   "tost3_case": false,
+   "tost3_cluster": false,
+   "spd_case": 4.4,
+   "spd_cluster": 5.59,
+   "mde80_iid": 3.61,
+   "mde80_cluster": 5.32,
+   "sd_calc": 0.179,
+   "sd_case": 0.325,
+   "sd_seed": 0.236,
+   "icc": 0.165,
+   "design_effect": 3.1,
+   "n_eff": 195,
+   "perm_p_holm": 0.1959
+  },
+  "qwen2/E4": {
+   "n_cases": 605,
+   "n_seeds": 5,
+   "n_calc": 44,
+   "n_case_seed": 3025,
+   "solver_acc": 61.65,
+   "ref_acc": 59.54,
+   "diff_pp": 2.12,
+   "wins": 236,
+   "losses": 172,
+   "mcnemar_p": 0.00178,
+   "perm_p": 0.0653,
+   "case95": "[-0.10, 4.30]",
+   "cluster95": "[-0.37, 5.03]",
+   "case90": "[0.26, 3.97]",
+   "cluster90": "[0.03, 4.50]",
+   "tost3_case": false,
+   "tost3_cluster": false,
+   "spd_case": 3.97,
+   "spd_cluster": 4.5,
+   "mde80_iid": 3.13,
+   "mde80_cluster": 3.86,
+   "sd_calc": 0.096,
+   "sd_case": 0.282,
+   "sd_seed": 0.272,
+   "icc": 0.057,
+   "design_effect": 1.72,
+   "n_eff": 351,
+   "perm_p_holm": 0.1959
+  }
+ },
+ "exploratory": {
+  "qwen2/A1/output_decimal": {
+   "stale_pairs": 6,
+   "denom_pairs": 275,
+   "denom_cases": 97,
+   "stale_cases": 6,
+   "n_calc": 17,
+   "rate": 2.18,
+   "cluster95": "[0.52, 4.67]",
+   "upper": 4.67,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A1/output_integer_or_date": {
+   "stale_pairs": 16,
+   "denom_pairs": 43,
+   "denom_cases": 20,
+   "stale_cases": 9,
+   "n_calc": 7,
+   "rate": 37.21,
+   "cluster95": "[30.00, 60.00]",
+   "upper": 60.0,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A1/S1_no_alt_unit": {
+   "stale_pairs": 17,
+   "denom_pairs": 309,
+   "denom_cases": 114,
+   "stale_cases": 12,
+   "n_calc": 23,
+   "rate": 5.5,
+   "cluster95": "[1.90, 13.14]",
+   "upper": 13.14,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A1/S2_no_alt_unit_or_bmi": {
+   "stale_pairs": 17,
+   "denom_pairs": 288,
+   "denom_cases": 107,
+   "stale_cases": 12,
+   "n_calc": 23,
+   "rate": 5.9,
+   "cluster95": "[2.04, 14.12]",
+   "upper": 14.12,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A1/S3_no_implausible": {
+   "stale_pairs": 10,
+   "denom_pairs": 282,
+   "denom_cases": 104,
+   "stale_cases": 10,
+   "n_calc": 22,
+   "rate": 3.55,
+   "cluster95": "[1.45, 8.51]",
+   "upper": 8.51,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A3/output_decimal": {
+   "stale_pairs": 13,
+   "denom_pairs": 1754,
+   "denom_cases": 379,
+   "stale_cases": 6,
+   "n_calc": 31,
+   "rate": 0.74,
+   "cluster95": "[0.00, 1.67]",
+   "upper": 1.67,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A3/output_integer_or_date": {
+   "stale_pairs": 11,
+   "denom_pairs": 111,
+   "denom_cases": 28,
+   "stale_cases": 6,
+   "n_calc": 8,
+   "rate": 9.91,
+   "cluster95": "[0.00, 25.19]",
+   "upper": 25.19,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A3/S1_no_alt_unit": {
+   "stale_pairs": 21,
+   "denom_pairs": 1816,
+   "denom_cases": 397,
+   "stale_cases": 11,
+   "n_calc": 39,
+   "rate": 1.16,
+   "cluster95": "[0.12, 2.65]",
+   "upper": 2.65,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A3/S2_no_alt_unit_or_bmi": {
+   "stale_pairs": 19,
+   "denom_pairs": 1706,
+   "denom_cases": 374,
+   "stale_cases": 10,
+   "n_calc": 39,
+   "rate": 1.11,
+   "cluster95": "[0.11, 2.63]",
+   "upper": 2.63,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/A3/S3_no_implausible": {
+   "stale_pairs": 21,
+   "denom_pairs": 1682,
+   "denom_cases": 366,
+   "stale_cases": 11,
+   "n_calc": 35,
+   "rate": 1.25,
+   "cluster95": "[0.26, 2.79]",
+   "upper": 2.79,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/E4/output_decimal": {
+   "stale_pairs": 6,
+   "denom_pairs": 1629,
+   "denom_cases": 361,
+   "stale_cases": 4,
+   "n_calc": 28,
+   "rate": 0.37,
+   "cluster95": "[0.00, 1.00]",
+   "upper": 1.0,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/E4/output_integer_or_date": {
+   "stale_pairs": 4,
+   "denom_pairs": 236,
+   "denom_cases": 59,
+   "stale_cases": 3,
+   "n_calc": 12,
+   "rate": 1.69,
+   "cluster95": "[0.00, 4.92]",
+   "upper": 4.92,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/E4/S1_no_alt_unit": {
+   "stale_pairs": 10,
+   "denom_pairs": 1812,
+   "denom_cases": 408,
+   "stale_cases": 7,
+   "n_calc": 40,
+   "rate": 0.55,
+   "cluster95": "[0.12, 1.23]",
+   "upper": 1.23,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/E4/S2_no_alt_unit_or_bmi": {
+   "stale_pairs": 10,
+   "denom_pairs": 1689,
+   "denom_cases": 382,
+   "stale_cases": 7,
+   "n_calc": 40,
+   "rate": 0.59,
+   "cluster95": "[0.13, 1.33]",
+   "upper": 1.33,
+   "upper_method": "cluster bootstrap"
+  },
+  "qwen2/E4/S3_no_implausible": {
+   "stale_pairs": 10,
+   "denom_pairs": 1687,
+   "denom_cases": 377,
+   "stale_cases": 7,
+   "n_calc": 38,
+   "rate": 0.59,
+   "cluster95": "[0.14, 1.28]",
+   "upper": 1.28,
+   "upper_method": "cluster bootstrap"
+  }
+ }
+}

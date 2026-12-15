@@ -1,0 +1,57 @@
+family,arm,n_manifests,vllm_version,vllm_status,serving,torch,transformers,openai_client,python,commits,first_run,last_run
+mistral,A1,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,db8ba94,2026-08-31,2026-08-31
+mistral,A2,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,db8ba94,2026-08-31,2026-08-31
+mistral,A3,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1,0bd8a85; 507ac14,2026-09-07,2026-09-07
+mistral,A3b,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,db8ba94,2026-08-31,2026-08-31
+mistral,A5,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,db8ba94,2026-08-31,2026-08-31
+mistral,A5_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,f6583df,2026-09-02,2026-09-02
+mistral,A6,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,9708f55,2026-09-02,2026-09-02
+mistral,AR,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,db8ba94,2026-09-01,2026-09-01
+mistral,AR_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,f6583df,2026-09-02,2026-09-02
+mistral,E1,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,cc25587,2026-09-04,2026-09-04
+mistral,E4,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,507ac14,2026-09-07,2026-09-07
+mistral,E4R,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,a8934fe,2026-10-21,2026-10-21
+mistral,E5,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,0bd8a85; 507ac14,2026-09-07,2026-09-07
+phi35,A1,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,db8ba94,2026-08-31,2026-08-31
+phi35,A2,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,db8ba94,2026-08-31,2026-08-31
+phi35,A3,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,b031037,2026-09-06,2026-09-06
+phi35,A3b,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,db8ba94,2026-08-31,2026-08-31
+phi35,A5,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,db8ba94,2026-08-31,2026-08-31
+phi35,A5_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,8d75346,2026-09-02,2026-09-02
+phi35,A6,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,d834ef0,2026-09-02,2026-09-02
+phi35,AR,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,db8ba94,2026-09-01,2026-09-01
+phi35,AR_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,8d75346,2026-09-02,2026-09-02
+phi35,E1,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,4e2cfe5,2026-09-04,2026-09-04
+phi35,E4,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,b031037,2026-09-06,2026-09-06
+phi35,E4R,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,a8934fe,2026-10-21,2026-10-21
+phi35,E5,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,b031037,2026-09-06,2026-09-06
+qwen,A1,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,0d618e7,2026-08-24,2026-08-25
+qwen,A2,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,0d618e7,2026-08-25,2026-08-25
+qwen,A3,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,a0e4ab1,2026-09-07,2026-09-07
+qwen,A3b,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,0d618e7,2026-08-25,2026-08-25
+qwen,A5,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,0d618e7,2026-08-26,2026-08-26
+qwen,A5_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,7829b61,2026-08-28,2026-08-28
+qwen,A6,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,9708f55,2026-09-02,2026-09-02
+qwen,AR,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,0d618e7,2026-08-26,2026-08-26
+qwen,AR_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,7829b61,2026-08-29,2026-08-29
+qwen,E1,5,0.28.0,not recorded 1/5; recorded 4/5,orcd or local,2.11.0; 2.13.0,4.41.2; 5.16.1,2.20.0; 3.6.0,3.12.1; 3.12.14,28f9409; e31a378,2026-09-02,2026-09-05
+qwen,E1E,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,52ffc20,2026-09-24,2026-09-25
+qwen,E1F,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,52ffc20,2026-09-24,2026-09-25
+qwen,E4,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,a0e4ab1,2026-09-07,2026-09-07
+qwen,E4R,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,96a5c35,2026-10-15,2026-10-15
+qwen,E5,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,a0e4ab1,2026-09-07,2026-09-07
+qwen32b,A1,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,1423a50,2026-09-05,2026-09-05
+qwen32b,A2,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,1423a50,2026-09-05,2026-09-05
+qwen32b,A3,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1,0bd8a85,2026-09-07,2026-09-07
+qwen32b,A3b,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,1423a50,2026-09-05,2026-09-05
+qwen32b,A5,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,28f9409,2026-09-02,2026-09-03
+qwen32b,A5_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,1423a50,2026-09-04,2026-09-05
+qwen32b,A6,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,1423a50,2026-09-05,2026-09-05
+qwen32b,AR,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,1423a50; e31a378,2026-09-05,2026-09-05
+qwen32b,AR_250word_ablation,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,1423a50; e31a378,2026-09-05,2026-09-05
+qwen32b,E1,5,0.28.0,recorded 5/5,orcd or local,2.13.0,5.16.1,3.6.0,3.12.14,6f4f59b,2026-09-03,2026-09-03
+qwen32b,E1E,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,52ffc20,2026-09-24,2026-09-25
+qwen32b,E1F,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,52ffc20,2026-09-25,2026-09-25
+qwen32b,E4,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.3,0bd8a85,2026-09-07,2026-09-07
+qwen32b,E4R,5,,not recorded 5/5,orcd or local,2.11.0,4.41.2,2.20.0,3.12.1,96a5c35,2026-10-15,2026-10-15
+qwen32b,E5,5,0.28.0,derived (Modal pin) 5/5,modal,2.11.0,4.41.2,2.20.0,3.12.1; 3.12.3,0bd8a85,2026-09-07,2026-09-07

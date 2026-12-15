@@ -1,0 +1,5 @@
+family,n_cases,n_seeds,n_case_seed,agree-correct,agree-wrong,disagree-program-correct,disagree-library-correct,program-no-value,program_accuracy_pct,library_accuracy_pct,output_agreement_pct,pass_but_numerically_different_n,different_unique_cases,different_calculators,different_pct_of_all,different_pct_of_program_passes,case_cluster_bootstrap95_low,case_cluster_bootstrap95_high,difference_median_pct,difference_max_pct,difference_under_1pct_n
+qwen,440,5,2200,1853,0,0,150,197,84.23,100.0,82.77,32,8,4,1.45,1.73,0.61,3.06,0.183,4.333,22
+qwen32b,440,5,2200,2170,0,0,5,25,98.64,100.0,97.95,15,3,2,0.68,0.69,0.0,1.61,0.008,0.012,15
+mistral,440,5,2200,907,0,0,928,365,41.23,100.0,38.91,51,15,5,2.32,5.62,2.85,8.84,0.266,4.261,36
+phi35,440,5,2200,1522,0,0,615,63,69.18,100.0,68.05,25,6,3,1.14,1.64,0.4,3.14,2.482,4.246,6

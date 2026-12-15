@@ -1,0 +1,109 @@
+family,variant,point,reference,router_acc,ref_acc,diff_pp,cluster95,case95,perm_p,n_calc
+qwen,gold,C2,E4 Program-Solve,81.64,75.31,6.33,"[2.13, 11.93]","[5.00, 7.73]",0.0001,55
+qwen,gold,C2,A3 Open-book arithmetic,81.64,72.02,9.62,"[2.78, 17.40]","[6.84, 12.40]",0.0001,55
+qwen,gold,C2,Gold-first + Program-Solve,81.64,81.64,0.0,identical by construction,identical by construction,,55
+qwen,gold,C3,E4 Program-Solve,82.55,75.31,7.24,"[3.11, 12.82]","[5.84, 8.73]",0.0001,55
+qwen,gold,C3,A3 Open-book arithmetic,82.55,72.02,10.53,"[3.69, 18.22]","[7.78, 13.24]",0.0001,55
+qwen,gold,C3,Gold-first + Program-Solve,82.55,81.64,0.91,"[0.35, 1.58]","[0.45, 1.44]",0.0001,55
+qwen,extract,C2,E4 Program-Solve,81.09,75.31,5.78,"[1.64, 11.31]","[4.40, 7.22]",0.0001,55
+qwen,extract,C2,A3 Open-book arithmetic,81.09,72.02,9.07,"[2.25, 16.80]","[6.29, 11.85]",0.0001,55
+qwen,extract,C2,Gold-first + Program-Solve,81.09,81.64,-0.55,"[-1.09, -0.09]","[-1.00, -0.18]",0.0313,55
+qwen,extract,C3,E4 Program-Solve,82.0,75.31,6.69,"[2.60, 12.18]","[5.22, 8.20]",0.0001,55
+qwen,extract,C3,A3 Open-book arithmetic,82.0,72.02,9.98,"[3.15, 17.60]","[7.27, 12.69]",0.0001,55
+qwen,extract,C3,Gold-first + Program-Solve,82.0,81.64,0.36,"[-0.47, 1.22]","[-0.29, 1.02]",0.307,55
+qwen32b,gold,C2,E4 Program-Solve,91.07,90.53,0.55,"[0.09, 1.27]","[0.18, 1.00]",0.032,55
+qwen32b,gold,C2,A3 Open-book arithmetic,91.07,83.47,7.6,"[0.93, 15.31]","[5.27, 9.98]",0.0001,55
+qwen32b,gold,C2,Gold-first + Program-Solve,91.07,91.07,0.0,identical by construction,identical by construction,,55
+qwen32b,gold,C3,E4 Program-Solve,91.11,90.53,0.58,"[0.09, 1.27]","[0.18, 1.05]",0.0146,55
+qwen32b,gold,C3,A3 Open-book arithmetic,91.11,83.47,7.64,"[0.98, 15.33]","[5.31, 10.02]",0.0001,55
+qwen32b,gold,C3,Gold-first + Program-Solve,91.11,91.07,0.04,"[0.00, 0.11]","[0.00, 0.11]",1.0,55
+qwen32b,extract,C2,E4 Program-Solve,90.89,90.53,0.36,"[-0.09, 1.09]","[-0.09, 0.91]",0.2809,55
+qwen32b,extract,C2,A3 Open-book arithmetic,90.89,83.47,7.42,"[0.73, 15.15]","[5.09, 9.82]",0.0001,55
+qwen32b,extract,C2,Gold-first + Program-Solve,90.89,91.07,-0.18,"[-0.45, 0.00]","[-0.45, 0.00]",0.4972,55
+qwen32b,extract,C3,E4 Program-Solve,90.93,90.53,0.4,"[-0.09, 1.09]","[-0.09, 0.91]",0.1708,55
+qwen32b,extract,C3,A3 Open-book arithmetic,90.93,83.47,7.45,"[0.78, 15.16]","[5.11, 9.84]",0.0001,55
+qwen32b,extract,C3,Gold-first + Program-Solve,90.93,91.07,-0.15,"[-0.45, 0.07]","[-0.45, 0.07]",0.4972,55
+mistral,gold,C2,E4 Program-Solve,55.44,31.44,24.0,"[15.58, 32.87]","[21.56, 26.49]",0.0001,55
+mistral,gold,C2,A3 Open-book arithmetic,55.44,39.05,16.38,"[3.36, 29.47]","[12.51, 20.29]",0.0001,55
+mistral,gold,C2,Gold-first + Program-Solve,55.44,55.44,0.0,identical by construction,identical by construction,,55
+mistral,gold,C3,E4 Program-Solve,65.55,31.44,34.11,"[26.49, 42.02]","[31.47, 36.71]",0.0001,55
+mistral,gold,C3,A3 Open-book arithmetic,65.55,39.05,26.49,"[16.60, 36.69]","[23.29, 29.73]",0.0001,55
+mistral,gold,C3,Gold-first + Program-Solve,65.55,55.44,10.11,"[6.13, 14.65]","[8.49, 11.78]",0.0001,55
+mistral,extract,C2,E4 Program-Solve,52.09,31.44,20.65,"[13.09, 28.80]","[18.35, 23.05]",0.0001,55
+mistral,extract,C2,A3 Open-book arithmetic,52.09,39.05,13.04,"[0.22, 25.91]","[9.11, 17.00]",0.0001,55
+mistral,extract,C2,Gold-first + Program-Solve,52.09,55.44,-3.35,"[-6.29, -0.98]","[-4.42, -2.36]",0.0001,55
+mistral,extract,C3,E4 Program-Solve,62.64,31.44,31.2,"[24.18, 38.42]","[28.67, 33.80]",0.0001,55
+mistral,extract,C3,A3 Open-book arithmetic,62.64,39.05,23.58,"[13.82, 33.80]","[20.27, 26.87]",0.0001,55
+mistral,extract,C3,Gold-first + Program-Solve,62.64,55.44,7.2,"[1.96, 12.55]","[5.25, 9.15]",0.0001,55
+phi35,gold,C2,E4 Program-Solve,69.62,57.13,12.49,"[6.05, 20.07]","[10.67, 14.40]",0.0001,55
+phi35,gold,C2,A3 Open-book arithmetic,69.62,52.98,16.64,"[8.44, 25.27]","[13.45, 19.73]",0.0001,55
+phi35,gold,C2,Gold-first + Program-Solve,69.62,69.62,0.0,identical by construction,identical by construction,,55
+phi35,gold,C3,E4 Program-Solve,73.16,57.13,16.04,"[9.84, 23.40]","[13.98, 18.13]",0.0001,55
+phi35,gold,C3,A3 Open-book arithmetic,73.16,52.98,20.18,"[12.78, 28.07]","[17.29, 23.00]",0.0001,55
+phi35,gold,C3,Gold-first + Program-Solve,73.16,69.62,3.55,"[2.05, 5.20]","[2.55, 4.58]",0.0001,55
+phi35,extract,C2,E4 Program-Solve,66.31,57.13,9.18,"[4.04, 15.11]","[7.58, 10.85]",0.0001,55
+phi35,extract,C2,A3 Open-book arithmetic,66.31,52.98,13.33,"[6.04, 20.91]","[10.31, 16.35]",0.0001,55
+phi35,extract,C2,Gold-first + Program-Solve,66.31,69.62,-3.31,"[-7.80, -0.51]","[-4.31, -2.35]",0.0001,55
+phi35,extract,C3,E4 Program-Solve,69.95,57.13,12.82,"[7.78, 18.58]","[10.98, 14.73]",0.0001,55
+phi35,extract,C3,A3 Open-book arithmetic,69.95,52.98,16.96,"[10.44, 23.67]","[14.20, 19.67]",0.0001,55
+phi35,extract,C3,Gold-first + Program-Solve,69.95,69.62,0.33,"[-4.53, 3.87]","[-1.09, 1.76]",0.6802,55
+qwencoder,gold,C2,E4 Program-Solve,81.47,77.98,3.49,"[1.20, 6.89]","[2.45, 4.64]",0.0001,55
+qwencoder,gold,C2,A3 Open-book arithmetic,81.47,65.02,16.45,"[8.82, 24.51]","[13.55, 19.38]",0.0001,55
+qwencoder,gold,C2,Gold-first + Program-Solve,81.47,81.47,0.0,identical by construction,identical by construction,,55
+qwencoder,gold,C3,E4 Program-Solve,84.13,77.98,6.15,"[3.25, 9.85]","[4.82, 7.53]",0.0001,55
+qwencoder,gold,C3,A3 Open-book arithmetic,84.13,65.02,19.11,"[11.98, 26.84]","[16.44, 21.82]",0.0001,55
+qwencoder,gold,C3,Gold-first + Program-Solve,84.13,81.47,2.65,"[1.02, 4.96]","[1.84, 3.56]",0.0001,55
+qwencoder,extract,C2,E4 Program-Solve,81.29,77.98,3.31,"[1.00, 6.73]","[2.27, 4.45]",0.0001,55
+qwencoder,extract,C2,A3 Open-book arithmetic,81.29,65.02,16.27,"[8.62, 24.36]","[13.36, 19.24]",0.0001,55
+qwencoder,extract,C2,Gold-first + Program-Solve,81.29,81.47,-0.18,"[-0.45, 0.00]","[-0.45, 0.00]",0.5048,55
+qwencoder,extract,C3,E4 Program-Solve,83.95,77.98,5.96,"[3.05, 9.69]","[4.64, 7.35]",0.0001,55
+qwencoder,extract,C3,A3 Open-book arithmetic,83.95,65.02,18.93,"[11.75, 26.67]","[16.22, 21.67]",0.0001,55
+qwencoder,extract,C3,Gold-first + Program-Solve,83.95,81.47,2.47,"[0.78, 4.80]","[1.60, 3.40]",0.0001,55
+qwen72b,gold,C2,E4 Program-Solve,90.89,90.62,0.27,"[0.00, 0.64]","[0.00, 0.64]",0.2529,55
+qwen72b,gold,C2,A3 Open-book arithmetic,90.89,83.44,7.45,"[-0.44, 15.60]","[4.96, 9.95]",0.0001,55
+qwen72b,gold,C2,Gold-first + Program-Solve,90.89,90.89,0.0,identical by construction,identical by construction,,55
+qwen72b,gold,C3,E4 Program-Solve,92.56,90.62,1.95,"[0.27, 4.40]","[1.16, 2.80]",0.0001,55
+qwen72b,gold,C3,A3 Open-book arithmetic,92.56,83.44,9.13,"[1.76, 16.78]","[6.80, 11.49]",0.0001,55
+qwen72b,gold,C3,Gold-first + Program-Solve,92.56,90.89,1.67,"[0.00, 4.07]","[0.95, 2.47]",0.0001,55
+qwen72b,extract,C2,E4 Program-Solve,90.71,90.62,0.09,"[-0.45, 0.55]","[-0.27, 0.45]",1.0,55
+qwen72b,extract,C2,A3 Open-book arithmetic,90.71,83.44,7.27,"[-0.56, 15.36]","[4.78, 9.76]",0.0001,55
+qwen72b,extract,C2,Gold-first + Program-Solve,90.71,90.89,-0.18,"[-0.55, 0.00]","[-0.45, 0.00]",0.5038,55
+qwen72b,extract,C3,E4 Program-Solve,92.38,90.62,1.76,"[0.09, 4.25]","[0.91, 2.64]",0.0002,55
+qwen72b,extract,C3,A3 Open-book arithmetic,92.38,83.44,8.95,"[1.65, 16.62]","[6.64, 11.31]",0.0001,55
+qwen72b,extract,C3,Gold-first + Program-Solve,92.38,90.89,1.49,"[-0.18, 3.95]","[0.73, 2.31]",0.0003,55
+llama,gold,C2,E4 Program-Solve,69.13,54.29,14.84,"[8.80, 21.38]","[12.95, 16.84]",0.0001,55
+llama,gold,C2,A3 Open-book arithmetic,69.13,60.87,8.25,"[-1.11, 17.89]","[5.24, 11.38]",0.0001,55
+llama,gold,C2,Gold-first + Program-Solve,69.13,69.13,0.0,identical by construction,identical by construction,,55
+llama,gold,C3,E4 Program-Solve,74.42,54.29,20.13,"[14.44, 26.16]","[18.11, 22.29]",0.0001,55
+llama,gold,C3,A3 Open-book arithmetic,74.42,60.87,13.55,"[5.45, 22.16]","[10.87, 16.29]",0.0001,55
+llama,gold,C3,Gold-first + Program-Solve,74.42,69.13,5.29,"[3.07, 7.91]","[4.24, 6.42]",0.0001,55
+llama,extract,C2,E4 Program-Solve,68.91,54.29,14.62,"[8.62, 21.11]","[12.73, 16.62]",0.0001,55
+llama,extract,C2,A3 Open-book arithmetic,68.91,60.87,8.04,"[-1.31, 17.64]","[5.04, 11.13]",0.0001,55
+llama,extract,C2,Gold-first + Program-Solve,68.91,69.13,-0.22,"[-0.56, 0.00]","[-0.53, 0.00]",0.2522,55
+llama,extract,C3,E4 Program-Solve,74.2,54.29,19.91,"[14.27, 25.93]","[17.91, 22.05]",0.0001,55
+llama,extract,C3,A3 Open-book arithmetic,74.2,60.87,13.33,"[5.22, 21.91]","[10.62, 16.09]",0.0001,55
+llama,extract,C3,Gold-first + Program-Solve,74.2,69.13,5.07,"[2.78, 7.75]","[3.96, 6.24]",0.0001,55
+medgemma4b,gold,C2,E4 Program-Solve,67.05,54.62,12.44,"[6.75, 19.16]","[10.60, 14.33]",0.0001,55
+medgemma4b,gold,C2,A3 Open-book arithmetic,67.05,48.91,18.15,"[10.75, 26.05]","[15.22, 21.07]",0.0001,55
+medgemma4b,gold,C2,Gold-first + Program-Solve,67.05,67.05,0.0,identical by construction,identical by construction,,55
+medgemma4b,gold,C3,E4 Program-Solve,70.15,54.62,15.53,"[10.07, 21.91]","[13.56, 17.55]",0.0001,55
+medgemma4b,gold,C3,A3 Open-book arithmetic,70.15,48.91,21.24,"[14.31, 28.62]","[18.55, 24.00]",0.0001,55
+medgemma4b,gold,C3,Gold-first + Program-Solve,70.15,67.05,3.09,"[1.80, 4.51]","[2.25, 3.98]",0.0001,55
+medgemma4b,extract,C2,E4 Program-Solve,66.96,54.62,12.35,"[6.65, 19.07]","[10.53, 14.22]",0.0001,55
+medgemma4b,extract,C2,A3 Open-book arithmetic,66.96,48.91,18.05,"[10.64, 25.98]","[15.11, 21.00]",0.0001,55
+medgemma4b,extract,C2,Gold-first + Program-Solve,66.96,67.05,-0.09,"[-0.27, 0.00]","[-0.27, 0.00]",1.0,55
+medgemma4b,extract,C3,E4 Program-Solve,70.05,54.62,15.44,"[10.00, 21.82]","[13.49, 17.44]",0.0001,55
+medgemma4b,extract,C3,A3 Open-book arithmetic,70.05,48.91,21.15,"[14.16, 28.53]","[18.45, 23.91]",0.0001,55
+medgemma4b,extract,C3,Gold-first + Program-Solve,70.05,67.05,3.0,"[1.67, 4.45]","[2.15, 3.91]",0.0001,55
+medgemma27b,gold,C2,E4 Program-Solve,87.42,83.47,3.95,"[0.20, 8.78]","[2.85, 5.13]",0.0001,55
+medgemma27b,gold,C2,A3 Open-book arithmetic,87.42,80.07,7.35,"[0.76, 14.40]","[4.96, 9.76]",0.0001,55
+medgemma27b,gold,C2,Gold-first + Program-Solve,87.42,87.42,0.0,identical by construction,identical by construction,,55
+medgemma27b,gold,C3,E4 Program-Solve,89.44,83.47,5.96,"[1.89, 11.16]","[4.65, 7.33]",0.0001,55
+medgemma27b,gold,C3,A3 Open-book arithmetic,89.44,80.07,9.36,"[3.44, 16.05]","[7.18, 11.58]",0.0001,55
+medgemma27b,gold,C3,Gold-first + Program-Solve,89.44,87.42,2.02,"[0.27, 4.53]","[1.29, 2.82]",0.0001,55
+medgemma27b,extract,C2,E4 Program-Solve,87.33,83.47,3.85,"[0.13, 8.75]","[2.75, 5.05]",0.0001,55
+medgemma27b,extract,C2,A3 Open-book arithmetic,87.33,80.07,7.25,"[0.67, 14.33]","[4.89, 9.65]",0.0001,55
+medgemma27b,extract,C2,Gold-first + Program-Solve,87.33,87.42,-0.09,"[-0.27, 0.00]","[-0.27, 0.00]",1.0,55
+medgemma27b,extract,C3,E4 Program-Solve,89.35,83.47,5.87,"[1.80, 11.09]","[4.56, 7.25]",0.0001,55
+medgemma27b,extract,C3,A3 Open-book arithmetic,89.35,80.07,9.27,"[3.35, 15.95]","[7.09, 11.49]",0.0001,55
+medgemma27b,extract,C3,Gold-first + Program-Solve,89.35,87.42,1.93,"[0.18, 4.44]","[1.18, 2.75]",0.0001,55

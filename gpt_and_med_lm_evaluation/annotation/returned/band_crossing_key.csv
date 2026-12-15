@@ -1,0 +1,7 @@
+item,case_id,calculator,gold_ms,model_answer_ms,families,arms,case_seed_rows
+X1,13:713,QTc Hodges Calculator,498.75,502.25,phi35,A3,5
+X2,10:670,QTc Fridericia Calculator,500.04,499.38,qwen,A3,3
+X3,10:670,QTc Fridericia Calculator,500.04,480.4,mistral,A3,3
+X4,10:670,QTc Fridericia Calculator,500.04,499.35,qwen,A3,1
+X5,10:670,QTc Fridericia Calculator,500.04,499.48,qwen,A3,1
+X6,10:670,QTc Fridericia Calculator,500.04,497.9,phi35,A3,4

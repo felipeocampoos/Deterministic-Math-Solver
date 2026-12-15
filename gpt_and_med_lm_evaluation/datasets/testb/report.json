@@ -1,0 +1,28 @@
+{
+ "train_rows": 10538,
+ "test_rows": 1100,
+ "shared_note_ids": 256,
+ "train_rows_on_shared_notes": 628,
+ "pool_rows": 9910,
+ "per_calculator": 20,
+ "seed": 0,
+ "calculators": 55,
+ "cases": 1096,
+ "calculators_short_of_quota": {
+  "FeverPAIN Score for Strep Pharyngitis": 16
+ },
+ "pair_overlap_with_test": 0,
+ "note_overlap_with_test": 0,
+ "note_type": {
+  "Extracted": 596,
+  "Synthetic": 280,
+  "Template": 220
+ },
+ "test_note_type": {
+  "Extracted": 676,
+  "Template": 220,
+  "Synthetic": 204
+ },
+ "dataset": "nsk7153/MedCalc-Bench-Verified",
+ "revision": "5488179295e0493424dadf584adc730a5eea7417"
+}

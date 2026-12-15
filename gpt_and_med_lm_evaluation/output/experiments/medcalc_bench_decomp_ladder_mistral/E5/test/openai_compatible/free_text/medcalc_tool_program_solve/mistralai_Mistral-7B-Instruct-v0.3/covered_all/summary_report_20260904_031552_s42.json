@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-09-04T04:21:35.355994",
+  "n_cases": 440,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "method": "medcalc_tool_program_solve",
+  "metrics": {
+    "accuracy": 0.3090909090909091,
+    "numeric_parse_rate": 0.7657894736842106,
+    "blank_prediction_rate": 0.29545454545454547,
+    "accuracy_by_output_type": {
+      "date": 0.23333333333333334,
+      "decimal": 0.32105263157894737
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 291,
+      "numeric_parse_failed": 89,
+      "date_exact": 60
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 169,
+      "numeric_parse_failed": 89,
+      "date_mismatch": 46
+    },
+    "selection_source_counts": {
+      "tool_computed": 310,
+      "tool_abstained": 130
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 773.2772727272727,
+    "average_completion_token_proxy": 126.86590909090908,
+    "tool_computed_rate": 0.7045454545454546,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "tool_abstained": 0.0,
+      "tool_computed": 0.43870967741935485
+    },
+    "accuracy_by_category": {
+      "date": 0.23333333333333334,
+      "lab test": 0.25416666666666665,
+      "physical": 0.4357142857142857
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.35789473684210527,
+      "Synthetic": 0.6666666666666666,
+      "Template": 0.17142857142857143
+    },
+    "accuracy_by_calculator": {
+      "Albumin Corrected Anion Gap": 0.15,
+      "Albumin Corrected Delta Gap": 0.0,
+      "Albumin Corrected Delta Ratio": 0.0,
+      "Anion Gap": 0.4,
+      "Body Mass Index (BMI)": 0.65,
+      "Body Surface Area Calculator": 0.95,
+      "Calcium Correction for Hypoalbuminemia": 0.6,
+      "Creatinine Clearance (Cockcroft-Gault Equation)": 0.15,
+      "Delta Gap": 0.0,
+      "Delta Ratio": 0.0,
+      "Estimated Date of Conception": 0.0,
+      "Estimated Due Date": 0.0,
+      "Estimated Gestational Age": 0.7,
+      "Fractional Excretion of Sodium (FENa)": 0.65,
+      "Free Water Deficit": 0.4,
+      "Mean Arterial Pressure (MAP)": 0.95,
+      "QTc Bazett Calculator": 0.1,
+      "QTc Framingham Calculator": 0.05,
+      "QTc Fridericia Calculator": 0.2,
+      "QTc Hodges Calculator": 0.15,
+      "Serum Osmolality": 0.35,
+      "Sodium Correction for Hyperglycemia": 0.35
+    }
+  },
+  "runtime_seconds": 3942.667028427124
+}

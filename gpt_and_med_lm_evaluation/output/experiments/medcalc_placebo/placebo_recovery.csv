@@ -1,0 +1,9 @@
+model,arm,exploratory,R,R_ci95,correct_minus_no_formula_ci95,verdict
+qwen,sibling_wrong,False,-0.0490323,"[-0.18, 0.04]","[32.87, 51.84]",collapses
+qwen,unrelated_fluent,False,-0.0477419,"[-0.15, 0.03]","[32.87, 51.84]",collapses
+qwen,name_obfuscated,False,0.953548,"[0.87, 1.03]","[32.87, 51.84]",retained
+qwen,shuffled_tokens,True,-0.00946237,"[-0.19, 0.14]","[32.87, 51.84]",collapses
+mistral,sibling_wrong,False,-0.270051,"[-0.66, -0.06]","[11.47, 24.53]",collapses
+mistral,unrelated_fluent,False,-0.243655,"[-0.62, 0.00]","[11.47, 24.53]",collapses
+mistral,name_obfuscated,False,0.743147,"[0.52, 1.03]","[11.47, 24.53]",intermediate or unresolved
+mistral,shuffled_tokens,True,-0.317766,"[-0.85, -0.03]","[11.47, 24.53]",collapses

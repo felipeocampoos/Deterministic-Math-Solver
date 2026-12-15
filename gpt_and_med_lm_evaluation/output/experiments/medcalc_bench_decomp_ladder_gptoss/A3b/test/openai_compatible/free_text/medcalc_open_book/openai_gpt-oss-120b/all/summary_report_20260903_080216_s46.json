@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-09-03T11:36:12.354625",
+  "n_cases": 1100,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "openai/gpt-oss-120b",
+  "method": "medcalc_open_book",
+  "metrics": {
+    "accuracy": 0.7718181818181818,
+    "numeric_parse_rate": 1.0,
+    "accuracy_by_output_type": {
+      "date": 0.8,
+      "decimal": 0.8117647058823529,
+      "integer": 0.6916666666666667
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 1040,
+      "date_exact": 60
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 239,
+      "date_mismatch": 12
+    },
+    "selection_source_counts": {
+      "single_pass": 1100
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 293.04636363636365,
+    "average_completion_token_proxy": 53.10818181818182,
+    "tool_computed_rate": 0.0,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "single_pass": 0.7718181818181818
+    },
+    "accuracy_by_category": {
+      "date": 0.8,
+      "diagnosis": 0.65,
+      "dosage": 0.55,
+      "lab test": 0.7684210526315789,
+      "physical": 0.9291666666666667,
+      "risk": 0.7083333333333334,
+      "severity": 0.6875
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.7914201183431953,
+      "Synthetic": 0.6666666666666666,
+      "Template": 0.8090909090909091
+    },
+    "accuracy_by_calculator": {
+      "APACHE II Score": 0.0,
+      "Adjusted Body Weight": 1.0,
+      "Albumin Corrected Anion Gap": 0.45,
+      "Albumin Corrected Delta Gap": 0.05,
+      "Albumin Corrected Delta Ratio": 0.55,
+      "Anion Gap": 0.85,
+      "Body Mass Index (BMI)": 1.0,
+      "Body Surface Area Calculator": 1.0,
+      "CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk": 1.0,
+      "CKD-EPI Equations for Glomerular Filtration Rate": 1.0,
+      "CURB-65 Score for Pneumonia Severity": 1.0,
+      "Calcium Correction for Hypoalbuminemia": 1.0,
+      "Caprini Score for Venous Thromboembolism (2005)": 0.2,
+      "Centor Score (Modified/McIsaac) for Strep Pharyngitis": 0.45,
+      "Charlson Comorbidity Index (CCI)": 0.8,
+      "Child-Pugh Score for Cirrhosis Mortality": 0.95,
+      "Creatinine Clearance (Cockcroft-Gault Equation)": 1.0,
+      "Delta Gap": 0.1,
+      "Delta Ratio": 1.0,
+      "Estimated Date of Conception": 1.0,
+      "Estimated Due Date": 0.45,
+      "Estimated Gestational Age": 0.95,
+      "FeverPAIN Score for Strep Pharyngitis": 0.95,
+      "Fibrosis-4 (FIB-4) Index for Liver Fibrosis": 1.0,
+      "Fractional Excretion of Sodium (FENa)": 1.0,
+      "Framingham Risk Score for Hard Coronary Heart Disease": 0.15,
+      "Free Water Deficit": 0.55,
+      "Glasgow Coma Score (GCS)": 0.9,
+      "Glasgow-Blatchford Bleeding Score (GBS)": 0.45,
+      "HAS-BLED Score for Major Bleeding Risk": 0.8,
+      "HEART Score for Major Cardiac Events": 0.65,
+      "HOMA-IR (Homeostatic Model Assessment for Insulin Resistance)": 1.0,
+      "Ideal Body Weight": 1.0,
+      "LDL Calculated": 1.0,
+      "MDRD GFR Equation": 1.0,
+      "MELD Na (UNOS/OPTN)": 0.95,
+      "Maintenance Fluids Calculations": 0.75,
+      "Mean Arterial Pressure (MAP)": 1.0,
+      "Morphine Milligram Equivalents (MME) Calculator": 0.2,
+      "PERC Rule for Pulmonary Embolism": 0.05,
+      "PSI Score: Pneumonia Severity Index for CAP": 0.45,
+      "QTc Bazett Calculator": 1.0,
+      "QTc Framingham Calculator": 0.85,
+      "QTc Fridericia Calculator": 1.0,
+      "QTc Hodges Calculator": 1.0,
+      "QTc Rautaharju Calculator": 0.55,
+      "Revised Cardiac Risk Index for Pre-Operative Risk": 1.0,
+      "SIRS Criteria": 0.95,
+      "Sequential Organ Failure Assessment (SOFA) Score": 0.85,
+      "Serum Osmolality": 1.0,
+      "Sodium Correction for Hyperglycemia": 0.95,
+      "Steroid Conversion Calculator": 0.9,
+      "Target weight": 1.0,
+      "Wells' Criteria for DVT": 0.75,
+      "Wells' Criteria for Pulmonary Embolism": 1.0
+    }
+  },
+  "runtime_seconds": 12835.460173368454
+}

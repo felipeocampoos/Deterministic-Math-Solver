@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-11-10T06:57:32.125895",
+  "n_cases": 605,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "method": "medcalc_tool_program_solve",
+  "metrics": {
+    "accuracy": 0.8115702479338843,
+    "numeric_parse_rate": 0.9811965811965812,
+    "blank_prediction_rate": 0.0512396694214876,
+    "accuracy_by_output_type": {
+      "date": 0.0,
+      "decimal": 0.900398406374502,
+      "integer": 0.46987951807228917
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 574,
+      "date_exact": 20,
+      "numeric_parse_failed": 11
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 83,
+      "date_mismatch": 20,
+      "numeric_parse_failed": 11
+    },
+    "selection_source_counts": {
+      "tool_computed": 574,
+      "tool_abstained": 31
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 802.6710743801652,
+    "average_completion_token_proxy": 133.9900826446281,
+    "tool_computed_rate": 0.9487603305785124,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "tool_abstained": 0.0,
+      "tool_computed": 0.8554006968641115
+    },
+    "accuracy_by_category": {
+      "date": 0.0,
+      "diagnosis": 0.7894736842105263,
+      "dosage": 1.0,
+      "lab test": 0.8557046979865772,
+      "physical": 0.9627659574468085,
+      "risk": 0.3235294117647059,
+      "severity": 0.43333333333333335
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.8698795180722891,
+      "Synthetic": 0.5853658536585366,
+      "Template": 0.7592592592592593
+    },
+    "accuracy_by_calculator": {
+      "APACHE II Score": 0.0,
+      "Adjusted Body Weight": 1.0,
+      "Albumin Corrected Anion Gap": 0.7894736842105263,
+      "Albumin Corrected Delta Gap": 0.95,
+      "Albumin Corrected Delta Ratio": 0.7368421052631579,
+      "Anion Gap": 1.0,
+      "Body Mass Index (BMI)": 1.0,
+      "Body Surface Area Calculator": 1.0,
+      "CKD-EPI Equations for Glomerular Filtration Rate": 1.0,
+      "CURB-65 Score for Pneumonia Severity": 0.0,
+      "Calcium Correction for Hypoalbuminemia": 1.0,
+      "Centor Score (Modified/McIsaac) for Strep Pharyngitis": 0.4,
+      "Child-Pugh Score for Cirrhosis Mortality": 0.5,
+      "Creatinine Clearance (Cockcroft-Gault Equation)": 0.9375,
+      "Delta Gap": 1.0,
+      "Delta Ratio": 0.8888888888888888,
+      "Estimated Due Date": 0.0,
+      "Fibrosis-4 (FIB-4) Index for Liver Fibrosis": 0.2,
+      "Fractional Excretion of Sodium (FENa)": 0.8421052631578947,
+      "Framingham Risk Score for Hard Coronary Heart Disease": 0.8,
+      "Free Water Deficit": 1.0,
+      "Glasgow-Blatchford Bleeding Score (GBS)": 0.8,
+      "HAS-BLED Score for Major Bleeding Risk": 1.0,
+      "HOMA-IR (Homeostatic Model Assessment for Insulin Resistance)": 1.0,
+      "Ideal Body Weight": 0.9473684210526315,
+      "LDL Calculated": 0.8823529411764706,
+      "MDRD GFR Equation": 0.9473684210526315,
+      "MELD Na (UNOS/OPTN)": 0.5,
+      "Maintenance Fluids Calculations": 1.0,
+      "Mean Arterial Pressure (MAP)": 1.0,
+      "Morphine Milligram Equivalents (MME) Calculator": 1.0,
+      "PERC Rule for Pulmonary Embolism": 1.0,
+      "PSI Score: Pneumonia Severity Index for CAP": 0.38461538461538464,
+      "QTc Bazett Calculator": 1.0,
+      "QTc Framingham Calculator": 1.0,
+      "QTc Hodges Calculator": 0.9230769230769231,
+      "QTc Rautaharju Calculator": 1.0,
+      "Revised Cardiac Risk Index for Pre-Operative Risk": 0.5,
+      "SIRS Criteria": 0.6923076923076923,
+      "Sequential Organ Failure Assessment (SOFA) Score": 0.18181818181818182,
+      "Serum Osmolality": 1.0,
+      "Sodium Correction for Hyperglycemia": 1.0,
+      "Target weight": 0.75,
+      "Wells' Criteria for Pulmonary Embolism": 0.75
+    }
+  },
+  "runtime_seconds": 984.8565564155579
+}

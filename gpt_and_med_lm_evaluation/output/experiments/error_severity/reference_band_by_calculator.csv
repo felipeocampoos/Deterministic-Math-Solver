@@ -1,0 +1,212 @@
+family,checkpoint,arm,arm_name,calculator_name,output_type,wrong_rows,scorable_rows,reference_band_crossings,crossing_pct,low_n,band_provenance
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Anion Gap,decimal,40,40,25,62.5,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Body Mass Index (BMI),decimal,20,20,15,75.0,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,85,85,51,60.0,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,59,59,40,67.8,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,86,86,42,48.84,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,89,89,53,59.55,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,66,66,51,77.27,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,53,53,25,47.17,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,PERC Rule for Pulmonary Embolism,integer,48,48,15,31.25,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Bazett Calculator,decimal,66,66,12,18.18,False,clinical-standard
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Framingham Calculator,decimal,20,20,12,60.0,False,clinical-standard
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Fridericia Calculator,decimal,92,92,39,42.39,False,clinical-standard
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Hodges Calculator,decimal,72,72,52,72.22,False,clinical-standard
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Rautaharju Calculator,decimal,94,94,59,62.77,False,clinical-standard
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,SIRS Criteria,integer,60,60,25,41.67,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,61,61,14,22.95,False,prompt-derived
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,integer,29,29,14,48.28,False,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Anion Gap,decimal,5,5,0,0.0,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Body Mass Index (BMI),decimal,74,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,100,0,0,,True,clinical-standard
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,SIRS Criteria,integer,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Anion Gap,decimal,14,14,9,64.29,True,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,74,3,1,33.33,True,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,80,80,43,53.75,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,77,77,53,68.83,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,98,98,71,72.45,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,93,93,75,80.65,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,6,6,6,100.0,True,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,84,84,52,61.9,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,72,72,33,45.83,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,2,2,0,0.0,True,clinical-standard
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,92,92,29,31.52,False,clinical-standard
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,SIRS Criteria,integer,85,85,43,50.59,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,83,83,34,40.96,False,prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,85,85,46,54.12,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Anion Gap,decimal,76,38,0,0.0,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Body Mass Index (BMI),decimal,57,34,34,100.0,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,54,43,21,48.84,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,78,48,27,56.25,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,94,60,36,60.0,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,95,91,35,38.46,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,63,33,30,90.91,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,93,17,14,82.35,True,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,89,2,0,0.0,True,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Bazett Calculator,decimal,24,5,1,20.0,True,clinical-standard
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Framingham Calculator,decimal,57,54,39,72.22,False,clinical-standard
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Fridericia Calculator,decimal,18,9,4,44.44,True,clinical-standard
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Hodges Calculator,decimal,75,73,36,49.32,False,clinical-standard
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Rautaharju Calculator,decimal,38,27,9,33.33,False,clinical-standard
+mistral,Mistral-7B-v0.3,E4,Program-Solve,SIRS Criteria,integer,66,55,22,40.0,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for DVT,decimal,77,62,52,83.87,False,prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,86,38,23,60.53,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Anion Gap,decimal,14,14,10,71.43,True,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,88,88,46,52.27,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,58,58,30,51.72,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,75,75,25,33.33,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,86,86,66,76.74,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,30,30,24,80.0,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,48,48,21,43.75,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,PERC Rule for Pulmonary Embolism,integer,23,23,2,8.7,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Framingham Calculator,decimal,8,8,0,0.0,True,clinical-standard
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Fridericia Calculator,decimal,9,9,5,55.56,True,clinical-standard
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Hodges Calculator,decimal,6,6,0,0.0,True,clinical-standard
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Rautaharju Calculator,decimal,44,44,19,43.18,False,clinical-standard
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,SIRS Criteria,integer,49,49,9,18.37,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,39,39,10,25.64,False,prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,integer,53,53,44,83.02,False,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Anion Gap,decimal,5,5,5,100.0,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Body Mass Index (BMI),decimal,40,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Fractional Excretion of Sodium (FENa),decimal,10,5,5,100.0,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,QTc Bazett Calculator,decimal,3,0,0,,True,clinical-standard
+phi35,Phi-3.5-mini,A5,Extract-Solve library,QTc Fridericia Calculator,decimal,2,0,0,,True,clinical-standard
+phi35,Phi-3.5-mini,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,100,0,0,,True,clinical-standard
+phi35,Phi-3.5-mini,A5,Extract-Solve library,SIRS Criteria,integer,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Anion Gap,decimal,61,61,59,96.72,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,26,1,1,100.0,True,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,68,68,34,50.0,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,66,66,40,60.61,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,91,91,62,68.13,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,87,87,53,60.92,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,47,43,42,97.67,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,84,84,55,65.48,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,81,81,30,37.04,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Bazett Calculator,decimal,7,0,0,,True,clinical-standard
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,2,2,0,0.0,True,clinical-standard
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Fridericia Calculator,decimal,5,4,0,0.0,True,clinical-standard
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Hodges Calculator,decimal,1,1,1,100.0,True,clinical-standard
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,70,70,8,11.43,False,clinical-standard
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,SIRS Criteria,integer,79,79,32,40.51,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,85,85,33,38.82,False,prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,78,78,40,51.28,False,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Anion Gap,decimal,6,5,5,100.0,True,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Body Mass Index (BMI),decimal,6,5,5,100.0,True,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,30,15,15,100.0,True,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,52,22,10,45.45,False,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,100,4,0,0.0,True,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,100,0,0,,True,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,81,73,67,91.78,False,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,52,36,25,69.44,False,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,17,5,0,0.0,True,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Bazett Calculator,decimal,1,0,0,,True,clinical-standard
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Framingham Calculator,decimal,4,1,0,0.0,True,clinical-standard
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Hodges Calculator,decimal,17,16,8,50.0,True,clinical-standard
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Rautaharju Calculator,decimal,24,24,5,20.83,False,clinical-standard
+phi35,Phi-3.5-mini,E4,Program-Solve,SIRS Criteria,integer,28,22,1,4.55,False,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for DVT,decimal,63,46,9,19.57,False,prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,66,46,46,100.0,False,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,15,15,8,53.33,True,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,30,30,23,76.67,False,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,40,40,12,30.0,False,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,43,43,21,48.84,False,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,14,14,0,0.0,True,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,27,27,12,44.44,False,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,PERC Rule for Pulmonary Embolism,integer,10,10,0,0.0,True,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,SIRS Criteria,integer,15,15,15,100.0,True,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,30,30,10,33.33,False,prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,integer,24,24,10,41.67,False,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Anion Gap,decimal,15,10,5,50.0,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,QTc Bazett Calculator,decimal,2,0,0,,True,clinical-standard
+qwen,Qwen2.5-7B,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,100,0,0,,True,clinical-standard
+qwen,Qwen2.5-7B,A5,Extract-Solve library,SIRS Criteria,integer,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Anion Gap,decimal,31,29,25,86.21,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,3,3,3,100.0,True,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,63,63,32,50.79,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,75,75,47,62.67,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,89,81,49,60.49,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,99,99,81,81.82,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,17,17,14,82.35,True,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,83,83,59,71.08,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,60,60,19,31.67,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Bazett Calculator,decimal,4,0,0,,True,clinical-standard
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,2,2,1,50.0,True,clinical-standard
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Fridericia Calculator,decimal,14,14,2,14.29,True,clinical-standard
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,58,58,6,10.34,False,clinical-standard
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,SIRS Criteria,integer,50,50,26,52.0,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,83,83,41,49.4,False,prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,76,76,27,35.53,False,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,40,40,23,57.5,False,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,64,59,25,42.37,False,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,44,44,20,45.45,False,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,85,80,40,50.0,False,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,11,11,10,90.91,True,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,10,10,5,50.0,True,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,5,0,0,,True,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,QTc Hodges Calculator,decimal,12,12,7,58.33,True,clinical-standard
+qwen,Qwen2.5-7B,E4,Program-Solve,SIRS Criteria,integer,29,29,11,37.93,False,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for DVT,decimal,17,9,2,22.22,True,prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,39,32,20,62.5,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,5,5,5,100.0,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,30,30,10,33.33,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,5,5,0,0.0,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,30,30,20,66.67,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,5,5,0,0.0,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,10,10,5,50.0,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,SIRS Criteria,integer,25,25,10,40.0,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,5,5,0,0.0,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,100,0,0,,True,clinical-standard
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,SIRS Criteria,integer,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,100,0,0,,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Anion Gap,decimal,68,68,63,92.65,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,8,8,3,37.5,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,83,83,48,57.83,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,58,58,36,62.07,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,79,78,48,61.54,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,68,68,34,50.0,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,50,50,47,94.0,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,70,70,57,81.43,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,56,56,17,30.36,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,1,1,0,0.0,True,clinical-standard
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,QTc Hodges Calculator,decimal,2,2,1,50.0,True,clinical-standard
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,73,73,20,27.4,False,clinical-standard
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,SIRS Criteria,integer,43,42,22,52.38,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,77,77,18,23.38,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,50,50,22,44.0,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,39,39,10,25.64,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,35,35,15,42.86,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,80,80,30,37.5,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,15,15,5,33.33,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,SIRS Criteria,integer,4,4,0,0.0,True,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Wells' Criteria for DVT,decimal,15,15,0,0.0,True,prompt-derived

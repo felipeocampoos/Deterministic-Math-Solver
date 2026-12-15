@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-11-10T09:05:01.517226",
+  "n_cases": 400,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "method": "medcalc_open_book",
+  "metrics": {
+    "accuracy": 0.1975,
+    "numeric_parse_rate": 0.9921052631578947,
+    "blank_prediction_rate": 0.0,
+    "accuracy_by_output_type": {
+      "date": 0.0,
+      "decimal": 0.16666666666666666,
+      "integer": 0.2785714285714286
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 377,
+      "date_exact": 20,
+      "numeric_parse_failed": 3
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 298,
+      "date_mismatch": 20,
+      "numeric_parse_failed": 3
+    },
+    "selection_source_counts": {
+      "single_pass": 400
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 362.05,
+    "average_completion_token_proxy": 195.9775,
+    "tool_computed_rate": 0.0,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "single_pass": 0.1975
+    },
+    "accuracy_by_category": {
+      "date": 0.0,
+      "diagnosis": 0.35,
+      "lab test": 0.21428571428571427,
+      "physical": 0.1,
+      "risk": 0.28,
+      "severity": 0.2
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.24074074074074073,
+      "Synthetic": 0.15714285714285714,
+      "Template": 0.05
+    },
+    "accuracy_by_calculator": {
+      "Albumin Corrected Delta Gap": 0.0,
+      "Body Mass Index (BMI)": 0.3,
+      "CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk": 0.35,
+      "CKD-EPI Equations for Glomerular Filtration Rate": 0.15,
+      "CURB-65 Score for Pneumonia Severity": 0.55,
+      "Calcium Correction for Hypoalbuminemia": 0.5,
+      "Caprini Score for Venous Thromboembolism (2005)": 0.05,
+      "Estimated Gestational Age": 0.0,
+      "Fractional Excretion of Sodium (FENa)": 0.25,
+      "Free Water Deficit": 0.0,
+      "Glasgow Coma Score (GCS)": 0.2,
+      "HAS-BLED Score for Major Bleeding Risk": 0.25,
+      "Ideal Body Weight": 0.05,
+      "LDL Calculated": 0.5,
+      "MDRD GFR Equation": 0.1,
+      "Maintenance Fluids Calculations": 0.0,
+      "QTc Fridericia Calculator": 0.0,
+      "SIRS Criteria": 0.35,
+      "Target weight": 0.15,
+      "Wells' Criteria for Pulmonary Embolism": 0.2
+    }
+  },
+  "runtime_seconds": 3603.7365415096283
+}

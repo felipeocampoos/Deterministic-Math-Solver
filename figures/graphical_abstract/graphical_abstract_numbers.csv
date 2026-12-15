@@ -1,0 +1,9 @@
+model,family,arm,series,n_seeds,n_rows,accuracy,note
+Qwen2.5-7B,qwen,A4,gold_solve_ceiling,5,1100,40.00,440 of 1100 covered
+Qwen2.5-7B,qwen,A3,open_book,5,5500,72.02,
+Qwen2.5-7B,qwen,E4,program_solve,5,5500,75.31,"minus open-book calculator-cluster CI [-3.49, 10.38], crosses zero"
+Qwen2.5-7B,qwen,E1,program_solve_blind,5,5500,28.04,"formula recalled, variables extracted"
+Qwen2.5-32B,qwen32b,A4,gold_solve_ceiling,5,1100,40.00,440 of 1100 covered
+Qwen2.5-32B,qwen32b,A3,open_book,5,5500,83.47,
+Qwen2.5-32B,qwen32b,E4,program_solve,5,5500,90.53,"minus open-book calculator-cluster CI [0.47, 14.60], clear of zero"
+Qwen2.5-32B,qwen32b,E1,program_solve_blind,5,5500,44.71,"formula recalled, variables extracted"

@@ -1,0 +1,9 @@
+Third-party data in this repository
+
+The MIT License in LICENSE covers the code and the results produced by this project. It does not cover the
+third-party data below, which keep their own terms (see README, "License"):
+
+- gpt_and_med_lm_evaluation/datasets/medcalc_counterfactual_v130/ is derived from MedCalc-Bench
+  (CC BY-SA 4.0) and is distributed under CC BY-SA 4.0.
+- gpt_and_med_lm_evaluation/datasets/cmedcalc_numeric/ holds metadata about CMedCalc-Bench, whose source
+  has no licence file and restricts the data to research evaluation.

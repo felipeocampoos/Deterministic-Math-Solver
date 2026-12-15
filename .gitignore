@@ -1,0 +1,19 @@
+# per-row results live in the separate archive (see README)
+results_*.csv
+# local environments and caches
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+# raw datasets rebuilt locally
+gpt_and_med_lm_evaluation/datasets/generated/
+gpt_and_med_lm_evaluation/datasets/cmedcalc_source/
+gpt_and_med_lm_evaluation/datasets/cmedcalc_numeric/test.jsonl
+gpt_and_med_lm_evaluation/datasets/cmedcalc_numeric/formulas.json
+gpt_and_med_lm_evaluation/datasets/mimic_calc*/*.jsonl
+logs/
+# the results archive and its unpacked checksum files
+deterministic_mathsolver_results*.tar.zst
+RESULTS_ARCHIVE_SHA256SUMS
+RESULTS_ARCHIVE_REDACTION.md

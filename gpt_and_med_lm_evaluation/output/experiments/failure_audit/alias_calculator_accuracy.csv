@@ -1,0 +1,9 @@
+calculator_name,rows,correct,checkpoint,family
+Albumin Corrected Delta Gap,100,96,Qwen2.5-7B,qwen
+Albumin Corrected Delta Ratio,100,78,Qwen2.5-7B,qwen
+Delta Gap,100,100,Qwen2.5-7B,qwen
+Delta Ratio,100,89,Qwen2.5-7B,qwen
+Albumin Corrected Delta Gap,100,100,Qwen2.5-32B-AWQ,qwen32b
+Albumin Corrected Delta Ratio,100,100,Qwen2.5-32B-AWQ,qwen32b
+Delta Gap,100,100,Qwen2.5-32B-AWQ,qwen32b
+Delta Ratio,100,100,Qwen2.5-32B-AWQ,qwen32b

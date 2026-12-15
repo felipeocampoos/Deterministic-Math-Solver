@@ -1,0 +1,902 @@
+family,checkpoint,arm,arm_name,calculator_name,output_type,metric_kind,wrong_rows,scorable_rows,median_absolute_error,p90_absolute_error,sign_flips,order_of_magnitude
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,APACHE II Score,integer,integer_points,94,94,8.0,21.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Adjusted Body Weight,decimal,relative_pct,42,42,10.468,16.426,0,3
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Albumin Corrected Anion Gap,decimal,relative_pct,45,45,45.31,3740.0,13,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Albumin Corrected Delta Gap,decimal,relative_pct,35,35,45.455,1112.0,4,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Albumin Corrected Delta Ratio,decimal,relative_pct,65,65,45.182,200.0,13,5
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Anion Gap,decimal,relative_pct,40,40,2613.265,8131.25,22,18
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Body Mass Index (BMI),decimal,relative_pct,20,20,18.378,43.975,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Body Surface Area Calculator,decimal,relative_pct,100,100,91.564,1196.942,0,29
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,76,76,1.5,3.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,95,95,55.187,338.924,0,11
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,integer_points,85,85,1.0,67.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,51,51,48.12,20714.848,0,9
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,74,74,1.5,7.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,59,59,1.0,2.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Charlson Comorbidity Index (CCI),integer,integer_points,62,62,1.0,6.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,86,86,2.0,8.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,87,87,42.436,114.358,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Delta Gap,decimal,relative_pct,49,49,713.793,13740.952,20,5
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Delta Gap,decimal,zero_gold_absolute,5,5,441.0,441.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Delta Ratio,decimal,relative_pct,58,58,235.0,11120.0,27,10
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Estimated Date of Conception,date,date_days,47,47,304.0,24421.4,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Estimated Date of Conception,date,no scorable value,53,0,,,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Estimated Due Date,date,date_days,59,59,65.0,160.2,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Estimated Due Date,date,no scorable value,41,0,,,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Estimated Gestational Age,date,date_days,87,87,57.0,219.4,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Estimated Gestational Age,date,no scorable value,13,0,,,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,33,33,1.0,2.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,89,89,9814.177,101797.977,0,80
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,relative_pct,66,66,883.424,20102.836,0,35
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,97,97,122.702,5189.855,10,19
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Free Water Deficit,decimal,relative_pct,91,91,100.0,6677.128,28,58
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Glasgow Coma Score (GCS),integer,integer_points,41,41,1.0,5.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,86,86,2.0,5.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,53,53,1.0,2.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,HEART Score for Major Cardiac Events,integer,integer_points,57,57,1.0,2.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,relative_pct,18,18,46.669,93.625,0,5
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Ideal Body Weight,decimal,relative_pct,22,22,6.967,22739.013,0,5
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,LDL Calculated,decimal,relative_pct,27,27,16.026,76.986,0,1
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,MDRD GFR Equation,decimal,relative_pct,95,95,111.166,1034.149,0,16
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,MELD Na (UNOS/OPTN),decimal,relative_pct,100,100,54.503,90.909,0,11
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Maintenance Fluids Calculations,decimal,relative_pct,30,30,32.203,62913.699,0,5
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Mean Arterial Pressure (MAP),decimal,relative_pct,15,15,37.033,52.386,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,38,38,55.556,91.784,0,5
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,PERC Rule for Pulmonary Embolism,integer,integer_points,48,48,1.0,62.6,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,90,90,30.0,70.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Bazett Calculator,decimal,relative_pct,66,66,22.706,38.593,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Framingham Calculator,decimal,relative_pct,20,20,9.042,11.016,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Fridericia Calculator,decimal,relative_pct,92,92,22.394,56.341,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Hodges Calculator,decimal,relative_pct,72,72,903.946,45585.796,0,37
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,QTc Rautaharju Calculator,decimal,relative_pct,94,94,88.9,74581.473,0,32
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,23,23,1.0,1.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,SIRS Criteria,integer,integer_points,60,60,1.0,1.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,83,83,2.0,4.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Serum Osmolality,decimal,relative_pct,40,40,41118.322,97192.252,0,25
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Sodium Correction for Hyperglycemia,decimal,relative_pct,59,59,9.211,188.303,0,5
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Steroid Conversion Calculator,decimal,relative_pct,24,24,39.65,94.057,0,3
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Target weight,decimal,relative_pct,5,5,39.294,40.039,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,relative_pct,54,54,33.333,100.0,0,7
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,zero_gold_absolute,7,7,1.0,1.0,0,0
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,integer,integer_points,29,29,1.5,3.0,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,APACHE II Score,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Adjusted Body Weight,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Albumin Corrected Anion Gap,decimal,no scorable value,32,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Albumin Corrected Anion Gap,decimal,relative_pct,5,5,420.0,420.0,5,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Albumin Corrected Delta Gap,decimal,no scorable value,66,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Anion Gap,decimal,relative_pct,5,5,32.143,32.143,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Body Mass Index (BMI),decimal,no scorable value,74,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Body Surface Area Calculator,decimal,no scorable value,3,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Caprini Score for Venous Thromboembolism (2005),integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Charlson Comorbidity Index (CCI),integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,10,10,1252.527,2669.74,5,5
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Delta Gap,decimal,no scorable value,10,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Delta Gap,decimal,relative_pct,5,5,114.286,114.286,5,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Framingham Risk Score for Hard Coronary Heart Disease,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Free Water Deficit,decimal,no scorable value,6,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Glasgow Coma Score (GCS),integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,HEART Score for Major Cardiac Events,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Ideal Body Weight,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,LDL Calculated,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,MDRD GFR Equation,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,MELD Na (UNOS/OPTN),decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Maintenance Fluids Calculations,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Morphine Milligram Equivalents (MME) Calculator,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Revised Cardiac Risk Index for Pre-Operative Risk,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,SIRS Criteria,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Sodium Correction for Hyperglycemia,decimal,no scorable value,65,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Steroid Conversion Calculator,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Target weight,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,APACHE II Score,integer,integer_points,97,97,12.0,21.4,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Adjusted Body Weight,decimal,relative_pct,79,79,30.81,597.298,0,16
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Albumin Corrected Anion Gap,decimal,no scorable value,32,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Albumin Corrected Anion Gap,decimal,relative_pct,7,7,420.0,420.0,5,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Albumin Corrected Delta Gap,decimal,no scorable value,65,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Albumin Corrected Delta Gap,decimal,relative_pct,1,1,500.0,500.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Albumin Corrected Delta Ratio,decimal,relative_pct,4,4,56.616,234.541,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Anion Gap,decimal,relative_pct,14,14,78.571,89.286,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,no scorable value,71,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,relative_pct,3,3,87.195,90.186,0,1
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Body Surface Area Calculator,decimal,no scorable value,2,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,84,84,2.0,3.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,97,97,97.457,4142.024,0,32
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,integer_points,80,80,2.0,68.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,22,22,91.747,94.036,0,20
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,97,97,5.0,8.4,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,77,77,1.0,2.2,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Charlson Comorbidity Index (CCI),integer,integer_points,75,75,3.0,8.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,98,98,4.5,9.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,1,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,14,14,98.873,2406.181,4,6
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Delta Gap,decimal,no scorable value,10,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Delta Gap,decimal,relative_pct,10,10,114.286,115.857,6,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Delta Gap,decimal,zero_gold_absolute,1,1,3.0,3.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Delta Ratio,decimal,relative_pct,1,1,850.0,850.0,1,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,77,77,1.0,4.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,93,93,198.022,842.958,56,9
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,relative_pct,6,6,418.108,51853.615,0,1
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,95,95,90.888,1397.006,0,27
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Free Water Deficit,decimal,no scorable value,5,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Glasgow Coma Score (GCS),integer,integer_points,88,88,4.0,8.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,94,94,5.0,10.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,84,84,1.0,3.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,HEART Score for Major Cardiac Events,integer,integer_points,97,97,4.0,6.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,relative_pct,100,100,537.239,2431.247,0,33
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Ideal Body Weight,decimal,relative_pct,88,88,105.953,496.297,0,9
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,LDL Calculated,decimal,no scorable value,53,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,LDL Calculated,decimal,relative_pct,36,36,94.892,205.951,0,12
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,MDRD GFR Equation,decimal,relative_pct,98,98,95.832,3283.178,0,21
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,MELD Na (UNOS/OPTN),decimal,no scorable value,1,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,MELD Na (UNOS/OPTN),decimal,relative_pct,98,98,85.462,117.558,0,26
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Maintenance Fluids Calculations,decimal,relative_pct,99,99,912.346,10346.078,0,53
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Mean Arterial Pressure (MAP),decimal,relative_pct,6,6,97.017,98.14,0,4
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,89,89,77.766,327.637,0,9
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,integer_points,72,72,1.0,3.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,99,99,116.0,159.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,1,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,relative_pct,2,2,99.958,99.965,0,2
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,relative_pct,92,92,29.818,99.952,0,14
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,75,75,1.0,3.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,SIRS Criteria,integer,integer_points,85,85,2.0,3.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,98,98,6.0,9.0,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Serum Osmolality,decimal,relative_pct,3,3,99.295,99.364,0,3
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Sodium Correction for Hyperglycemia,decimal,no scorable value,65,0,,,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Sodium Correction for Hyperglycemia,decimal,relative_pct,1,1,1434.293,1434.293,0,1
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Steroid Conversion Calculator,decimal,relative_pct,97,97,85.007,2731.418,0,31
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Target weight,decimal,relative_pct,69,69,49.544,463.489,0,7
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,relative_pct,73,73,66.667,100.0,2,5
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,zero_gold_absolute,10,10,3.0,5.25,0,0
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,integer_points,85,85,2.0,5.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,APACHE II Score,integer,no scorable value,100,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Adjusted Body Weight,decimal,no scorable value,21,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Adjusted Body Weight,decimal,relative_pct,78,78,758.354,840.496,18,5
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Albumin Corrected Anion Gap,decimal,no scorable value,11,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Albumin Corrected Anion Gap,decimal,relative_pct,71,71,1957.5,132241.727,28,17
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Albumin Corrected Delta Gap,decimal,no scorable value,30,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Albumin Corrected Delta Gap,decimal,relative_pct,51,51,966.857,9490.5,21,16
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Albumin Corrected Delta Ratio,decimal,no scorable value,58,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Albumin Corrected Delta Ratio,decimal,relative_pct,25,25,563.483,5557.895,18,2
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Anion Gap,decimal,no scorable value,38,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Anion Gap,decimal,relative_pct,38,38,1927.194,99900.0,0,19
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Body Mass Index (BMI),decimal,no scorable value,23,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Body Mass Index (BMI),decimal,relative_pct,34,34,84.796,9900.0,0,17
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Body Surface Area Calculator,decimal,no scorable value,12,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Body Surface Area Calculator,decimal,relative_pct,58,58,99.684,3062.28,0,42
+mistral,Mistral-7B-v0.3,E4,Program-Solve,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,34,34,1.0,5.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,no scorable value,51,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,39,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,51,51,99.978,16486.861,0,35
+mistral,Mistral-7B-v0.3,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,integer_points,43,43,1.0,2.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,no scorable value,11,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Calcium Correction for Hypoalbuminemia,decimal,no scorable value,2,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,47,47,28.792,78.334,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,5,5,2.0,5.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Caprini Score for Venous Thromboembolism (2005),integer,no scorable value,95,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,48,48,1.0,39.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,no scorable value,30,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,integer_points,40,40,4.0,122.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,no scorable value,47,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,60,60,2.0,14.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,34,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,22,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,54,54,275.267,56305.433,31,4
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Delta Gap,decimal,no scorable value,14,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Delta Gap,decimal,relative_pct,45,45,490.0,648000.0,27,8
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Delta Gap,decimal,zero_gold_absolute,4,4,28971.0,28971.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Delta Ratio,decimal,no scorable value,12,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Delta Ratio,decimal,relative_pct,59,59,2272.495,7656.227,42,11
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Estimated Date of Conception,date,date_days,46,46,14.0,205.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Estimated Date of Conception,date,no scorable value,10,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Estimated Due Date,date,date_days,64,64,150.0,1816.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Estimated Due Date,date,no scorable value,27,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Estimated Gestational Age,date,date_days,24,24,87.0,235.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Estimated Gestational Age,date,no scorable value,2,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,44,44,1.0,1.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,14,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,no scorable value,4,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,91,91,99900.0,99900.1,0,91
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,no scorable value,30,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,relative_pct,33,33,99900.0,99902.064,0,32
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Framingham Risk Score for Hard Coronary Heart Disease,decimal,no scorable value,25,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,33,33,93.316,189.712,3,16
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Free Water Deficit,decimal,no scorable value,37,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Free Water Deficit,decimal,relative_pct,42,42,3596.413,14085.965,33,9
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Glasgow Coma Score (GCS),integer,integer_points,44,44,2.5,10.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Glasgow Coma Score (GCS),integer,no scorable value,26,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,31,31,2.0,8.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,32,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,17,17,1.0,3.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,no scorable value,76,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,HEART Score for Major Cardiac Events,integer,integer_points,37,37,48.0,64.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,HEART Score for Major Cardiac Events,integer,no scorable value,56,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,44,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,relative_pct,22,22,96.76,3239905.542,0,22
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Ideal Body Weight,decimal,no scorable value,67,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Ideal Body Weight,decimal,relative_pct,18,18,54.955,195.364,0,1
+mistral,Mistral-7B-v0.3,E4,Program-Solve,LDL Calculated,decimal,no scorable value,7,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,MDRD GFR Equation,decimal,no scorable value,23,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,MDRD GFR Equation,decimal,relative_pct,38,38,88.237,501719.329,0,16
+mistral,Mistral-7B-v0.3,E4,Program-Solve,MELD Na (UNOS/OPTN),decimal,no scorable value,33,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,MELD Na (UNOS/OPTN),decimal,relative_pct,36,36,13.043,90.857,0,5
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Maintenance Fluids Calculations,decimal,no scorable value,4,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Mean Arterial Pressure (MAP),decimal,no scorable value,3,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Morphine Milligram Equivalents (MME) Calculator,decimal,no scorable value,32,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,53,53,99.9,1551311.098,0,52
+mistral,Mistral-7B-v0.3,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,integer_points,2,2,1.0,1.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,no scorable value,87,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,30,30,22.5,38.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,58,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Bazett Calculator,decimal,no scorable value,19,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Bazett Calculator,decimal,relative_pct,5,5,25.0,59949.941,0,1
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Framingham Calculator,decimal,no scorable value,3,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Framingham Calculator,decimal,relative_pct,54,54,19480.811,26691.691,5,49
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Fridericia Calculator,decimal,no scorable value,9,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Fridericia Calculator,decimal,relative_pct,9,9,99900.267,99900.267,0,5
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Hodges Calculator,decimal,no scorable value,2,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Hodges Calculator,decimal,relative_pct,73,73,22507.104,37432.872,16,40
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Rautaharju Calculator,decimal,no scorable value,11,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,QTc Rautaharju Calculator,decimal,relative_pct,27,27,39.707,1750.0,0,4
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,6,6,1.0,2.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Revised Cardiac Risk Index for Pre-Operative Risk,integer,no scorable value,68,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,SIRS Criteria,integer,integer_points,55,55,1.0,2.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,SIRS Criteria,integer,no scorable value,11,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,18,18,5.5,71.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,80,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Serum Osmolality,decimal,no scorable value,21,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Serum Osmolality,decimal,relative_pct,38,38,2400.825,97557.343,0,34
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Sodium Correction for Hyperglycemia,decimal,no scorable value,29,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Sodium Correction for Hyperglycemia,decimal,relative_pct,32,32,2112.264,98423.645,0,28
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Steroid Conversion Calculator,decimal,no scorable value,83,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Steroid Conversion Calculator,decimal,relative_pct,13,13,400.3,2399.751,0,5
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Target weight,decimal,no scorable value,7,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Target weight,decimal,relative_pct,38,38,99.99,1820.0,0,30
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for DVT,decimal,no scorable value,15,0,,,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for DVT,decimal,relative_pct,53,53,66.667,66.667,2,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for DVT,decimal,zero_gold_absolute,9,9,2.0,3.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,integer_points,38,38,2.5,4.0,0,0
+mistral,Mistral-7B-v0.3,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,no scorable value,48,0,,,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,APACHE II Score,integer,integer_points,95,95,11.0,23.4,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Albumin Corrected Anion Gap,decimal,relative_pct,39,39,229.137,2707.143,22,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Albumin Corrected Delta Gap,decimal,relative_pct,38,38,154.545,300.0,25,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Albumin Corrected Delta Ratio,decimal,relative_pct,21,21,107.937,131.581,11,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Anion Gap,decimal,relative_pct,14,14,74.8,311.111,5,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Body Surface Area Calculator,decimal,relative_pct,5,5,90.015,90.015,0,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,71,71,2.0,4.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,95,95,65.051,154.048,0,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,integer_points,88,88,67.0,68.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,10,10,69.029,70.2,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,79,79,3.0,8.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,58,58,1.0,2.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Charlson Comorbidity Index (CCI),integer,integer_points,37,37,1.0,2.4,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,75,75,1.0,2.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,54,54,8.319,99.886,0,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Delta Gap,decimal,relative_pct,32,32,300.0,1200.0,10,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Delta Ratio,decimal,relative_pct,43,43,600.0,1757.271,14,13
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Estimated Date of Conception,date,date_days,91,91,207.0,313.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Estimated Due Date,date,date_days,100,100,75.0,242.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Estimated Gestational Age,date,date_days,85,85,24.0,155.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,19,19,1.0,2.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,86,86,99.901,905.857,0,70
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,relative_pct,30,30,742.458,9918.522,0,10
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,100,100,244.554,11437.09,0,55
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Free Water Deficit,decimal,relative_pct,76,76,1592.56,13933.333,45,22
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Glasgow Coma Score (GCS),integer,integer_points,51,51,6.0,8.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,90,90,3.0,5.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,48,48,1.0,2.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,HEART Score for Major Cardiac Events,integer,integer_points,60,60,2.0,5.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,LDL Calculated,decimal,relative_pct,36,36,16.807,24.539,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,MDRD GFR Equation,decimal,relative_pct,97,97,43.671,156.994,0,1
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,MELD Na (UNOS/OPTN),decimal,relative_pct,100,100,53.0,93.462,0,19
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Maintenance Fluids Calculations,decimal,relative_pct,49,49,35.484,37.629,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,37,37,37.533,86.957,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,PERC Rule for Pulmonary Embolism,integer,integer_points,23,23,1.0,2.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,82,82,25.0,40.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Framingham Calculator,decimal,relative_pct,8,8,22.059,34.2,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Fridericia Calculator,decimal,relative_pct,9,9,99.899,99.901,0,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Hodges Calculator,decimal,relative_pct,6,6,55.567,55.567,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,QTc Rautaharju Calculator,decimal,relative_pct,44,44,89.992,90.083,0,17
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,50,50,1.0,2.1,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,SIRS Criteria,integer,integer_points,49,49,1.0,2.0,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,95,95,3.0,9.6,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Serum Osmolality,decimal,relative_pct,20,20,9.225,80349.179,0,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Sodium Correction for Hyperglycemia,decimal,relative_pct,5,5,8.609,8.609,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Steroid Conversion Calculator,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Steroid Conversion Calculator,decimal,relative_pct,88,88,97.0,99.572,0,52
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Target weight,decimal,relative_pct,5,5,90.004,90.013,0,5
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,relative_pct,29,29,33.333,100.0,0,4
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,zero_gold_absolute,10,10,2.5,3.2,0,0
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,integer,integer_points,53,53,3.0,4.5,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,APACHE II Score,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Adjusted Body Weight,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Albumin Corrected Delta Ratio,decimal,no scorable value,4,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Anion Gap,decimal,relative_pct,5,5,74.8,74.8,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Body Mass Index (BMI),decimal,no scorable value,40,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Body Surface Area Calculator,decimal,no scorable value,30,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Calcium Correction for Hypoalbuminemia,decimal,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Caprini Score for Venous Thromboembolism (2005),integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Charlson Comorbidity Index (CCI),integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Delta Gap,decimal,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Delta Gap,decimal,relative_pct,5,5,114.286,114.286,5,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Estimated Date of Conception,date,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Estimated Due Date,date,no scorable value,43,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Estimated Gestational Age,date,no scorable value,8,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Fractional Excretion of Sodium (FENa),decimal,no scorable value,5,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Fractional Excretion of Sodium (FENa),decimal,relative_pct,5,5,43.901,43.901,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Framingham Risk Score for Hard Coronary Heart Disease,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Free Water Deficit,decimal,relative_pct,10,10,110.49,120.98,0,5
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Glasgow Coma Score (GCS),integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,HEART Score for Major Cardiac Events,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Ideal Body Weight,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,LDL Calculated,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,MDRD GFR Equation,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,MELD Na (UNOS/OPTN),decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Maintenance Fluids Calculations,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Morphine Milligram Equivalents (MME) Calculator,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,QTc Bazett Calculator,decimal,no scorable value,3,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,QTc Fridericia Calculator,decimal,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Revised Cardiac Risk Index for Pre-Operative Risk,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,SIRS Criteria,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Serum Osmolality,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Sodium Correction for Hyperglycemia,decimal,no scorable value,6,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Steroid Conversion Calculator,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Target weight,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,APACHE II Score,integer,integer_points,100,100,16.0,26.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Adjusted Body Weight,decimal,relative_pct,70,70,49.962,99.534,1,22
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Albumin Corrected Anion Gap,decimal,relative_pct,8,8,90.952,96.175,0,4
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Albumin Corrected Delta Gap,decimal,relative_pct,28,28,98.198,126.667,10,7
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Albumin Corrected Delta Ratio,decimal,no scorable value,4,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Albumin Corrected Delta Ratio,decimal,relative_pct,16,16,27.501,170.002,1,1
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Anion Gap,decimal,relative_pct,61,61,85.0,92.347,2,9
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,no scorable value,25,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,relative_pct,1,1,7408.928,7408.928,0,1
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Body Surface Area Calculator,decimal,no scorable value,15,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Body Surface Area Calculator,decimal,relative_pct,14,14,239767.273,866263.439,0,14
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,77,77,2.0,3.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,98,98,114.551,4072.085,0,39
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,integer_points,68,68,1.0,2.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Calcium Correction for Hypoalbuminemia,decimal,no scorable value,3,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,35,35,91.543,94.061,0,31
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,99,99,6.0,11.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,66,66,1.0,2.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Charlson Comorbidity Index (CCI),integer,integer_points,79,79,2.0,7.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,91,91,4.0,10.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,3,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,13,13,96.86,98.809,0,10
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Delta Gap,decimal,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Delta Gap,decimal,relative_pct,6,6,73.864,98.81,1,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Delta Gap,decimal,zero_gold_absolute,1,1,3.0,3.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Delta Ratio,decimal,relative_pct,1,1,126.667,126.667,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Estimated Date of Conception,date,no scorable value,97,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Estimated Due Date,date,no scorable value,45,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Estimated Gestational Age,date,date_days,1,1,1.0,1.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Estimated Gestational Age,date,no scorable value,5,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,75,75,1.0,2.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,87,87,116.461,1051.29,11,15
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,no scorable value,4,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,relative_pct,43,43,21246.084,63351.777,0,28
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,95,95,79.923,1006.195,0,21
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Free Water Deficit,decimal,relative_pct,14,14,110.49,9664.017,3,5
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Glasgow Coma Score (GCS),integer,integer_points,96,96,6.0,10.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,94,94,5.0,9.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,84,84,1.0,3.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,HEART Score for Major Cardiac Events,integer,integer_points,92,92,2.5,6.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,relative_pct,100,100,447.297,1880.983,0,27
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Ideal Body Weight,decimal,relative_pct,55,55,17.448,74.96,0,3
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,LDL Calculated,decimal,no scorable value,13,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,LDL Calculated,decimal,relative_pct,72,72,95.781,98.305,0,60
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,MDRD GFR Equation,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,MDRD GFR Equation,decimal,relative_pct,98,98,211.773,3083.097,0,39
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,MELD Na (UNOS/OPTN),decimal,relative_pct,100,100,85.462,88.545,0,5
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Maintenance Fluids Calculations,decimal,relative_pct,45,45,68.273,2225.027,0,19
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Mean Arterial Pressure (MAP),decimal,relative_pct,1,1,98.0,98.0,0,1
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,89,89,60.0,510.063,0,13
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,integer_points,81,81,2.0,4.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,100,100,116.0,159.6,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Bazett Calculator,decimal,no scorable value,7,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,relative_pct,2,2,51.341,86.849,0,1
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Fridericia Calculator,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Fridericia Calculator,decimal,relative_pct,4,4,17.384,20.068,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Hodges Calculator,decimal,relative_pct,1,1,5.092,5.092,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,relative_pct,70,70,6.282,96.716,0,12
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,78,78,1.0,2.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,SIRS Criteria,integer,integer_points,79,79,2.0,2.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,100,100,6.0,10.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Serum Osmolality,decimal,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Serum Osmolality,decimal,relative_pct,18,18,99.313,99.381,0,18
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Sodium Correction for Hyperglycemia,decimal,no scorable value,8,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Sodium Correction for Hyperglycemia,decimal,relative_pct,16,16,1418.166,1455.147,0,16
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Steroid Conversion Calculator,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Steroid Conversion Calculator,decimal,relative_pct,93,93,93.748,2246.104,0,40
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Target weight,decimal,relative_pct,22,22,49.008,169.749,0,5
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,relative_pct,75,75,50.0,100.0,2,6
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,zero_gold_absolute,10,10,3.0,4.0,0,0
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,integer_points,78,78,1.5,3.5,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,APACHE II Score,integer,integer_points,38,38,7.0,18.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,APACHE II Score,integer,no scorable value,62,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Adjusted Body Weight,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Adjusted Body Weight,decimal,relative_pct,31,31,621.41,832.09,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Albumin Corrected Anion Gap,decimal,relative_pct,66,66,923.323,2578.571,45,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Albumin Corrected Delta Gap,decimal,relative_pct,76,76,1650.0,12833.333,47,27
+phi35,Phi-3.5-mini,E4,Program-Solve,Albumin Corrected Delta Ratio,decimal,relative_pct,85,85,1877.589,40824.02,61,14
+phi35,Phi-3.5-mini,E4,Program-Solve,Anion Gap,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Anion Gap,decimal,relative_pct,5,5,74.8,74.8,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Body Mass Index (BMI),decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Body Mass Index (BMI),decimal,relative_pct,5,5,999900.147,999900.147,0,5
+phi35,Phi-3.5-mini,E4,Program-Solve,Body Surface Area Calculator,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Body Surface Area Calculator,decimal,relative_pct,16,16,90.0,900.002,0,9
+phi35,Phi-3.5-mini,E4,Program-Solve,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,30,30,2.0,2.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,no scorable value,16,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,11,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,42,42,26.036,272.401,0,1
+phi35,Phi-3.5-mini,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,integer_points,15,15,1.0,2.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,no scorable value,15,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,10,10,451.363,839.952,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,50,50,2.0,5.1,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Caprini Score for Venous Thromboembolism (2005),integer,no scorable value,26,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,22,22,1.0,2.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,no scorable value,30,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,integer_points,34,34,2.0,12.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,no scorable value,42,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,4,4,1.0,1.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,96,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,7,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,45,45,17.278,1004.32,4,5
+phi35,Phi-3.5-mini,E4,Program-Solve,Delta Gap,decimal,no scorable value,5,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Delta Gap,decimal,relative_pct,5,5,200.0,200.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Delta Ratio,decimal,relative_pct,6,6,57150.0,57150.0,5,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Estimated Date of Conception,date,date_days,94,94,266.0,266.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Estimated Date of Conception,date,no scorable value,6,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Estimated Due Date,date,date_days,53,53,34.0,1680.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Estimated Due Date,date,no scorable value,45,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,35,35,1.0,1.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,12,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,no scorable value,8,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,relative_pct,73,73,5502.678,8740.007,0,54
+phi35,Phi-3.5-mini,E4,Program-Solve,Framingham Risk Score for Hard Coronary Heart Disease,decimal,no scorable value,23,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,43,43,1561.958,31879.519,0,36
+phi35,Phi-3.5-mini,E4,Program-Solve,Free Water Deficit,decimal,no scorable value,3,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Free Water Deficit,decimal,relative_pct,23,23,20.0,84.0,0,3
+phi35,Phi-3.5-mini,E4,Program-Solve,Glasgow Coma Score (GCS),integer,integer_points,29,29,1.0,4.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Glasgow Coma Score (GCS),integer,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,12,12,1.0,3.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,74,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,36,36,1.5,2.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,no scorable value,16,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,HEART Score for Major Cardiac Events,integer,integer_points,53,53,2.0,3.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,HEART Score for Major Cardiac Events,integer,no scorable value,30,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,relative_pct,4,4,94.444,94.444,0,4
+phi35,Phi-3.5-mini,E4,Program-Solve,Ideal Body Weight,decimal,no scorable value,19,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Ideal Body Weight,decimal,relative_pct,11,11,243.033,750.989,5,1
+phi35,Phi-3.5-mini,E4,Program-Solve,LDL Calculated,decimal,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,LDL Calculated,decimal,relative_pct,10,10,561.791,1094.132,5,0
+phi35,Phi-3.5-mini,E4,Program-Solve,MDRD GFR Equation,decimal,relative_pct,10,10,25.8,33.22,0,1
+phi35,Phi-3.5-mini,E4,Program-Solve,MELD Na (UNOS/OPTN),decimal,no scorable value,10,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,MELD Na (UNOS/OPTN),decimal,relative_pct,69,69,34.667,92.308,0,22
+phi35,Phi-3.5-mini,E4,Program-Solve,Mean Arterial Pressure (MAP),decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Morphine Milligram Equivalents (MME) Calculator,decimal,no scorable value,6,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,30,30,46.293,88.679,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,integer_points,5,5,1.0,1.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,no scorable value,12,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,48,48,12.5,50.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,35,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Bazett Calculator,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Framingham Calculator,decimal,no scorable value,3,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Framingham Calculator,decimal,relative_pct,1,1,37.845,37.845,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Hodges Calculator,decimal,no scorable value,1,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Hodges Calculator,decimal,relative_pct,16,16,70.996,491.728,0,3
+phi35,Phi-3.5-mini,E4,Program-Solve,QTc Rautaharju Calculator,decimal,relative_pct,24,24,99.9,18836.221,0,17
+phi35,Phi-3.5-mini,E4,Program-Solve,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,15,15,1.0,2.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Revised Cardiac Risk Index for Pre-Operative Risk,integer,no scorable value,2,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,SIRS Criteria,integer,integer_points,22,22,1.0,1.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,SIRS Criteria,integer,no scorable value,6,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,100,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Serum Osmolality,decimal,relative_pct,15,15,11.669,25.937,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Sodium Correction for Hyperglycemia,decimal,relative_pct,10,10,5008.013,8823.126,0,10
+phi35,Phi-3.5-mini,E4,Program-Solve,Steroid Conversion Calculator,decimal,no scorable value,8,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Steroid Conversion Calculator,decimal,relative_pct,40,40,90.513,145.529,0,22
+phi35,Phi-3.5-mini,E4,Program-Solve,Target weight,decimal,relative_pct,24,24,84.5,99.272,0,7
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for DVT,decimal,no scorable value,17,0,,,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for DVT,decimal,relative_pct,36,36,66.667,150.0,0,5
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for DVT,decimal,zero_gold_absolute,10,10,2.5,4.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,integer_points,46,46,3.0,7.0,0,0
+phi35,Phi-3.5-mini,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,no scorable value,20,0,,,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,APACHE II Score,integer,integer_points,98,98,5.0,8.3,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Albumin Corrected Anion Gap,decimal,relative_pct,12,12,420.0,1500.0,10,2
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Albumin Corrected Delta Gap,decimal,relative_pct,5,5,300.0,300.0,5,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Albumin Corrected Delta Ratio,decimal,relative_pct,5,5,79.529,79.529,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,30,30,1.0,2.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,84,84,29.182,51.466,0,1
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,integer_points,15,15,1.0,1.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,15,15,47.735,87.578,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,46,46,1.0,2.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,30,30,1.0,1.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Charlson Comorbidity Index (CCI),integer,integer_points,42,42,1.0,4.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,40,40,1.0,1.1,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,26,26,16.891,22.389,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Delta Gap,decimal,relative_pct,5,5,114.286,114.286,5,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Delta Ratio,decimal,relative_pct,1,1,300.0,300.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Estimated Date of Conception,date,date_days,34,34,20.0,30.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Estimated Due Date,date,date_days,99,99,30.0,75.2,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Estimated Due Date,date,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Estimated Gestational Age,date,date_days,63,63,28.0,185.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,36,36,1.0,1.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,43,43,99959.436,4062400.0,0,43
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,relative_pct,14,14,13.043,16.408,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,100,100,100.0,3949.836,3,61
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Free Water Deficit,decimal,relative_pct,66,66,199.726,676.532,36,14
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Glasgow Coma Score (GCS),integer,integer_points,40,40,1.0,2.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,65,65,2.0,4.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,27,27,1.0,2.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,HEART Score for Major Cardiac Events,integer,integer_points,44,44,1.0,2.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,LDL Calculated,decimal,relative_pct,14,14,26.107,112.381,5,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,MDRD GFR Equation,decimal,relative_pct,95,95,50.204,137.735,0,6
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,MELD Na (UNOS/OPTN),decimal,relative_pct,77,77,15.152,49.939,0,6
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,35,35,90.741,100.0,0,10
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,PERC Rule for Pulmonary Embolism,integer,integer_points,10,10,1.0,1.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,51,51,10.0,20.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,16,16,1.0,2.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,SIRS Criteria,integer,integer_points,15,15,1.0,1.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,71,71,1.0,5.0,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Serum Osmolality,decimal,relative_pct,14,14,9.225,12.096,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Steroid Conversion Calculator,decimal,relative_pct,1,1,400.188,400.188,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,relative_pct,30,30,58.333,66.667,0,0
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,Wells' Criteria for Pulmonary Embolism,integer,integer_points,24,24,1.5,3.0,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,APACHE II Score,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Adjusted Body Weight,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Albumin Corrected Anion Gap,decimal,relative_pct,5,5,420.0,420.0,5,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Anion Gap,decimal,no scorable value,5,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Anion Gap,decimal,relative_pct,10,10,53.471,74.8,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Body Surface Area Calculator,decimal,no scorable value,27,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Caprini Score for Venous Thromboembolism (2005),integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Charlson Comorbidity Index (CCI),integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Delta Gap,decimal,relative_pct,5,5,114.286,114.286,5,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Estimated Date of Conception,date,date_days,5,5,87.0,87.0,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Framingham Risk Score for Hard Coronary Heart Disease,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Free Water Deficit,decimal,relative_pct,5,5,120.98,120.98,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Glasgow Coma Score (GCS),integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,HEART Score for Major Cardiac Events,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Ideal Body Weight,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,LDL Calculated,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,MDRD GFR Equation,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,MELD Na (UNOS/OPTN),decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Maintenance Fluids Calculations,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Morphine Milligram Equivalents (MME) Calculator,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,QTc Bazett Calculator,decimal,no scorable value,2,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Revised Cardiac Risk Index for Pre-Operative Risk,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,SIRS Criteria,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Steroid Conversion Calculator,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Target weight,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,APACHE II Score,integer,integer_points,99,99,17.0,25.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,APACHE II Score,integer,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Adjusted Body Weight,decimal,no scorable value,5,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Adjusted Body Weight,decimal,relative_pct,81,81,28.508,99.845,0,13
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Albumin Corrected Anion Gap,decimal,relative_pct,9,9,420.0,420.0,5,1
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Anion Gap,decimal,no scorable value,2,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Anion Gap,decimal,relative_pct,29,29,78.571,88.889,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,relative_pct,3,3,7408.928,7408.928,0,3
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Body Surface Area Calculator,decimal,no scorable value,24,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Body Surface Area Calculator,decimal,relative_pct,1,1,99.571,99.571,0,1
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,80,80,1.0,3.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,97,97,2620.599,18116.085,0,58
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,integer_points,63,63,1.0,2.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,4,4,53.541,61.098,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,98,98,5.0,11.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,75,75,1.0,2.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Charlson Comorbidity Index (CCI),integer,integer_points,77,77,2.0,7.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,81,81,4.0,9.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,8,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Delta Gap,decimal,relative_pct,8,8,114.286,114.286,5,3
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Delta Ratio,decimal,relative_pct,9,9,100.0,4455.992,1,7
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Estimated Date of Conception,date,date_days,5,5,87.0,87.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Estimated Due Date,date,date_days,28,28,4.0,8.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Estimated Gestational Age,date,date_days,1,1,30.0,30.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,77,77,1.0,2.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,99,99,200.107,1097.022,61,15
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,relative_pct,17,17,20102.836,41112.627,0,12
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,94,94,83.612,1397.006,0,20
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Free Water Deficit,decimal,relative_pct,8,8,120.98,120.98,0,3
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Glasgow Coma Score (GCS),integer,integer_points,79,79,3.0,6.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,93,93,7.0,11.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,83,83,2.0,3.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,HEART Score for Major Cardiac Events,integer,integer_points,98,98,4.0,6.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,35,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,relative_pct,63,63,49.699,183.872,0,2
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Ideal Body Weight,decimal,no scorable value,4,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Ideal Body Weight,decimal,relative_pct,76,76,17.598,40.18,0,3
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,LDL Calculated,decimal,no scorable value,50,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,LDL Calculated,decimal,relative_pct,33,33,100.0,100.0,0,28
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,MDRD GFR Equation,decimal,no scorable value,10,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,MDRD GFR Equation,decimal,relative_pct,89,89,717.322,12997.821,0,42
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,MELD Na (UNOS/OPTN),decimal,no scorable value,6,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,MELD Na (UNOS/OPTN),decimal,relative_pct,92,92,85.462,96.387,0,12
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Maintenance Fluids Calculations,decimal,no scorable value,5,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Maintenance Fluids Calculations,decimal,relative_pct,94,94,136.593,2612.329,0,35
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Mean Arterial Pressure (MAP),decimal,relative_pct,1,1,97.143,97.143,0,1
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,89,89,70.47,580.851,0,11
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,integer_points,60,60,1.0,2.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,98,98,110.0,158.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,2,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Bazett Calculator,decimal,no scorable value,4,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,relative_pct,2,2,10.071,13.994,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Fridericia Calculator,decimal,relative_pct,14,14,17.687,20.211,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,relative_pct,58,58,14.225,34.893,0,3
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,78,78,1.0,3.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Revised Cardiac Risk Index for Pre-Operative Risk,integer,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,SIRS Criteria,integer,integer_points,50,50,2.0,3.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,98,98,6.0,8.0,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Serum Osmolality,decimal,relative_pct,1,1,99.295,99.295,0,1
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Sodium Correction for Hyperglycemia,decimal,relative_pct,12,12,1434.293,1761.939,0,12
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Steroid Conversion Calculator,decimal,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Steroid Conversion Calculator,decimal,relative_pct,99,99,70.015,233.338,0,1
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,relative_pct,74,74,66.667,100.0,4,17
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,zero_gold_absolute,9,9,3.0,4.2,0,0
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,integer_points,76,76,1.5,4.75,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,APACHE II Score,integer,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Albumin Corrected Anion Gap,decimal,relative_pct,19,19,40.0,870.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Albumin Corrected Delta Gap,decimal,relative_pct,4,4,30.0,30.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Albumin Corrected Delta Ratio,decimal,relative_pct,22,22,142.105,194.518,3,0
+qwen,Qwen2.5-7B,E4,Program-Solve,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,27,27,1.0,2.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,3,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,14,14,41.958,99.538,0,5
+qwen,Qwen2.5-7B,E4,Program-Solve,CURB-65 Score for Pneumonia Severity,integer,integer_points,40,40,1.0,1.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,15,15,135.174,139.835,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,38,38,3.0,5.3,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Caprini Score for Venous Thromboembolism (2005),integer,no scorable value,10,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,59,59,1.0,2.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,no scorable value,5,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,integer_points,48,48,1.0,26.6,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,no scorable value,2,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,44,44,1.0,1.7,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,2,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,9,9,100.5,142.387,5,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Delta Ratio,decimal,relative_pct,11,11,73.864,73.864,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Estimated Date of Conception,date,no scorable value,96,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Estimated Due Date,date,no scorable value,100,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Estimated Gestational Age,date,date_days,5,5,91.0,91.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,37,37,1.0,2.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,2,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,no scorable value,5,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,80,80,99899.991,99999938.466,0,80
+qwen,Qwen2.5-7B,E4,Program-Solve,Fractional Excretion of Sodium (FENa),decimal,relative_pct,11,11,5305.405,8739.853,0,11
+qwen,Qwen2.5-7B,E4,Program-Solve,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,22,22,99.999,926.864,0,14
+qwen,Qwen2.5-7B,E4,Program-Solve,Free Water Deficit,decimal,relative_pct,3,3,11.112,11.112,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Glasgow Coma Score (GCS),integer,integer_points,37,37,1.0,1.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,20,20,2.0,3.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,16,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,10,10,1.0,1.1,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,HEART Score for Major Cardiac Events,integer,integer_points,20,20,1.0,2.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,HEART Score for Major Cardiac Events,integer,no scorable value,5,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Ideal Body Weight,decimal,relative_pct,10,10,190.06,373.434,5,0
+qwen,Qwen2.5-7B,E4,Program-Solve,LDL Calculated,decimal,relative_pct,10,10,18.961,29.55,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,MDRD GFR Equation,decimal,relative_pct,7,7,15.335,25.8,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,MELD Na (UNOS/OPTN),decimal,relative_pct,58,58,68.692,91.767,0,17
+qwen,Qwen2.5-7B,E4,Program-Solve,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,10,10,48.826,73.149,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,PERC Rule for Pulmonary Embolism,integer,no scorable value,5,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,60,60,10.0,15.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,QTc Hodges Calculator,decimal,relative_pct,12,12,32.914,30197.959,5,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,5,5,1.0,1.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,SIRS Criteria,integer,integer_points,29,29,1.0,1.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,89,89,2.0,3.2,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,1,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Serum Osmolality,decimal,relative_pct,13,13,77.553,94.837,0,1
+qwen,Qwen2.5-7B,E4,Program-Solve,Sodium Correction for Hyperglycemia,decimal,relative_pct,26,26,38.991,87.236,0,2
+qwen,Qwen2.5-7B,E4,Program-Solve,Target weight,decimal,relative_pct,26,26,84.5,999900.0,0,4
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for DVT,decimal,no scorable value,8,0,,,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for DVT,decimal,relative_pct,9,9,33.333,66.667,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,integer_points,32,32,3.0,4.0,0,0
+qwen,Qwen2.5-7B,E4,Program-Solve,Wells' Criteria for Pulmonary Embolism,integer,no scorable value,7,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,APACHE II Score,integer,integer_points,58,58,1.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,12,12,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,85,85,32.822,50.911,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,CURB-65 Score for Pneumonia Severity,integer,integer_points,5,5,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,7,7,811.259,839.952,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,19,19,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,30,30,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Charlson Comorbidity Index (CCI),integer,integer_points,10,10,1.5,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,5,5,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Creatinine Clearance (Cockcroft-Gault Equation),decimal,relative_pct,5,5,8.654,8.654,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Estimated Date of Conception,date,date_days,5,5,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Estimated Due Date,date,date_days,92,92,21.0,28.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Estimated Gestational Age,date,date_days,44,44,20.0,359.7,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,20,20,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,30,30,99952.331,100343.399,0,25
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Fractional Excretion of Sodium (FENa),decimal,relative_pct,5,5,5.164,5.164,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,96,96,100.0,6801.963,0,60
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Free Water Deficit,decimal,relative_pct,30,30,199.98,200.365,30,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,24,24,1.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,10,10,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,HEART Score for Major Cardiac Events,integer,integer_points,20,20,1.5,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,MDRD GFR Equation,decimal,relative_pct,95,95,40.656,63.533,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,MELD Na (UNOS/OPTN),decimal,relative_pct,38,38,27.273,88.889,0,2
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,9,9,8.457,24.504,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,50,50,10.0,15.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,5,5,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,SIRS Criteria,integer,integer_points,25,25,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,70,70,1.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,Wells' Criteria for DVT,decimal,relative_pct,5,5,50.0,50.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,APACHE II Score,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Adjusted Body Weight,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Albumin Corrected Anion Gap,decimal,relative_pct,5,5,420.0,420.0,5,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Albumin Corrected Delta Ratio,decimal,no scorable value,5,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,CKD-EPI Equations for Glomerular Filtration Rate,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,CURB-65 Score for Pneumonia Severity,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Caprini Score for Venous Thromboembolism (2005),integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Charlson Comorbidity Index (CCI),integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,15,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Delta Gap,decimal,no scorable value,20,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Framingham Risk Score for Hard Coronary Heart Disease,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Free Water Deficit,decimal,relative_pct,5,5,120.98,120.98,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Glasgow Coma Score (GCS),integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,HAS-BLED Score for Major Bleeding Risk,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,HEART Score for Major Cardiac Events,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Ideal Body Weight,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,LDL Calculated,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,MDRD GFR Equation,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,MELD Na (UNOS/OPTN),decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Maintenance Fluids Calculations,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Morphine Milligram Equivalents (MME) Calculator,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,PERC Rule for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,PSI Score: Pneumonia Severity Index for CAP,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,QTc Rautaharju Calculator,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Revised Cardiac Risk Index for Pre-Operative Risk,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,SIRS Criteria,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Serum Osmolality,decimal,no scorable value,5,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Steroid Conversion Calculator,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Target weight,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Wells' Criteria for DVT,decimal,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,Wells' Criteria for Pulmonary Embolism,integer,no scorable value,100,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,APACHE II Score,integer,integer_points,98,98,13.0,19.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,APACHE II Score,integer,no scorable value,1,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Adjusted Body Weight,decimal,no scorable value,2,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Adjusted Body Weight,decimal,relative_pct,34,34,99.318,99.544,0,18
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Albumin Corrected Anion Gap,decimal,relative_pct,26,26,85.079,257.403,3,4
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Albumin Corrected Delta Gap,decimal,relative_pct,9,9,125.0,172.0,7,1
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Albumin Corrected Delta Ratio,decimal,no scorable value,5,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Albumin Corrected Delta Ratio,decimal,relative_pct,2,2,17.332,22.777,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Anion Gap,decimal,relative_pct,68,68,86.486,92.347,3,10
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Body Mass Index (BMI),decimal,relative_pct,8,8,86.012,7408.928,0,3
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Body Surface Area Calculator,decimal,relative_pct,2,2,107530.34,193538.993,0,1
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,60,60,2.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,CKD-EPI Equations for Glomerular Filtration Rate,decimal,relative_pct,95,95,483.54,18116.085,0,42
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,CURB-65 Score for Pneumonia Severity,integer,integer_points,83,83,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,8,8,44.002,92.218,0,3
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,87,87,5.0,10.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,58,58,1.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Charlson Comorbidity Index (CCI),integer,integer_points,75,75,2.0,7.6,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,78,78,4.0,9.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Child-Pugh Score for Cirrhosis Mortality,integer,no scorable value,1,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Creatinine Clearance (Cockcroft-Gault Equation),decimal,no scorable value,15,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Delta Gap,decimal,no scorable value,20,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Delta Gap,decimal,relative_pct,2,2,144.0,188.8,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Delta Ratio,decimal,relative_pct,11,11,65.217,2186.0,4,1
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Estimated Due Date,date,date_days,19,19,2.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Estimated Gestational Age,date,date_days,3,3,1.0,16.2,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,74,74,1.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,FeverPAIN Score for Strep Pharyngitis,integer,no scorable value,4,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,68,68,66.869,730.681,1,7
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Fractional Excretion of Sodium (FENa),decimal,relative_pct,50,50,36837.19,63351.777,0,49
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Framingham Risk Score for Hard Coronary Heart Disease,decimal,relative_pct,93,93,66.196,1006.195,0,14
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Free Water Deficit,decimal,relative_pct,7,7,120.98,120.98,0,1
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Glasgow Coma Score (GCS),integer,integer_points,80,80,4.0,7.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,90,90,6.0,10.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Glasgow-Blatchford Bleeding Score (GBS),integer,no scorable value,8,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,70,70,2.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,HEART Score for Major Cardiac Events,integer,integer_points,89,89,2.0,4.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,HEART Score for Major Cardiac Events,integer,no scorable value,1,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,no scorable value,8,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),decimal,relative_pct,92,92,7321.946,23332.076,0,67
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Ideal Body Weight,decimal,no scorable value,4,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Ideal Body Weight,decimal,relative_pct,22,22,32.556,112.524,0,3
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,LDL Calculated,decimal,no scorable value,74,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,LDL Calculated,decimal,relative_pct,6,6,94.58,96.835,0,5
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,MDRD GFR Equation,decimal,no scorable value,1,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,MDRD GFR Equation,decimal,relative_pct,89,89,58.761,491.969,0,7
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,MELD Na (UNOS/OPTN),decimal,no scorable value,6,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,MELD Na (UNOS/OPTN),decimal,relative_pct,94,94,94.591,98.326,0,56
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Maintenance Fluids Calculations,decimal,no scorable value,8,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Maintenance Fluids Calculations,decimal,relative_pct,32,32,10.096,87.511,0,1
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,93,93,50.0,511.037,0,4
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,PERC Rule for Pulmonary Embolism,integer,integer_points,56,56,1.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,99,99,102.0,157.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,QTc Framingham Calculator,decimal,relative_pct,1,1,8.704,8.704,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,QTc Hodges Calculator,decimal,relative_pct,2,2,16.236,16.841,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,QTc Rautaharju Calculator,decimal,relative_pct,73,73,25.572,85.39,0,1
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,74,74,1.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,SIRS Criteria,integer,integer_points,42,42,1.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,SIRS Criteria,integer,no scorable value,1,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,100,100,5.0,8.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Serum Osmolality,decimal,no scorable value,5,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Serum Osmolality,decimal,relative_pct,30,30,99.295,99.381,0,30
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Sodium Correction for Hyperglycemia,decimal,relative_pct,8,8,1387.351,1426.178,0,6
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Steroid Conversion Calculator,decimal,relative_pct,84,84,33.248,274.813,0,1
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,relative_pct,67,67,33.333,66.667,0,2
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for DVT,decimal,zero_gold_absolute,10,10,2.75,3.1,0,0
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,Wells' Criteria for Pulmonary Embolism,integer,integer_points,50,50,1.75,4.5,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,APACHE II Score,integer,integer_points,87,87,2.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,APACHE II Score,integer,no scorable value,3,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,integer,integer_points,5,5,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Calcium Correction for Hypoalbuminemia,decimal,relative_pct,5,5,811.949,811.949,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Caprini Score for Venous Thromboembolism (2005),integer,integer_points,10,10,2.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Centor Score (Modified/McIsaac) for Strep Pharyngitis,integer,integer_points,39,39,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,integer_points,15,15,1.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Charlson Comorbidity Index (CCI),integer,no scorable value,2,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Child-Pugh Score for Cirrhosis Mortality,integer,integer_points,35,35,1.0,4.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Estimated Date of Conception,date,no scorable value,5,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Estimated Gestational Age,date,no scorable value,15,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,FeverPAIN Score for Strep Pharyngitis,integer,integer_points,35,35,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,decimal,relative_pct,80,80,54900.006,99999945.774,0,80
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Free Water Deficit,decimal,no scorable value,5,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Glasgow-Blatchford Bleeding Score (GBS),integer,integer_points,10,10,2.0,2.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,HAS-BLED Score for Major Bleeding Risk,integer,integer_points,15,15,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,HEART Score for Major Cardiac Events,integer,integer_points,10,10,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Ideal Body Weight,decimal,relative_pct,5,5,208.558,208.558,5,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,MELD Na (UNOS/OPTN),decimal,relative_pct,36,36,90.323,92.308,0,21
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Morphine Milligram Equivalents (MME) Calculator,decimal,relative_pct,5,5,24.504,24.504,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,PSI Score: Pneumonia Severity Index for CAP,integer,integer_points,10,10,15.0,15.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Revised Cardiac Risk Index for Pre-Operative Risk,integer,integer_points,5,5,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,SIRS Criteria,integer,integer_points,4,4,1.0,1.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Sequential Organ Failure Assessment (SOFA) Score,integer,integer_points,59,59,2.0,3.0,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Sequential Organ Failure Assessment (SOFA) Score,integer,no scorable value,6,0,,,0,0
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,Wells' Criteria for DVT,decimal,relative_pct,15,15,50.0,50.0,0,0

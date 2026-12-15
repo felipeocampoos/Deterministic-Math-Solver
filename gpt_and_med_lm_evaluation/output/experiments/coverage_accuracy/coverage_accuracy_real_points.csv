@@ -1,0 +1,5 @@
+series,coverage_pct,full_set_accuracy_pct
+"Gold-Solve library (ideal, k=22)",40.0,40.0
+"Extract-Solve library (real, k=22)",40.0,38.84
+Program-Solve (Qwen2.5-7B),,75.31
+Program-Solve (Qwen2.5-32B-AWQ),,90.53

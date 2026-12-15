@@ -1,0 +1,17 @@
+family,checkpoint,arm,arm_name,wrong_rows_with_reference,scorable_rows_with_reference,reference_band_crossings,crossing_pct,low_n,band_provenance
+mistral,Mistral-7B-v0.3,A3,Open-book arithmetic,1040,1040,544,52.31,False,clinical-standard;prompt-derived
+mistral,Mistral-7B-v0.3,A5,Extract-Solve library,1079,5,0,0.0,True,clinical-standard;prompt-derived
+mistral,Mistral-7B-v0.3,AR,Extract-Solve recalled,945,874,495,56.64,False,clinical-standard;prompt-derived
+mistral,Mistral-7B-v0.3,E4,Program-Solve,1140,689,383,55.59,False,clinical-standard;prompt-derived
+phi35,Phi-3.5-mini,A3,Open-book arithmetic,630,630,311,49.37,False,clinical-standard;prompt-derived
+phi35,Phi-3.5-mini,A5,Extract-Solve library,1060,10,10,100.0,True,clinical-standard;prompt-derived
+phi35,Phi-3.5-mini,AR,Extract-Solve recalled,938,901,490,54.38,False,clinical-standard;prompt-derived
+phi35,Phi-3.5-mini,E4,Program-Solve,647,320,196,61.25,False,clinical-standard;prompt-derived
+qwen,Qwen2.5-7B,A3,Open-book arithmetic,248,248,111,44.76,False,prompt-derived
+qwen,Qwen2.5-7B,A5,Extract-Solve library,1017,10,5,50.0,True,clinical-standard;prompt-derived
+qwen,Qwen2.5-7B,AR,Extract-Solve recalled,807,793,432,54.48,False,clinical-standard;prompt-derived
+qwen,Qwen2.5-7B,E4,Program-Solve,356,326,163,50.0,False,clinical-standard;prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A3,Open-book arithmetic,115,115,50,43.48,False,prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,A5,Extract-Solve library,1000,0,0,,True,clinical-standard;prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,AR,Extract-Solve recalled,786,784,436,55.61,False,clinical-standard;prompt-derived
+qwen32b,Qwen2.5-32B-AWQ,E4,Program-Solve,188,188,60,31.91,False,prompt-derived

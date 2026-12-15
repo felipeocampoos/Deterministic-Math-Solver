@@ -1,0 +1,7 @@
+model,mapping_seed,n_calc,n_cases,sibling_acc_pp,correct_acc_pp,no_formula_acc_pp,R,R_ci95,correct_minus_no_formula_ci95,verdict,verdict_holds_for_all_three_seeds
+qwen,0,20,400,35.9,70.25,36.65,-0.0223214,"[-0.21, 0.13]","[18.55, 49.25]",collapses,True
+qwen,1,20,400,35.4,70.25,36.65,-0.0372024,"[-0.32, 0.12]","[18.55, 49.25]",collapses,True
+qwen,2,20,400,35.25,70.25,36.65,-0.0416667,"[-0.29, 0.15]","[18.55, 49.25]",collapses,True
+mistral,0,20,400,20.35,42.8,29.35,-0.669145,"[-3.81, -0.14]","[2.55, 24.85]",collapses,True
+mistral,1,20,400,22.15,42.8,29.35,-0.535316,"[-2.63, -0.14]","[2.55, 24.85]",collapses,True
+mistral,2,20,400,16.95,42.8,29.35,-0.921933,"[-4.61, -0.26]","[2.55, 24.85]",collapses,True

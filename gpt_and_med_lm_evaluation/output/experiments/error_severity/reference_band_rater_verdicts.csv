@@ -1,0 +1,14 @@
+family,Angelo,Tjasa,Feras,answered,majority,unanimous
+Anion gap,change,change,change,3,change,True
+BMI,keep,keep,keep,3,keep,True
+FIB-4,keep,change,keep,3,keep,False
+FENa,keep,keep,keep,3,keep,True
+QTc (five formulas),keep,keep,keep,3,keep,True
+CURB-65,keep,keep,keep,3,keep,True
+Centor (Modified/McIsaac),keep,keep,keep,3,keep,True
+Child-Pugh,keep,keep,keep,3,keep,True
+HAS-BLED,keep,,keep,2,keep,False
+PERC,keep,keep,keep,3,keep,True
+SIRS,keep,keep,keep,3,keep,True
+Wells DVT,change,change,change,3,change,True
+Wells PE,change,change,keep,3,change,False

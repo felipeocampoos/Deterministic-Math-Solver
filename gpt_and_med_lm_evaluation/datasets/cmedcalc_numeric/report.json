@@ -1,0 +1,39 @@
+{
+ "cases": 783,
+ "calculators": 52,
+ "calculators_by_output_type": {
+  "decimal": 32,
+  "integer": 20
+ },
+ "by_kind": {
+  "equation": 387,
+  "score": 396
+ },
+ "output_type": {
+  "decimal": 387,
+  "integer": 396
+ },
+ "cases_per_calculator": {
+  "20": 22,
+  "15": 5,
+  "16": 2,
+  "19": 4,
+  "4": 1,
+  "2": 1,
+  "18": 3,
+  "10": 1,
+  "5": 4,
+  "6": 1,
+  "11": 3,
+  "1": 1,
+  "3": 1,
+  "9": 3
+ },
+ "note_chars_median": 211,
+ "dropped": {
+  "equation: several values (one per time point)": 119,
+  "equation: range or bound answer": 35,
+  "equation: date or gestational age": 44
+ },
+ "source_cases": 981
+}

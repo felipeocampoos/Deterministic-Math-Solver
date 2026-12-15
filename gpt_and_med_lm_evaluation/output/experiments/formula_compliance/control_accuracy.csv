@@ -1,0 +1,21 @@
+family,arm,arm_name,calculator,concern_type,rows,accuracy
+qwen,A3,Open-book arithmetic,Framingham Risk Score for Hard Coronary Heart Disease,replaced_by_guideline,100,0.0
+qwen,A3,Open-book arithmetic,MDRD GFR Equation,replaced_by_guideline,100,5.0
+qwen,A3,Open-book arithmetic,MELD Na (UNOS/OPTN),replaced_by_guideline,100,23.0
+qwen,A3,Open-book arithmetic,SIRS Criteria,replaced_by_guideline,100,85.0
+qwen,A3,Open-book arithmetic,CKD-EPI Equations for Glomerular Filtration Rate,none_identified,100,16.0
+qwen,E4,Program-Solve,Framingham Risk Score for Hard Coronary Heart Disease,replaced_by_guideline,100,78.0
+qwen,E4,Program-Solve,MDRD GFR Equation,replaced_by_guideline,100,93.0
+qwen,E4,Program-Solve,MELD Na (UNOS/OPTN),replaced_by_guideline,100,42.0
+qwen,E4,Program-Solve,SIRS Criteria,replaced_by_guideline,100,71.0
+qwen,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,none_identified,100,83.0
+qwen32b,A3,Open-book arithmetic,Framingham Risk Score for Hard Coronary Heart Disease,replaced_by_guideline,100,4.0
+qwen32b,A3,Open-book arithmetic,MDRD GFR Equation,replaced_by_guideline,100,5.0
+qwen32b,A3,Open-book arithmetic,MELD Na (UNOS/OPTN),replaced_by_guideline,100,62.0
+qwen32b,A3,Open-book arithmetic,SIRS Criteria,replaced_by_guideline,100,75.0
+qwen32b,A3,Open-book arithmetic,CKD-EPI Equations for Glomerular Filtration Rate,none_identified,100,15.0
+qwen32b,E4,Program-Solve,Framingham Risk Score for Hard Coronary Heart Disease,replaced_by_guideline,100,100.0
+qwen32b,E4,Program-Solve,MDRD GFR Equation,replaced_by_guideline,100,100.0
+qwen32b,E4,Program-Solve,MELD Na (UNOS/OPTN),replaced_by_guideline,100,64.0
+qwen32b,E4,Program-Solve,SIRS Criteria,replaced_by_guideline,100,96.0
+qwen32b,E4,Program-Solve,CKD-EPI Equations for Glomerular Filtration Rate,none_identified,100,100.0

@@ -1,0 +1,7 @@
+case_type,metric,bins
+decimal_nonzero_gold,"signed relative error, percent","sign flip; else predicted 0, >=10x over or >=10x under; else 5-25%, 25-100%, or >100%"
+decimal_zero_gold,absolute error in native units,"<=1, >1-<5, or >=5; never divide by zero"
+integer,absolute score-point error,"<=1, >1-<5, or >=5"
+calendar_date,absolute calendar-day error,"0 days (normalization mismatch), 1-6 days, 7-30 days, or >30 days"
+gestational_age,absolute duration error in days,"0 days (normalization mismatch), 1-6 days, 7-30 days, or >30 days"
+unparseable_or_absent,none,no scorable value

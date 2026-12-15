@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-11-14T09:42:29.530703",
+  "script_name": "run_medcalc_bench_free_text.py",
+  "script_path": "/path/to/repo/gpt_and_med_lm_evaluation/run_medcalc_bench_free_text.py",
+  "task": "free_text",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2-7B-Instruct",
+  "variant": null,
+  "runtime_seconds": 7332.5116131305695,
+  "dataset": {
+    "dataset_id": "datasets/medcalc_counterfactual_v130/edited",
+    "revision": "5488179295e0493424dadf584adc730a5eea7417",
+    "split": "test",
+    "input_path": "datasets/generated/edited/test_all.csv",
+    "n_rows_loaded": 605,
+    "n_cases_processed": 605,
+    "source": "nsk7153/MedCalc-Bench-Verified",
+    "test_sha256": "6525a99b1d921c6b178c329fa0455d7595887b44c2e2318ba7d4d4421586c401",
+    "one_shot_sha256": "f90b3454e600f105092c7447f4dd0aecbd97467e2ca64ac31b8e19bf17b42cfb",
+    "license": "CC-BY-SA-4.0 (upstream)",
+    "gold": "upstream reference implementations (ncbi-nlp/MedCalc-Bench calculator_implementations)",
+    "upstream_commit": "20b10f9d66a8c3b0356ae3138533f5ec91666b6a",
+    "issue": "#41",
+    "builder": "adapters/counterfactual_adapter.py",
+    "variant": "edited",
+    "checkpoint_revision": null
+  },
+  "config": {
+    "split": "test",
+    "sample_size": 0,
+    "seed": 44,
+    "retry_attempts": 3,
+    "retry_delay": 60.0,
+    "api_delay": 1.0,
+    "n_batches": 1,
+    "batch_size": 605,
+    "sampling_mode": "unique",
+    "max_case_words": 0,
+    "one_shot_case_words": 120,
+    "method": "medcalc_open_book",
+    "icl_example_id": null,
+    "icl_seed": 42,
+    "num_candidates": 3,
+    "candidate_temperature": 0.7,
+    "max_tokens": 4096,
+    "tool_extraction_max_tokens": 512,
+    "tool_extraction_max_case_words": 0,
+    "entity_mode": "gold",
+    "suppress_formula": false,
+    "program_open_book": false,
+    "program_formula_given": false,
+    "program_entities_given": false,
+    "program_repair_attempts": 0,
+    "tool_fallback": "llm",
+    "calculator_subset": "all",
+    "case_ids_file": "",
+    "unit_aware_extraction": false,
+    "tool_program_max_tokens": 1024,
+    "checkpoint_config_hash": "1e64eda45a20",
+    "selective_gate_risk_policy": "balanced",
+    "selective_gate_max_tokens": 96,
+    "run_id": "20261114_074016_s44",
+    "run_started_at": "2026-11-14T07:40:16.308351"
+  },
+  "output_paths": {
+    "generated_csv": "datasets/generated/edited/test_all.csv",
+    "timestamped_results_csv": "output/experiments/medcalc_counterfactual_v130_qwen2/edited/A3/test/openai_compatible/free_text/medcalc_open_book/Qwen_Qwen2-7B-Instruct/all/results_20261114_074016_s44.csv",
+    "summary_report": "output/experiments/medcalc_counterfactual_v130_qwen2/edited/A3/test/openai_compatible/free_text/medcalc_open_book/Qwen_Qwen2-7B-Instruct/all/summary_report_20261114_074016_s44.json",
+    "run_manifest": "output/experiments/medcalc_counterfactual_v130_qwen2/edited/A3/test/openai_compatible/free_text/medcalc_open_book/Qwen_Qwen2-7B-Instruct/all/run_manifest_20261114_074016_s44.json"
+  },
+  "environment": {
+    "python_version": "3.12.14",
+    "platform": "Linux-4.18.0-553.147.1.el8_10.x86_64-x86_64-with-glibc2.28",
+    "hostname": "node4205",
+    "vllm_version": "0.28.0",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.16.1",
+    "openai_client_version": "3.6.0",
+    "cuda_runtime": "13.0",
+    "driver_version": "590.48.01",
+    "gpu_names": [
+      "NVIDIA L40S"
+    ]
+  },
+  "serving": {
+    "base_url": "http://node4205:8303/v1",
+    "served_model_arg": "Qwen/Qwen2-7B-Instruct",
+    "models_self_report": {
+      "id": "Qwen/Qwen2-7B-Instruct",
+      "created": 1794667352
+    }
+  },
+  "git": {
+    "repo_root": "/path/to/repo",
+    "commit_sha": "9c680b794102d43b921c828f29247a223bea849a",
+    "branch": "results/cf41-runs",
+    "dirty_worktree": true
+  },
+  "extra": {
+    "benchmark": "medcalc_bench",
+    "method": "medcalc_open_book",
+    "run_id": "20261114_074016_s44",
+    "icl_example_id": null,
+    "resumed_from_checkpoint": false,
+    "n_rows_loaded_from_checkpoint": 0
+  }
+}

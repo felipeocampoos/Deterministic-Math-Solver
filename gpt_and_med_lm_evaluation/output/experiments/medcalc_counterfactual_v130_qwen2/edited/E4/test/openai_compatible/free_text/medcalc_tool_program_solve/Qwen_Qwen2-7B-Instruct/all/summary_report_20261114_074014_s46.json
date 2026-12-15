@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-11-14T09:28:15.781794",
+  "n_cases": 605,
+  "split": "test",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2-7B-Instruct",
+  "method": "medcalc_tool_program_solve",
+  "metrics": {
+    "accuracy": 0.596694214876033,
+    "numeric_parse_rate": 0.905982905982906,
+    "blank_prediction_rate": 0.09256198347107437,
+    "accuracy_by_output_type": {
+      "date": 0.7,
+      "decimal": 0.6294820717131474,
+      "integer": 0.37349397590361444
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 530,
+      "numeric_parse_failed": 55,
+      "date_exact": 20
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 183,
+      "numeric_parse_failed": 55,
+      "date_mismatch": 6
+    },
+    "selection_source_counts": {
+      "tool_computed": 549,
+      "tool_abstained": 56
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 802.6710743801652,
+    "average_completion_token_proxy": 139.59669421487604,
+    "tool_computed_rate": 0.9074380165289256,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "tool_abstained": 0.0,
+      "tool_computed": 0.6575591985428051
+    },
+    "accuracy_by_category": {
+      "date": 0.7,
+      "diagnosis": 0.6842105263157895,
+      "dosage": 0.875,
+      "lab test": 0.5369127516778524,
+      "physical": 0.7553191489361702,
+      "risk": 0.3235294117647059,
+      "severity": 0.23333333333333334
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.6626506024096386,
+      "Synthetic": 0.3170731707317073,
+      "Template": 0.5555555555555556
+    },
+    "accuracy_by_calculator": {
+      "APACHE II Score": 0.0,
+      "Adjusted Body Weight": 0.8,
+      "Albumin Corrected Anion Gap": 0.631578947368421,
+      "Albumin Corrected Delta Gap": 0.8,
+      "Albumin Corrected Delta Ratio": 0.7894736842105263,
+      "Anion Gap": 0.6111111111111112,
+      "Body Mass Index (BMI)": 1.0,
+      "Body Surface Area Calculator": 1.0,
+      "CKD-EPI Equations for Glomerular Filtration Rate": 0.6923076923076923,
+      "CURB-65 Score for Pneumonia Severity": 1.0,
+      "Calcium Correction for Hypoalbuminemia": 0.7142857142857143,
+      "Centor Score (Modified/McIsaac) for Strep Pharyngitis": 0.4,
+      "Child-Pugh Score for Cirrhosis Mortality": 0.0,
+      "Creatinine Clearance (Cockcroft-Gault Equation)": 0.1875,
+      "Delta Gap": 0.7,
+      "Delta Ratio": 0.7777777777777778,
+      "Estimated Due Date": 0.7,
+      "Fibrosis-4 (FIB-4) Index for Liver Fibrosis": 0.05,
+      "Fractional Excretion of Sodium (FENa)": 0.6842105263157895,
+      "Framingham Risk Score for Hard Coronary Heart Disease": 0.5,
+      "Free Water Deficit": 0.10526315789473684,
+      "Glasgow-Blatchford Bleeding Score (GBS)": 0.4,
+      "HAS-BLED Score for Major Bleeding Risk": 1.0,
+      "HOMA-IR (Homeostatic Model Assessment for Insulin Resistance)": 0.05,
+      "Ideal Body Weight": 1.0,
+      "LDL Calculated": 0.8823529411764706,
+      "MDRD GFR Equation": 0.7368421052631579,
+      "MELD Na (UNOS/OPTN)": 0.125,
+      "Maintenance Fluids Calculations": 0.8888888888888888,
+      "Mean Arterial Pressure (MAP)": 1.0,
+      "Morphine Milligram Equivalents (MME) Calculator": 0.875,
+      "PERC Rule for Pulmonary Embolism": 0.8333333333333334,
+      "PSI Score: Pneumonia Severity Index for CAP": 0.38461538461538464,
+      "QTc Bazett Calculator": 0.1,
+      "QTc Framingham Calculator": 1.0,
+      "QTc Hodges Calculator": 0.0,
+      "QTc Rautaharju Calculator": 0.6470588235294118,
+      "Revised Cardiac Risk Index for Pre-Operative Risk": 1.0,
+      "SIRS Criteria": 0.6153846153846154,
+      "Sequential Organ Failure Assessment (SOFA) Score": 0.2727272727272727,
+      "Serum Osmolality": 0.8,
+      "Sodium Correction for Hyperglycemia": 0.0,
+      "Target weight": 0.85,
+      "Wells' Criteria for Pulmonary Embolism": 0.5
+    }
+  },
+  "runtime_seconds": 6479.927092075348
+}

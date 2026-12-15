@@ -1,0 +1,5 @@
+family,baseline,program_fallback,arithmetic_fallback,library_share,program_acc,arithmetic_acc,diff_pp,case95,cluster95,perm_p,wins,losses,mcnemar_p,n_cases,n_seeds,n_calc
+qwen,H_gold_first,H_gold_first,H_gold_first_arith,40.0,81.64,78.56,3.07,"[0.64, 5.55]","[-2.20, 9.15]",0.0137,635,466,3.92e-07,1100,5,55
+qwen,H_extract_first,H_extract_first,H_extract_first_arith,39.38,51.58,78.02,-26.44,"[-29.05, -23.78]","[-34.89, -18.22]",0.0001,78,1532,0.0,1100,5,55
+qwen32b,H_gold_first,H_gold_first,H_gold_first_arith,40.0,91.07,86.89,4.18,"[2.11, 6.36]","[-1.60, 10.96]",0.0001,489,259,3.18e-17,1100,5,55
+qwen32b,H_extract_first,H_extract_first,H_extract_first_arith,39.18,60.87,86.71,-25.84,"[-28.65, -23.04]","[-34.25, -17.91]",0.0001,110,1531,1.52e-320,1100,5,55

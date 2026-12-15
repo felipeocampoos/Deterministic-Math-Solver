@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-09-04T11:37:42.776811",
+  "n_cases": 1100,
+  "split": "test",
+  "provider": "openai",
+  "model": "gpt-4.1-mini",
+  "method": "one_shot_cot",
+  "metrics": {
+    "accuracy": 0.7945454545454546,
+    "numeric_parse_rate": 1.0,
+    "accuracy_by_output_type": {
+      "date": 0.75,
+      "decimal": 0.825,
+      "integer": 0.7444444444444445
+    },
+    "scoring_mode_counts": {
+      "numeric_interval": 1040,
+      "date_exact": 60
+    },
+    "failure_reason_counts": {
+      "outside_tolerance": 211,
+      "date_mismatch": 15
+    },
+    "selection_source_counts": {
+      "single_pass": 1100
+    },
+    "gate_trigger_rate": null,
+    "average_call_count": 1.0,
+    "average_prompt_token_proxy": 420.04636363636365,
+    "average_completion_token_proxy": 205.31454545454545,
+    "tool_computed_rate": 0.0,
+    "tool_fallback_rate": 0.0,
+    "router_disagreement_rate": null,
+    "router_delegation_rate": null,
+    "accuracy_by_selection_source": {
+      "single_pass": 0.7945454545454546
+    },
+    "accuracy_by_category": {
+      "date": 0.75,
+      "diagnosis": 0.6833333333333333,
+      "dosage": 0.525,
+      "lab test": 0.7763157894736842,
+      "physical": 0.9458333333333333,
+      "risk": 0.7708333333333334,
+      "severity": 0.75
+    },
+    "accuracy_by_note_type": {
+      "Extracted": 0.8254437869822485,
+      "Synthetic": 0.7009803921568627,
+      "Template": 0.7863636363636364
+    },
+    "accuracy_by_calculator": {
+      "APACHE II Score": 0.1,
+      "Adjusted Body Weight": 1.0,
+      "Albumin Corrected Anion Gap": 0.85,
+      "Albumin Corrected Delta Gap": 0.3,
+      "Albumin Corrected Delta Ratio": 0.75,
+      "Anion Gap": 1.0,
+      "Body Mass Index (BMI)": 1.0,
+      "Body Surface Area Calculator": 1.0,
+      "CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk": 0.9,
+      "CKD-EPI Equations for Glomerular Filtration Rate": 1.0,
+      "CURB-65 Score for Pneumonia Severity": 1.0,
+      "Calcium Correction for Hypoalbuminemia": 1.0,
+      "Caprini Score for Venous Thromboembolism (2005)": 0.2,
+      "Centor Score (Modified/McIsaac) for Strep Pharyngitis": 0.35,
+      "Charlson Comorbidity Index (CCI)": 0.85,
+      "Child-Pugh Score for Cirrhosis Mortality": 1.0,
+      "Creatinine Clearance (Cockcroft-Gault Equation)": 1.0,
+      "Delta Gap": 0.0,
+      "Delta Ratio": 0.95,
+      "Estimated Date of Conception": 1.0,
+      "Estimated Due Date": 0.5,
+      "Estimated Gestational Age": 0.75,
+      "FeverPAIN Score for Strep Pharyngitis": 0.85,
+      "Fibrosis-4 (FIB-4) Index for Liver Fibrosis": 1.0,
+      "Fractional Excretion of Sodium (FENa)": 1.0,
+      "Framingham Risk Score for Hard Coronary Heart Disease": 0.0,
+      "Free Water Deficit": 0.5,
+      "Glasgow Coma Score (GCS)": 0.95,
+      "Glasgow-Blatchford Bleeding Score (GBS)": 0.7,
+      "HAS-BLED Score for Major Bleeding Risk": 0.95,
+      "HEART Score for Major Cardiac Events": 0.7,
+      "HOMA-IR (Homeostatic Model Assessment for Insulin Resistance)": 1.0,
+      "Ideal Body Weight": 1.0,
+      "LDL Calculated": 1.0,
+      "MDRD GFR Equation": 1.0,
+      "MELD Na (UNOS/OPTN)": 0.4,
+      "Maintenance Fluids Calculations": 1.0,
+      "Mean Arterial Pressure (MAP)": 1.0,
+      "Morphine Milligram Equivalents (MME) Calculator": 0.25,
+      "PERC Rule for Pulmonary Embolism": 0.3,
+      "PSI Score: Pneumonia Severity Index for CAP": 0.7,
+      "QTc Bazett Calculator": 1.0,
+      "QTc Framingham Calculator": 0.8,
+      "QTc Fridericia Calculator": 1.0,
+      "QTc Hodges Calculator": 1.0,
+      "QTc Rautaharju Calculator": 0.55,
+      "Revised Cardiac Risk Index for Pre-Operative Risk": 1.0,
+      "SIRS Criteria": 0.9,
+      "Sequential Organ Failure Assessment (SOFA) Score": 0.95,
+      "Serum Osmolality": 1.0,
+      "Sodium Correction for Hyperglycemia": 1.0,
+      "Steroid Conversion Calculator": 0.8,
+      "Target weight": 1.0,
+      "Wells' Criteria for DVT": 0.9,
+      "Wells' Criteria for Pulmonary Embolism": 1.0
+    }
+  },
+  "runtime_seconds": 6755.098445177078
+}

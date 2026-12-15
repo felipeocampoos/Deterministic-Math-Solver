@@ -1,0 +1,131 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+& \textbf{MCB} & \multicolumn{4}{c}{\textbf{CMedCalc-Bench}} & \multicolumn{4}{c}{\textbf{MIMIC-IV}} \\
+\textbf{Family} & \textbf{NV} & \textbf{Open-book} & \textbf{Program} & \textbf{Blind} & \textbf{NV} & \textbf{Open-book} & \textbf{Program} & \textbf{Blind} & \textbf{NV} \\
+\midrule
+Qwen2.5-Coder-7B & 7.7 & 53.95 & 62.25 & 18.75 & 4.0 & 67.79 & 79.12 & 18.85 & 3.8 \\
+Qwen2.5-72B-AWQ & 3.2 & 75.45 & 77.98 & 37.91 & 3.1 & 76.81 & 85.40 & 38.50 & 0.0 \\
+Qwen2.5-32B-AWQ & 0.7 & 70.83 & 75.12 & 32.87 & 3.6 & 82.48 & 86.02 & 34.25 & 0.0 \\
+Qwen2.5-7B & 6.6 & 59.92 & 61.25 & 20.15 & 5.9 & 70.44 & 77.43 & 29.29 & 2.4 \\
+MedGemma-4B & 15.9 & 36.37 & 36.42 & 11.24 & 21.1 & 54.69 & 55.31 & 16.02 & 9.3 \\
+Phi-3.5-mini & 13.6 & 42.53 & 40.64 & 13.72 & 13.3 & 63.63 & 56.81 & 22.65 & 10.1 \\
+MedGemma-27B & 7.3 & 70.68 & 69.94 & 41.61 & 5.3 & 63.01 & 62.92 & 40.97 & 3.5 \\
+Llama-3.1-8B & 14.8 & 51.88 & 43.68 & 16.42 & 15.8 & 54.25 & 39.82 & 18.76 & 20.4 \\
+Mistral-7B & 31.8 & 33.64 & 18.34 & 6.90 & 45.1 & 55.84 & 42.74 & 14.42 & 36.3 \\
+\bottomrule
+\end{tabular}
+\caption{\new{Accuracy (\%, five-seed mean) of Open-book arithmetic, Program-Solve and Blind Program-Solve on the two external datasets, with the Program-Solve no-value rate (NV, \%) on each dataset and on MedCalc-Bench (MCB) for comparison (\S\ref{sec:external}).}}
+\label{tab:s-external-acc}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrlrlrlrl}
+\toprule
+& \multicolumn{4}{c}{\textbf{CMedCalc-Bench}} & \multicolumn{4}{c}{\textbf{MIMIC-IV}} \\
+& \multicolumn{2}{c}{Decimal (387)} & \multicolumn{2}{c}{Integer (396)} & \multicolumn{2}{c}{Decimal (140)} & \multicolumn{2}{c}{Integer (86)} \\
+\textbf{Family} & \textbf{Gap} & \textbf{95\% CI} & \textbf{Gap} & \textbf{95\% CI} & \textbf{Gap} & \textbf{95\% CI} & \textbf{Gap} & \textbf{95\% CI} \\
+\midrule
+Qwen2.5-Coder-7B & $+3.88$ & $[-5.31, 14.79]$ & $+12.63$ & $[1.45, 24.40]$ & $+5.71$ & $[0.43, 13.43]$ & $+20.47$ & $[5.28, 33.95]$ \\
+Qwen2.5-72B-AWQ & $+9.30$ & $[-1.13, 20.93]$ & $-4.09$ & $[-12.09, 3.25]$ & $+8.71$ & $[0.71, 21.57]$ & $+8.37$ & $[-10.47, 23.60]$ \\
+Qwen2.5-32B-AWQ & $+0.83$ & $[-12.41, 12.58]$ & $+7.68$ & $[0.35, 15.70]$ & $-4.86$ & $[-22.71, 6.71]$ & $+17.21$ & $[-2.20, 38.33]$ \\
+Qwen2.5-7B & $+2.43$ & $[-6.19, 12.39]$ & $+0.25$ & $[-7.40, 8.47]$ & $-1.29$ & $[-10.29, 5.00]$ & $+20.47$ & $[-14.19, 43.60]$ \\
+MedGemma-4B & $-2.38$ & $[-12.88, 8.44]$ & $+2.42$ & $[-2.76, 8.11]$ & $-6.86$ & $[-13.71, 0.00]$ & $+12.79$ & $[5.00, 23.72]$ \\
+Phi-3.5-mini & $-1.71$ & $[-7.81, 5.33]$ & $-2.07$ & $[-8.99, 5.30]$ & $-2.57$ & $[-27.86, 14.14]$ & $-13.72$ & $[-29.07, 8.37]$ \\
+MedGemma-27B & $-0.41$ & $[-12.08, 12.07]$ & $-1.06$ & $[-9.50, 7.47]$ & $-1.71$ & $[-7.00, 3.00]$ & $+2.56$ & $[-1.39, 6.60]$ \\
+Llama-3.1-8B & $-12.20$ & $[-21.87, -2.70]$ & $-4.29$ & $[-13.23, 4.25]$ & $-23.00$ & $[-45.14, 5.57]$ & $-0.47$ & $[-9.53, 7.44]$ \\
+Mistral-7B & $-15.19$ & $[-28.98, -2.02]$ & $-15.40$ & $[-22.68, -8.10]$ & $-20.43$ & $[-47.57, 7.71]$ & $-1.16$ & $[-16.60, 25.35]$ \\
+\bottomrule
+\end{tabular}}
+\caption{\new{Program-Solve minus Open-book (pp) split by output type on the external datasets: decimal-valued equation calculators against integer-valued scores (case counts in parentheses), calculator-cluster 95\% intervals (\S\ref{sec:external}).}}
+\label{tab:s-external-split}
+\par\vspace{2pt}{\footnotesize\raggedright\emph{Note.} \new{The decimal-versus-integer split follows each dataset's \texttt{output\_type} classification, which places MELD-Na (UNOS/OPTN) in the decimal column on MIMIC-IV (140 decimal cases across seven calculators; 86 integer cases across five score calculators).}\par}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrlrlrlrr}
+\toprule
+& \multicolumn{2}{c}{\textbf{MIMIC-IV v1}} & \multicolumn{2}{c}{\textbf{v2}} & \multicolumn{2}{c}{\textbf{v1+v2}} & & \\
+& \multicolumn{2}{c}{226 cases, 12 calc.} & \multicolumn{2}{c}{259 cases, 13 calc.} & \multicolumn{2}{c}{485 cases, 25 calc.} & \textbf{Blind} & \textbf{NV v2} \\
+\textbf{Family} & \textbf{Gap} & \textbf{95\% CI} & \textbf{Gap} & \textbf{95\% CI} & \textbf{Gap} & \textbf{95\% CI} & \textbf{v1+v2} & \textbf{(\%)} \\
+\midrule
+Qwen2.5-Coder-7B & $+11.33$ & $[3.72, 19.91]$ & $+3.63$ & $[-14.21, 22.23]$ & $+7.22$ & $[-3.81, 17.45]$ & $-55.13$ & 0.8 \\
+Qwen2.5-72B-AWQ & $+8.58$ & $[-0.42, 18.58]$ & $+4.79$ & $[-13.44, 21.71]$ & $+6.56$ & $[-3.80, 16.54]$ & $-48.25$ & 0.0 \\
+Qwen2.5-32B-AWQ & $+3.54$ & $[-10.58, 16.60]$ & $+10.42$ & $[-4.39, 27.54]$ & $+7.22$ & $[-3.08, 18.14]$ & $-54.35$ & 0.0 \\
+Qwen2.5-7B & $+6.99$ & $[-6.83, 21.42]$ & $+6.02$ & $[-10.77, 23.31]$ & $+6.47$ & $[-4.69, 17.60]$ & $-54.02$ & 0.5 \\
+MedGemma-4B & $+0.62$ & $[-6.81, 8.68]$ & $+1.85$ & $[-15.77, 18.84]$ & $+1.28$ & $[-8.94, 11.22]$ & $-41.57$ & 10.7 \\
+Phi-3.5-mini & $-6.81$ & $[-23.68, 7.67]$ & $+5.64$ & $[-15.23, 27.57]$ & $-0.16$ & $[-14.04, 13.71]$ & $-43.75$ & 7.2 \\
+MedGemma-27B & $-0.09$ & $[-3.98, 3.48]$ & $+14.44$ & $[1.70, 28.42]$ & $+7.67$ & $[0.36, 16.17]$ & $-34.68$ & 0.4 \\
+Llama-3.1-8B & $-14.42$ & $[-31.00, 3.00]$ & $-3.71$ & $[-21.31, 17.21]$ & $-8.70$ & $[-21.24, 5.45]$ & $-43.09$ & 19.4 \\
+Mistral-7B & $-13.10$ & $[-32.58, 7.39]$ & $-7.18$ & $[-28.69, 13.31]$ & $-9.94$ & $[-24.71, 4.57]$ & $-38.43$ & 33.2 \\
+\bottomrule
+\end{tabular}}
+\caption{\new{MIMIC-IV extended to 25 calculators: Program-Solve minus Open-book arithmetic (pp), five seeds, calculator-cluster 95\% intervals, on the first build (v1), the thirteen added decimal-valued calculators (v2) and both. Blind: Blind Program-Solve minus Open-book on v1+v2. NV: Program-Solve no-value rate on v2.}}
+\label{tab:s-mimic-v2}
+\par\vspace{2pt}{\footnotesize\raggedright\emph{Note.} \new{v2 adds thirteen MedCalc-Bench calculators whose inputs are all numeric structured values (CKD-EPI 2021, sodium correction for hyperglycemia, delta gap and ratio and their albumin-corrected forms, FIB-4, free water deficit, body surface area, ideal and adjusted body weight, Cockcroft-Gault creatinine clearance, calculated LDL), 20 cases each (19 for creatinine clearance), every numeric input verbatim in the discharge summary; gold follows MedCalc-Bench's implementations and reproduces all 260 MedCalc-Bench test rows of these calculators. Twelve admissions appear in both builds under different calculators; the calculator-cluster bootstrap treats them as independent, so the v1+v2 intervals are slightly optimistic at the patient level.}\par}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+& \multicolumn{3}{c}{\textbf{Test set, 1{,}100}} & \multicolumn{3}{c}{\textbf{Test-B, 1{,}096}} & \multicolumn{3}{c}{\textbf{Projection, test set}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+\textbf{Family} & \textbf{Gap} & \textbf{ICC} & \textbf{MDE80} & \textbf{Gap} & \textbf{ICC} & \textbf{MDE80} & \shortstack{\textbf{Calc.}\\\textbf{share (\%)}} & \shortstack{\textbf{MDE80,}\\\textbf{100/calc.}} & \shortstack{\textbf{Calc.\ for}\\\textbf{5pp}} \\
+\midrule
+Qwen2.5-Coder-7B & $+12.96$ & 0.30 & 11.28 & $+11.72$ & 0.33 & 11.75 & 90.4 & 10.84 & 280 \\
+Qwen2.5-72B-AWQ & $+7.18$ & 0.49 & 11.58 & $+9.00$ & 0.45 & 11.20 & -- & -- & -- \\
+Qwen2.5-32B-AWQ & $+7.05$ & 0.43 & 10.30 & $+10.66$ & 0.36 & 9.59 & 93.6 & 10.04 & 234 \\
+Qwen2.5-7B & $+3.29$ & 0.25 & 10.09 & $+4.98$ & 0.23 & 9.63 & 88.2 & 9.60 & 224 \\
+MedGemma-4B & $+5.71$ & 0.28 & 12.12 & $+4.23$ & 0.31 & 12.76 & -- & -- & -- \\
+Phi-3.5-mini & $+4.15$ & 0.27 & 11.37 & $+6.73$ & 0.23 & 10.70 & 88.7 & 10.85 & 285 \\
+MedGemma-27B & $+3.40$ & 0.34 & 10.03 & $+4.80$ & 0.31 & 10.21 & -- & -- & -- \\
+Llama-3.1-8B & $-6.58$ & 0.33 & 14.56 & $-1.84$ & 0.29 & 13.55 & -- & -- & -- \\
+Mistral-7B & $-7.62$ & 0.27 & 12.95 & $-6.19$ & 0.21 & 11.22 & 88.8 & 12.36 & 370 \\
+\bottomrule
+\end{tabular}}
+\caption{\new{Power of the Program-Solve minus Open-book comparison with 55 calculator clusters, five seeds (\S\ref{sec:method}, \emph{Power}). Gap: paired gap (pp). ICC: intraclass correlation of the per-row difference within calculators. MDE80: minimum detectable effect (pp) at 80\% power. The last three columns project from the test-set variance components.}}
+\label{tab:s-power}
+\par\vspace{2pt}{\footnotesize\raggedright\emph{Note.} \new{ICC is the column of Table~\ref{tab:s5-paired}. MDE80 is at two-sided $\alpha = 0.05$, 2.80 cluster-robust standard errors. Calc.\ share: the calculator variance term as a share of the gap's squared standard error at the observed design, from nested method-of-moments components. MDE80, 100/calc.: the same 55 calculators with 100 cases each. Calc.\ for 5pp: calculators of 20 cases each needed for an MDE80 of 5pp. The projection assumes new calculators vary as these 55 do and exists for five checkpoints only.}\par}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrlrlr}
+\toprule
+& \multicolumn{4}{c}{\textbf{Test-B (1{,}096 cases, 55 calc.)}} & \multicolumn{2}{c}{\textbf{MedCalc-Bench test}} & \textbf{Test-B} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-8}
+\textbf{Family} & \textbf{Open-book} & \textbf{Program} & \textbf{Gap} & \textbf{95\% CI} & \textbf{Gap} & \textbf{95\% CI} & \textbf{Blind gap} \\
+\midrule
+Qwen2.5-Coder-7B & 62.57 & 74.29 & $+11.72$ & $[3.79, 19.82]$ & $+12.96$ & $[5.38, 20.80]$ & $-41.57$ \\
+Qwen2.5-72B-AWQ & 79.62 & 88.61 & $+9.00$ & $[1.22, 16.75]$ & $+7.18$ & $[-0.65, 15.25]$ & $-34.76$ \\
+Qwen2.5-32B-AWQ & 79.49 & 90.15 & $+10.66$ & $[4.31, 17.53]$ & $+7.05$ & $[0.47, 14.60]$ & $-38.47$ \\
+Qwen2.5-7B & 65.97 & 70.95 & $+4.98$ & $[-1.58, 11.59]$ & $+3.29$ & $[-3.49, 10.38]$ & $-39.40$ \\
+MedGemma-4B & 45.75 & 49.98 & $+4.23$ & $[-4.58, 12.92]$ & $+5.71$ & $[-2.85, 14.00]$ & $-34.49$ \\
+Phi-3.5-mini & 48.91 & 55.64 & $+6.73$ & $[-0.60, 14.35]$ & $+4.15$ & $[-3.56, 12.22]$ & $-27.03$ \\
+MedGemma-27B & 76.26 & 81.06 & $+4.80$ & $[-2.23, 11.87]$ & $+3.40$ & $[-3.38, 10.51]$ & $-30.44$ \\
+Llama-3.1-8B & 59.01 & 57.17 & $-1.84$ & $[-10.98, 7.80]$ & $-6.58$ & $[-16.42, 3.64]$ & $-36.37$ \\
+Mistral-7B & 37.04 & 30.86 & $-6.19$ & $[-13.97, 1.65]$ & $-7.62$ & $[-16.42, 1.40]$ & $-24.32$ \\
+\bottomrule
+\end{tabular}}
+\caption{\new{Test-B: Program-Solve against Open-book arithmetic on 1{,}096 note-disjoint cases from the MedCalc-Bench train split (20 per calculator), five seeds, same arm flags as the test set. Accuracy (\%), gap (pp) with calculator-cluster 95\% interval, the test-set gap, and the Blind Program-Solve minus Open-book gap on Test-B.}}
+\label{tab:s-testb}
+\par\vspace{2pt}{\footnotesize\raggedright\emph{Note.} \new{Signs of the two point estimates agree in all nine checkpoints; the intervals, not the signs, carry the uncertainty.}\par}
+\end{table}

@@ -1,0 +1,56 @@
+calculator_name,old_text_sha,new_text_sha,formula_changed
+APACHE II Score,638e63d45580,3f57b3e36ce0,True
+Adjusted Body Weight,f710450e0647,9baca28685c6,True
+Albumin Corrected Anion Gap,cb7086208618,e71fad211cba,True
+Albumin Corrected Delta Gap,cb7086208618,a3a1ddc38fa1,True
+Albumin Corrected Delta Ratio,cb7086208618,1ece07080b05,True
+Anion Gap,cb7086208618,f86728e916c4,True
+Body Mass Index (BMI),7ce5be0f53e2,7ce5be0f53e2,False
+Body Surface Area Calculator,6eb7a2103c8d,24127a03ab2e,True
+CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,77400c90e5ab,77400c90e5ab,False
+CKD-EPI Equations for Glomerular Filtration Rate,0d7538ce96c1,0d7538ce96c1,False
+CURB-65 Score for Pneumonia Severity,4d049128f0b4,4d049128f0b4,False
+Calcium Correction for Hypoalbuminemia,46ba9dd2fa50,46ba9dd2fa50,False
+Caprini Score for Venous Thromboembolism (2005),4a1c6c9a9bad,d61dee8609b7,True
+Centor Score (Modified/McIsaac) for Strep Pharyngitis,5058863013b5,5058863013b5,False
+Charlson Comorbidity Index (CCI),241e5cac2b02,48ded4758c3b,True
+Child-Pugh Score for Cirrhosis Mortality,83ac7720203b,83ac7720203b,False
+Creatinine Clearance (Cockcroft-Gault Equation),57210f79838d,1d9af7701db9,True
+Delta Gap,cb7086208618,5c48d0968a47,True
+Delta Ratio,cb7086208618,e6e62a91e7a5,True
+Estimated Date of Conception,87500964ad70,87500964ad70,False
+Estimated Due Date,75616b247f97,2f8f1347a493,True
+Estimated Gestational Age,bdeddd6ddf9e,bdeddd6ddf9e,False
+FeverPAIN Score for Strep Pharyngitis,f2da0cd6f439,f2da0cd6f439,False
+Fibrosis-4 (FIB-4) Index for Liver Fibrosis,0ef4c8d9ee80,0ef4c8d9ee80,False
+Fractional Excretion of Sodium (FENa),3b1a83bc9b02,3b1a83bc9b02,False
+Framingham Risk Score for Hard Coronary Heart Disease,40a3eb390295,70ce99ec6466,True
+Free Water Deficit,8cf470c3cd4b,cbaf480e698f,True
+Glasgow Coma Score (GCS),95d202a7f19e,08c88aeccd3c,True
+Glasgow-Blatchford Bleeding Score (GBS),97f532fd1b0b,290929e58c54,True
+HAS-BLED Score for Major Bleeding Risk,f0875eae6dac,03a4db60c6b7,True
+HEART Score for Major Cardiac Events,f81a931a1c4f,620308eb3c40,True
+HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),a3defc4412c7,a3defc4412c7,False
+Ideal Body Weight,a7449ec47f92,a7449ec47f92,False
+LDL Calculated,0383212637ce,0383212637ce,False
+MDRD GFR Equation,c7a2bb027ae4,c7a2bb027ae4,False
+MELD Na (UNOS/OPTN),11dc5efededd,6b7b49f53a89,True
+Maintenance Fluids Calculations,f99c62106bec,e310a31c1876,True
+Mean Arterial Pressure (MAP),db5ede1f0395,db5ede1f0395,False
+Morphine Milligram Equivalents (MME) Calculator,0e796b08bd32,452d4169b6cd,True
+PERC Rule for Pulmonary Embolism,6a4f2dd81ff0,3de7c903c07f,True
+PSI Score: Pneumonia Severity Index for CAP,bedbf69dc68f,8a95448cd090,True
+QTc Bazett Calculator,979859bfc50a,548d7bcd8b32,True
+QTc Framingham Calculator,39522f6ca267,6601d184c2fa,True
+QTc Fridericia Calculator,50f6e6c1db66,51c1db66700e,True
+QTc Hodges Calculator,8d89d0bdb015,8d89d0bdb015,False
+QTc Rautaharju Calculator,5d7c980784a6,d70961206852,True
+Revised Cardiac Risk Index for Pre-Operative Risk,b9693ba2da32,b9693ba2da32,False
+SIRS Criteria,073ea2e7b3b1,073ea2e7b3b1,False
+Sequential Organ Failure Assessment (SOFA) Score,a4e339423026,fef37243f965,True
+Serum Osmolality,d8831a04efb2,1dda753c9378,True
+Sodium Correction for Hyperglycemia,5142fee35259,e787232779de,True
+Steroid Conversion Calculator,70fbb5dae53a,c9923235b3e8,True
+Target weight,a9e58e4eafe3,a2d70753a3f2,True
+Wells' Criteria for DVT,e5b195f06d5b,e5b195f06d5b,False
+Wells' Criteria for Pulmonary Embolism,b5c0095deb87,b5c0095deb87,False

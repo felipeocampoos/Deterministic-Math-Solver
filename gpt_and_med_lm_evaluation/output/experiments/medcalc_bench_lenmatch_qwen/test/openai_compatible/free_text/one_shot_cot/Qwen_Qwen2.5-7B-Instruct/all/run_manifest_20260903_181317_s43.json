@@ -1,0 +1,90 @@
+{
+  "timestamp": "2026-09-03T20:56:08.272857",
+  "script_name": "run_medcalc_bench_free_text.py",
+  "script_path": "/path/to/repo/gpt_and_med_lm_evaluation/run_medcalc_bench_free_text.py",
+  "task": "free_text",
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "variant": null,
+  "runtime_seconds": 9769.97853755951,
+  "dataset": {
+    "dataset_id": "nsk7153/MedCalc-Bench-Verified",
+    "split": "test",
+    "input_path": "datasets/generated/medcalc_bench/test_all.csv",
+    "n_rows_loaded": 1100,
+    "n_cases_processed": 1100,
+    "checkpoint_revision": null
+  },
+  "config": {
+    "split": "test",
+    "sample_size": 0,
+    "seed": 43,
+    "retry_attempts": 3,
+    "retry_delay": 60.0,
+    "api_delay": 1.0,
+    "n_batches": 1,
+    "batch_size": 1100,
+    "sampling_mode": "unique",
+    "max_case_words": 250,
+    "one_shot_case_words": 250,
+    "method": "one_shot_cot",
+    "icl_example_id": null,
+    "icl_seed": 43,
+    "num_candidates": 3,
+    "candidate_temperature": 0.7,
+    "max_tokens": 4096,
+    "tool_extraction_max_tokens": 512,
+    "tool_extraction_max_case_words": 0,
+    "entity_mode": "gold",
+    "suppress_formula": false,
+    "tool_fallback": "llm",
+    "calculator_subset": "all",
+    "unit_aware_extraction": false,
+    "tool_program_max_tokens": 1024,
+    "checkpoint_config_hash": "fd78f4cfd298",
+    "selective_gate_risk_policy": "balanced",
+    "selective_gate_max_tokens": 96,
+    "run_id": "20260903_181317_s43",
+    "run_started_at": "2026-09-03T18:13:17.150269"
+  },
+  "output_paths": {
+    "generated_csv": "datasets/generated/medcalc_bench/test_all.csv",
+    "timestamped_results_csv": "output/experiments/medcalc_bench_lenmatch_qwen/test/openai_compatible/free_text/one_shot_cot/Qwen_Qwen2.5-7B-Instruct/all/results_20260903_181317_s43.csv",
+    "summary_report": "output/experiments/medcalc_bench_lenmatch_qwen/test/openai_compatible/free_text/one_shot_cot/Qwen_Qwen2.5-7B-Instruct/all/summary_report_20260903_181317_s43.json",
+    "run_manifest": "output/experiments/medcalc_bench_lenmatch_qwen/test/openai_compatible/free_text/one_shot_cot/Qwen_Qwen2.5-7B-Instruct/all/run_manifest_20260903_181317_s43.json"
+  },
+  "environment": {
+    "python_version": "3.12.14",
+    "platform": "Linux-4.18.0-553.147.1.el8_10.x86_64-x86_64-with-glibc2.28",
+    "hostname": "node3310",
+    "vllm_version": "0.28.0",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.16.1",
+    "openai_client_version": "3.6.0",
+    "cuda_runtime": "13.0",
+    "driver_version": null,
+    "gpu_names": null
+  },
+  "serving": {
+    "base_url": "http://node3503:8021/v1",
+    "served_model_arg": "Qwen/Qwen2.5-7B-Instruct",
+    "models_self_report": {
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "created": 1788483370
+    }
+  },
+  "git": {
+    "repo_root": "/path/to/repo",
+    "commit_sha": "fdcaee89441898619b5b0600e6661f8d1dff4439",
+    "branch": "run/lenmatch",
+    "dirty_worktree": true
+  },
+  "extra": {
+    "benchmark": "medcalc_bench",
+    "method": "one_shot_cot",
+    "run_id": "20260903_181317_s43",
+    "icl_example_id": null,
+    "resumed_from_checkpoint": false,
+    "n_rows_loaded_from_checkpoint": 0
+  }
+}

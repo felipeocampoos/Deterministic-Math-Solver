@@ -1,0 +1,12 @@
+{
+  "source": "nsk7153/MedCalc-Bench-Verified",
+  "revision": "5488179295e0493424dadf584adc730a5eea7417",
+  "test_sha256": "6525a99b1d921c6b178c329fa0455d7595887b44c2e2318ba7d4d4421586c401",
+  "one_shot_sha256": "f90b3454e600f105092c7447f4dd0aecbd97467e2ca64ac31b8e19bf17b42cfb",
+  "license": "CC-BY-SA-4.0 (upstream)",
+  "gold": "upstream reference implementations (ncbi-nlp/MedCalc-Bench calculator_implementations)",
+  "upstream_commit": "20b10f9d66a8c3b0356ae3138533f5ec91666b6a",
+  "issue": "#41",
+  "builder": "adapters/counterfactual_adapter.py",
+  "variant": "original (same ids, unedited)"
+}

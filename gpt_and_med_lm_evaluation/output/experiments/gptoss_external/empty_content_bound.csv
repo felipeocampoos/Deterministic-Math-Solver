@@ -1,0 +1,6 @@
+set,solver,reference,empty_reference_rows,n_rows,bound_ref_acc,bound_diff_pp,bound_cluster95
+Test-B,E4,A3,46,5480,91.95,0.62,"[-1.15, 2.47]"
+Test-B,E1,A3,46,5480,91.95,-28.91,"[-37.43, -21.04]"
+test set,A3full,A3w250_cat2,15,5500,97.51,0.04,"[-0.38, 0.47]"
+test set,E4_p8192,A3w250_cat2,15,5500,97.51,-0.76,"[-2.78, 1.29]"
+test set,A3full,,0,5500,,,

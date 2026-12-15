@@ -1,0 +1,1097 @@
+id,calculator_name,note_type,output_type
+29:10465,APACHE II Score,Synthetic,integer
+31:10467,APACHE II Score,Synthetic,integer
+33:10469,APACHE II Score,Synthetic,integer
+39:10475,APACHE II Score,Synthetic,integer
+44:10480,APACHE II Score,Synthetic,integer
+46:10482,APACHE II Score,Synthetic,integer
+57:10493,APACHE II Score,Synthetic,integer
+61:10497,APACHE II Score,Synthetic,integer
+63:10499,APACHE II Score,Synthetic,integer
+67:10503,APACHE II Score,Synthetic,integer
+68:10504,APACHE II Score,Synthetic,integer
+69:10505,APACHE II Score,Synthetic,integer
+72:10508,APACHE II Score,Synthetic,integer
+74:10510,APACHE II Score,Synthetic,integer
+78:10514,APACHE II Score,Synthetic,integer
+79:10515,APACHE II Score,Synthetic,integer
+89:10525,APACHE II Score,Synthetic,integer
+96:10532,APACHE II Score,Synthetic,integer
+97:10533,APACHE II Score,Synthetic,integer
+98:10534,APACHE II Score,Synthetic,integer
+pmc-6219087-1:8117,Adjusted Body Weight,Extracted,decimal
+pmc-4435850-1:8122,Adjusted Body Weight,Extracted,decimal
+pmc-4864000-2:8143,Adjusted Body Weight,Extracted,decimal
+pmc-6967053-1:8176,Adjusted Body Weight,Extracted,decimal
+pmc-8383500-1:8206,Adjusted Body Weight,Extracted,decimal
+pmc-5370308-1:8207,Adjusted Body Weight,Extracted,decimal
+usmle-1134:8210,Adjusted Body Weight,Extracted,decimal
+pmc-7141729-1:8224,Adjusted Body Weight,Extracted,decimal
+pmc-8381499-1:8236,Adjusted Body Weight,Extracted,decimal
+pmc-3498786-1:8258,Adjusted Body Weight,Extracted,decimal
+pmc-8143462-1:8264,Adjusted Body Weight,Extracted,decimal
+pmc-2908230-1:8268,Adjusted Body Weight,Extracted,decimal
+pmc-3728526-1:8280,Adjusted Body Weight,Extracted,decimal
+pmc-8613558-1:8294,Adjusted Body Weight,Extracted,decimal
+pmc-6814111-1:8308,Adjusted Body Weight,Extracted,decimal
+pmc-4464098-1:8345,Adjusted Body Weight,Extracted,decimal
+pmc-7297554-1:8348,Adjusted Body Weight,Extracted,decimal
+pmc-6103365-8:8352,Adjusted Body Weight,Extracted,decimal
+pmc-4967641-1:8354,Adjusted Body Weight,Extracted,decimal
+pmc-5496345-1:8356,Adjusted Body Weight,Extracted,decimal
+pmc-3186895-1:8904,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-4950766-1:8905,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-4421244-1:8908,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-3575664-1:8909,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-2729907-1:8911,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-2728607-1:8913,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-3299164-1:8914,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-3354932-1:8918,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-7263001-1:8919,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-4945810-1:8924,Albumin Corrected Anion Gap,Extracted,decimal
+usmle-5910:8929,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-2852806-1:8934,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-4530232-1:8938,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-4763552-1:8940,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-8430448-1:8941,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-4842364-1:8942,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-3465905-1:8946,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-7372230-1:8947,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-5139819-1:8949,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-3811799-1:8950,Albumin Corrected Anion Gap,Extracted,decimal
+pmc-4241748-1:8954,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-4950766-1:8957,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-7372230-1:8959,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-7358859-1:8961,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-6954747-1:8962,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-7593056-1:8966,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-3884116-1:8967,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-5733205-1:8970,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-3079651-1:8973,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-6446114-1:8976,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-4586912-1:8978,Albumin Corrected Delta Gap,Extracted,decimal
+usmle-4379:8980,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-4530232-1:8981,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-3678072-1:8982,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-4763552-1:8983,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-3741976-1:8984,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-2923795-1:8985,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-3465905-1:8986,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-3575664-1:8988,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-2728607-1:8989,Albumin Corrected Delta Gap,Extracted,decimal
+pmc-3519780-1:8992,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-7362642-1:8994,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-3721128-1:8995,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-4950766-1:8999,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-3186895-1:9002,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-4422423-1:9003,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-5624136-1:9009,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-5139819-1:9011,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-2728607-1:9014,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-4531979-1:9015,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-6878338-1:9017,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-5838275-1:9018,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-4800764-1:9019,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-3403404-1:9020,Albumin Corrected Delta Ratio,Extracted,decimal
+usmle-5910:9021,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-4691631-1:9022,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-3683454-1:9024,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-4586912-1:9025,Albumin Corrected Delta Ratio,Extracted,decimal
+usmle-4379:9027,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-2923795-1:9028,Albumin Corrected Delta Ratio,Extracted,decimal
+pmc-6954747-1:6177,Anion Gap,Extracted,decimal
+pmc-5649858-1:6180,Anion Gap,Extracted,decimal
+pmc-3390736-1:6190,Anion Gap,Extracted,decimal
+usmle-8747:6192,Anion Gap,Extracted,decimal
+pmc-7263001-1:6198,Anion Gap,Extracted,decimal
+usmle-286:6205,Anion Gap,Extracted,decimal
+usmle-1910:6209,Anion Gap,Extracted,decimal
+usmle-4195:6213,Anion Gap,Extracted,decimal
+pmc-4162725-1:6232,Anion Gap,Extracted,decimal
+pmc-3533887-1:6237,Anion Gap,Extracted,decimal
+pmc-4590547-1:6257,Anion Gap,Extracted,decimal
+pmc-7417115-1:6280,Anion Gap,Extracted,decimal
+usmle-5071:6296,Anion Gap,Extracted,decimal
+usmle-1827:6298,Anion Gap,Extracted,decimal
+pmc-3966100-1:6306,Anion Gap,Extracted,decimal
+pmc-8700017-1:6313,Anion Gap,Extracted,decimal
+usmle-8725:6315,Anion Gap,Extracted,decimal
+pmc-4945810-1:6320,Anion Gap,Extracted,decimal
+pmc-5624136-1:6329,Anion Gap,Extracted,decimal
+pmc-2556317-1:6339,Anion Gap,Extracted,decimal
+pmc-8105093-1:2070,Body Mass Index (BMI),Extracted,decimal
+pmc-5428599-2:2071,Body Mass Index (BMI),Extracted,decimal
+pmc-7727885-1:2109,Body Mass Index (BMI),Extracted,decimal
+pmc-3866345-1:2144,Body Mass Index (BMI),Extracted,decimal
+pmc-7482009-1:2149,Body Mass Index (BMI),Extracted,decimal
+pmc-5814789-1:2159,Body Mass Index (BMI),Extracted,decimal
+pmc-4131310-1:2166,Body Mass Index (BMI),Extracted,decimal
+pmc-6735169-1:2167,Body Mass Index (BMI),Extracted,decimal
+pmc-6966997-1:2174,Body Mass Index (BMI),Extracted,decimal
+pmc-6786676-1:2206,Body Mass Index (BMI),Extracted,decimal
+pmc-6940134-1:2249,Body Mass Index (BMI),Extracted,decimal
+pmc-6232809-1:2276,Body Mass Index (BMI),Extracted,decimal
+pmc-3348632-2:2313,Body Mass Index (BMI),Extracted,decimal
+pmc-4025146-1:2337,Body Mass Index (BMI),Extracted,decimal
+pmc-6439983-1:2352,Body Mass Index (BMI),Extracted,decimal
+pmc-5346828-1:2413,Body Mass Index (BMI),Extracted,decimal
+pmc-8239095-2:2442,Body Mass Index (BMI),Extracted,decimal
+pmc-3514939-1:2463,Body Mass Index (BMI),Extracted,decimal
+pmc-4007744-1:2480,Body Mass Index (BMI),Extracted,decimal
+pmc-3510931-1:2510,Body Mass Index (BMI),Extracted,decimal
+pmc-5559909-1:7152,Body Surface Area Calculator,Extracted,decimal
+pmc-7507522-1:7168,Body Surface Area Calculator,Extracted,decimal
+pmc-5690740-1:7203,Body Surface Area Calculator,Extracted,decimal
+pmc-6434354-2:7260,Body Surface Area Calculator,Extracted,decimal
+pmc-8435210-1:7335,Body Surface Area Calculator,Extracted,decimal
+pmc-4874086-1:7456,Body Surface Area Calculator,Extracted,decimal
+pmc-2740279-1:7492,Body Surface Area Calculator,Extracted,decimal
+pmc-3986740-1:7628,Body Surface Area Calculator,Extracted,decimal
+pmc-6031974-1:7667,Body Surface Area Calculator,Extracted,decimal
+pmc-6966963-1:7691,Body Surface Area Calculator,Extracted,decimal
+pmc-8325382-1:7703,Body Surface Area Calculator,Extracted,decimal
+pmc-3141708-1:7766,Body Surface Area Calculator,Extracted,decimal
+pmc-4324849-1:7858,Body Surface Area Calculator,Extracted,decimal
+pmc-4799239-1:7866,Body Surface Area Calculator,Extracted,decimal
+pmc-6408077-1:7872,Body Surface Area Calculator,Extracted,decimal
+pmc-7714909-1:7896,Body Surface Area Calculator,Extracted,decimal
+pmc-7737305-1:7956,Body Surface Area Calculator,Extracted,decimal
+usmle-7348:7982,Body Surface Area Calculator,Extracted,decimal
+pmc-3030061-1:7985,Body Surface Area Calculator,Extracted,decimal
+pmc-4173617-1:7986,Body Surface Area Calculator,Extracted,decimal
+pmc-7485475-1:618,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-6419387-1:632,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-4637487-1:643,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-5839003-1:675,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-7772839-1:767,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+usmle-5106:798,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-7784118-1:811,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+usmle-5763:824,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-6955118-1:845,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-3271685-1:854,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-6562171-1:855,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-7793217-2:917,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+usmle-8790:956,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-5944231-1:991,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-7026610-1:998,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-7874282-1:1032,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-4674994-1:1066,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-8256405-1:1096,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-2646693-1:1103,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-4137599-1:1111,CHA2DS2-VASc Score for Atrial Fibrillation Stroke Risk,Extracted,integer
+pmc-4886917-1:155,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-7461861-1:181,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-8111648-1:198,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+usmle-942:248,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-4105386-1:257,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-4150159-1:374,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-7661643-2:394,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-4384670-1:397,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-3141156-1:428,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-3852275-1:442,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-6448469-1:453,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-5478768-1:475,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-7885150-1:483,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-8453423-1:508,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-4949650-1:528,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-7102483-1:539,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+usmle-3504:567,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-8023184-1:581,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-4495505-1:585,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+pmc-3512245-1:605,CKD-EPI Equations for Glomerular Filtration Rate,Extracted,decimal
+usmle-5711:6387,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-5704843-1:6389,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-2846739-1:6400,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-5667273-1:6401,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-8185934-1:6410,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-2769317-1:6414,CURB-65 Score for Pneumonia Severity,Extracted,integer
+usmle-1670:6415,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-4531584-1:6423,CURB-65 Score for Pneumonia Severity,Extracted,integer
+usmle-5823:6424,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-4528890-1:6429,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-6374832-1:6432,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-3870642-1:6435,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-2365966-1:6438,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-3833937-1:6439,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-7729390-2:6441,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-3318852-1:6449,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-7507594-2:6455,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-8101516-1:6457,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-3712158-1:6459,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-2769299-1:6466,CURB-65 Score for Pneumonia Severity,Extracted,integer
+pmc-4964692-1:2548,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-7522849-2:2549,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-2813130-1:2558,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-8571909-1:2559,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-5556615-1:2573,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-8546823-1:2584,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-8383570-1:2587,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-4508971-1:2600,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-7187932-2:2615,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-3420507-1:2638,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-6348891-1:2641,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-7238301-1:2667,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-8580185-1:2682,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-3728493-1:2693,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-8705311-1:2697,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-7211338-1:2698,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-2813541-1:2699,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-4208431-1:2717,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-3190009-1:2718,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+pmc-3830317-1:2719,Calcium Correction for Hypoalbuminemia,Extracted,decimal
+27:9950,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+29:9952,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+36:9959,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+40:9963,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+42:9965,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+56:9979,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+58:9981,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+59:9982,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+60:9983,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+70:9993,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+72:9995,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+75:9998,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+86:10008,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+88:10010,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+89:10011,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+94:10016,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+95:10017,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+96:10018,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+98:10020,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+99:10021,Caprini Score for Venous Thromboembolism (2005),Synthetic,integer
+usmle-5503:4370,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-560:4374,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-4716281-1:4375,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-2583042-1:4388,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-9657:4390,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-12:4392,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-2649860-1:4394,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-6068367-1:4410,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-565:4412,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-2737790-1:4413,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-5847404-1:4416,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-8670145-1:4419,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-4546785-1:4420,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-5061:4422,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-3974040-1:4425,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-13:4426,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-7400:4431,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-2769310-1:4432,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+pmc-7700053-1:4438,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+usmle-6112:4439,Centor Score (Modified/McIsaac) for Strep Pharyngitis,Extracted,integer
+21:10271,Charlson Comorbidity Index (CCI),Synthetic,integer
+26:10276,Charlson Comorbidity Index (CCI),Synthetic,integer
+35:10285,Charlson Comorbidity Index (CCI),Synthetic,integer
+38:10288,Charlson Comorbidity Index (CCI),Synthetic,integer
+43:10293,Charlson Comorbidity Index (CCI),Synthetic,integer
+45:10295,Charlson Comorbidity Index (CCI),Synthetic,integer
+50:10300,Charlson Comorbidity Index (CCI),Synthetic,integer
+51:10301,Charlson Comorbidity Index (CCI),Synthetic,integer
+52:10302,Charlson Comorbidity Index (CCI),Synthetic,integer
+56:10306,Charlson Comorbidity Index (CCI),Synthetic,integer
+57:10307,Charlson Comorbidity Index (CCI),Synthetic,integer
+61:10311,Charlson Comorbidity Index (CCI),Synthetic,integer
+65:10315,Charlson Comorbidity Index (CCI),Synthetic,integer
+66:10316,Charlson Comorbidity Index (CCI),Synthetic,integer
+69:10319,Charlson Comorbidity Index (CCI),Synthetic,integer
+71:10321,Charlson Comorbidity Index (CCI),Synthetic,integer
+73:10322,Charlson Comorbidity Index (CCI),Synthetic,integer
+74:10323,Charlson Comorbidity Index (CCI),Synthetic,integer
+78:10326,Charlson Comorbidity Index (CCI),Synthetic,integer
+79:10327,Charlson Comorbidity Index (CCI),Synthetic,integer
+21:9436,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+29:9444,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+37:9452,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+38:9453,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+39:9454,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+41:9456,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+42:9457,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+43:9458,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+50:9465,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+51:9466,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+52:9467,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+56:9471,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+57:9472,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+59:9474,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+60:9475,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+68:9483,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+70:9485,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+73:9488,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+74:9489,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+76:9491,Child-Pugh Score for Cirrhosis Mortality,Synthetic,integer
+pmc-6600489-1:15,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+usmle-1585:20,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-5175040-1:23,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-6755925-1:24,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-8005225-1:33,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-8022680-1:37,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-4307179-1:41,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-6182792-1:48,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-4251529-1:61,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-6751414-1:69,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-6381477-1:71,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-2811977-1:73,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-3728599-1:81,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-5815706-1:86,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-6230595-1:89,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-7728984-2:91,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-5424333-1:92,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-4804144-1:111,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-4919844-1:122,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-4370314-1:126,Creatinine Clearance (Cockcroft-Gault Equation),Extracted,decimal
+pmc-5290792-1:8362,Delta Gap,Extracted,decimal
+pmc-5477952-1:8365,Delta Gap,Extracted,decimal
+pmc-3825672-1:8369,Delta Gap,Extracted,decimal
+pmc-5438001-1:8398,Delta Gap,Extracted,decimal
+pmc-5588234-1:8404,Delta Gap,Extracted,decimal
+pmc-6509932-1:8413,Delta Gap,Extracted,decimal
+pmc-5942209-2:8423,Delta Gap,Extracted,decimal
+usmle-5833:8438,Delta Gap,Extracted,decimal
+pmc-6275439-1:8476,Delta Gap,Extracted,decimal
+pmc-3741976-1:8498,Delta Gap,Extracted,decimal
+usmle-8725:8510,Delta Gap,Extracted,decimal
+usmle-4284:8517,Delta Gap,Extracted,decimal
+pmc-7357337-1:8520,Delta Gap,Extracted,decimal
+usmle-4287:8533,Delta Gap,Extracted,decimal
+pmc-4531542-1:8534,Delta Gap,Extracted,decimal
+pmc-5464381-1:8548,Delta Gap,Extracted,decimal
+pmc-4852186-1:8581,Delta Gap,Extracted,decimal
+usmle-12065:8583,Delta Gap,Extracted,decimal
+usmle-5709:8613,Delta Gap,Extracted,decimal
+pmc-4008352-2:8645,Delta Gap,Extracted,decimal
+pmc-5383592-1:8670,Delta Ratio,Extracted,decimal
+usmle-5250:8689,Delta Ratio,Extracted,decimal
+pmc-7029460-1:8692,Delta Ratio,Extracted,decimal
+pmc-6839756-1:8698,Delta Ratio,Extracted,decimal
+pmc-6849168-1:8699,Delta Ratio,Extracted,decimal
+pmc-3401823-1:8714,Delta Ratio,Extracted,decimal
+usmle-9340:8723,Delta Ratio,Extracted,decimal
+pmc-5087634-1:8728,Delta Ratio,Extracted,decimal
+usmle-6085:8729,Delta Ratio,Extracted,decimal
+pmc-7364613-1:8735,Delta Ratio,Extracted,decimal
+pmc-5660768-1:8736,Delta Ratio,Extracted,decimal
+pmc-3533887-1:8751,Delta Ratio,Extracted,decimal
+pmc-5624136-1:8784,Delta Ratio,Extracted,decimal
+pmc-7703305-1:8811,Delta Ratio,Extracted,decimal
+pmc-3845239-1:8812,Delta Ratio,Extracted,decimal
+pmc-2771785-1:8822,Delta Ratio,Extracted,decimal
+usmle-5714:8855,Delta Ratio,Extracted,decimal
+pmc-3965945-1:8858,Delta Ratio,Extracted,decimal
+pmc-5719915-1:8860,Delta Ratio,Extracted,decimal
+pmc-7526953-1:8865,Delta Ratio,Extracted,decimal
+30:9264,Estimated Date of Conception,Template,date
+32:9266,Estimated Date of Conception,Template,date
+38:9272,Estimated Date of Conception,Template,date
+45:9279,Estimated Date of Conception,Template,date
+47:9281,Estimated Date of Conception,Template,date
+49:9283,Estimated Date of Conception,Template,date
+50:9284,Estimated Date of Conception,Template,date
+51:9285,Estimated Date of Conception,Template,date
+56:9290,Estimated Date of Conception,Template,date
+60:9294,Estimated Date of Conception,Template,date
+62:9296,Estimated Date of Conception,Template,date
+66:9300,Estimated Date of Conception,Template,date
+70:9304,Estimated Date of Conception,Template,date
+71:9305,Estimated Date of Conception,Template,date
+72:9306,Estimated Date of Conception,Template,date
+74:9308,Estimated Date of Conception,Template,date
+87:9321,Estimated Date of Conception,Template,date
+89:9323,Estimated Date of Conception,Template,date
+93:9327,Estimated Date of Conception,Template,date
+95:9329,Estimated Date of Conception,Template,date
+31:9038,Estimated Due Date,Template,date
+36:9043,Estimated Due Date,Template,date
+49:9056,Estimated Due Date,Template,date
+54:9061,Estimated Due Date,Template,date
+56:9063,Estimated Due Date,Template,date
+60:9067,Estimated Due Date,Template,date
+62:9069,Estimated Due Date,Template,date
+66:9073,Estimated Due Date,Template,date
+67:9074,Estimated Due Date,Template,date
+69:9076,Estimated Due Date,Template,date
+72:9079,Estimated Due Date,Template,date
+76:9083,Estimated Due Date,Template,date
+78:9085,Estimated Due Date,Template,date
+82:9089,Estimated Due Date,Template,date
+88:9095,Estimated Due Date,Template,date
+93:9100,Estimated Due Date,Template,date
+95:9102,Estimated Due Date,Template,date
+97:9104,Estimated Due Date,Template,date
+99:9106,Estimated Due Date,Template,date
+100:9107,Estimated Due Date,Template,date
+32:9346,Estimated Gestational Age,Template,date
+35:9349,Estimated Gestational Age,Template,date
+44:9358,Estimated Gestational Age,Template,date
+49:9363,Estimated Gestational Age,Template,date
+55:9369,Estimated Gestational Age,Template,date
+57:9371,Estimated Gestational Age,Template,date
+58:9372,Estimated Gestational Age,Template,date
+61:9375,Estimated Gestational Age,Template,date
+67:9381,Estimated Gestational Age,Template,date
+68:9382,Estimated Gestational Age,Template,date
+69:9383,Estimated Gestational Age,Template,date
+71:9385,Estimated Gestational Age,Template,date
+77:9391,Estimated Gestational Age,Template,date
+79:9393,Estimated Gestational Age,Template,date
+80:9394,Estimated Gestational Age,Template,date
+81:9395,Estimated Gestational Age,Template,date
+87:9401,Estimated Gestational Age,Template,date
+90:9404,Estimated Gestational Age,Template,date
+91:9405,Estimated Gestational Age,Template,date
+98:9412,Estimated Gestational Age,Template,date
+pmc-5403165-2:5881,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+usmle-395:5882,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-5965193-1:5883,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-6396525-1:5884,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-7257222-1:5885,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-7850324-1:5886,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-6727329-1:5887,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-6449525-1:5888,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-6821478-1:5889,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-7296882-1:5890,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-6701271-1:5891,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-2740255-1:5892,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+usmle-11883:5893,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-4381573-1:5894,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-8237919-1:5895,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-8710718-1:5896,FeverPAIN Score for Strep Pharyngitis,Extracted,integer
+pmc-4379202-1:4286,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-2934912-1:4292,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-6547267-1:4296,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-4276122-1:4300,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-7331852-1:4303,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-6822057-1:4305,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-8285274-1:4312,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-8051530-1:4316,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-3751378-1:4317,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-8674478-1:4336,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-6478490-1:4339,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-5265797-1:4341,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-2580005-1:4344,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-6855017-1:4345,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-4025146-1:4351,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-5122834-1:4356,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-8192200-1:4358,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-4020534-1:4361,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-5298492-1:4362,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+pmc-5141538-1:4367,Fibrosis-4 (FIB-4) Index for Liver Fibrosis,Extracted,decimal
+27:9721,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+29:9723,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+31:9725,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+33:9727,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+34:9728,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+36:9729,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+39:9732,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+48:9741,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+49:9742,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+56:9749,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+58:9751,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+59:9752,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+61:9754,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+63:9756,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+64:9757,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+68:9761,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+73:9766,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+78:9771,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+87:9780,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+98:9791,Fractional Excretion of Sodium (FENa),Synthetic,decimal
+27:10182,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+39:10194,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+45:10197,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+46:10198,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+47:10199,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+49:10201,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+50:10202,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+60:10211,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+61:10212,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+62:10213,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+63:10214,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+66:10217,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+67:10218,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+69:10220,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+76:10227,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+96:10244,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+97:10245,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+99:10247,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+100:10248,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+102:10250,Framingham Risk Score for Hard Coronary Heart Disease,Synthetic,decimal
+pmc-7772166-1:5900,Free Water Deficit,Extracted,decimal
+pmc-4400448-1:5909,Free Water Deficit,Extracted,decimal
+pmc-8272273-1:5920,Free Water Deficit,Extracted,decimal
+pmc-3583052-1:5943,Free Water Deficit,Extracted,decimal
+pmc-4421357-1:5956,Free Water Deficit,Extracted,decimal
+pmc-6369598-1:5960,Free Water Deficit,Extracted,decimal
+pmc-5217592-1:5993,Free Water Deficit,Extracted,decimal
+pmc-4594352-1:6015,Free Water Deficit,Extracted,decimal
+usmle-10:6019,Free Water Deficit,Extracted,decimal
+pmc-3479936-2:6022,Free Water Deficit,Extracted,decimal
+pmc-4421632-1:6028,Free Water Deficit,Extracted,decimal
+pmc-3871037-1:6029,Free Water Deficit,Extracted,decimal
+pmc-4337925-1:6051,Free Water Deficit,Extracted,decimal
+pmc-6077600-1:6122,Free Water Deficit,Extracted,decimal
+pmc-8705311-1:6126,Free Water Deficit,Extracted,decimal
+pmc-4241302-1:6127,Free Water Deficit,Extracted,decimal
+pmc-8290566-1:6140,Free Water Deficit,Extracted,decimal
+pmc-4172392-1:6141,Free Water Deficit,Extracted,decimal
+pmc-5385225-1:6148,Free Water Deficit,Extracted,decimal
+pmc-6240427-1:6153,Free Water Deficit,Extracted,decimal
+21:10025,Glasgow Coma Score (GCS),Synthetic,integer
+32:10035,Glasgow Coma Score (GCS),Synthetic,integer
+33:10036,Glasgow Coma Score (GCS),Synthetic,integer
+37:10040,Glasgow Coma Score (GCS),Synthetic,integer
+38:10041,Glasgow Coma Score (GCS),Synthetic,integer
+41:10044,Glasgow Coma Score (GCS),Synthetic,integer
+43:10046,Glasgow Coma Score (GCS),Synthetic,integer
+44:10047,Glasgow Coma Score (GCS),Synthetic,integer
+48:10051,Glasgow Coma Score (GCS),Synthetic,integer
+49:10052,Glasgow Coma Score (GCS),Synthetic,integer
+56:10059,Glasgow Coma Score (GCS),Synthetic,integer
+58:10060,Glasgow Coma Score (GCS),Synthetic,integer
+65:10064,Glasgow Coma Score (GCS),Synthetic,integer
+67:10066,Glasgow Coma Score (GCS),Synthetic,integer
+69:10068,Glasgow Coma Score (GCS),Synthetic,integer
+72:10071,Glasgow Coma Score (GCS),Synthetic,integer
+74:10073,Glasgow Coma Score (GCS),Synthetic,integer
+85:10083,Glasgow Coma Score (GCS),Synthetic,integer
+94:10091,Glasgow Coma Score (GCS),Synthetic,integer
+100:10096,Glasgow Coma Score (GCS),Synthetic,integer
+30:9661,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+31:9662,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+34:9665,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+37:9667,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+38:9668,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+40:9670,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+41:9671,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+45:9675,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+49:9679,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+50:9680,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+55:9684,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+57:9686,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+62:9691,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+70:9698,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+73:9701,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+74:9702,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+76:9704,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+78:9706,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+80:9708,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+82:9710,Glasgow-Blatchford Bleeding Score (GBS),Synthetic,integer
+25:10340,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+27:10342,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+29:10344,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+30:10345,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+32:10347,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+38:10352,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+46:10360,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+48:10362,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+50:10364,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+51:10365,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+53:10367,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+55:10369,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+59:10373,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+66:10379,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+67:10380,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+68:10381,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+71:10384,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+73:10386,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+77:10390,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+78:10391,HAS-BLED Score for Major Bleeding Risk,Synthetic,integer
+pmc-3318852-1:4106,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-5358128-1:4107,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-8069519-1:4115,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-7072715-2:4137,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-5099078-1:4147,HEART Score for Major Cardiac Events,Extracted,integer
+usmle-12327:4151,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-4295136-1:4162,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-5871219-1:4181,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-4554224-1:4192,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-6693794-1:4197,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-7411456-1:4205,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-7087456-1:4206,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-3914134-1:4211,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-7218459-1:4223,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-3166914-1:4225,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-4357046-1:4230,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-8491024-1:4235,HEART Score for Major Cardiac Events,Extracted,integer
+usmle-6420:4238,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-4925396-1:4248,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-2615063-1:4253,HEART Score for Major Cardiac Events,Extracted,integer
+pmc-3114100-1:5880,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+31:9801,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+32:9802,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+37:9807,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+44:9814,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+51:9819,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+55:9823,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+58:9826,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+63:9831,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+65:9833,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+66:9834,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+70:9836,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+71:9837,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+73:9839,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+85:9850,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+88:9853,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+90:9855,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+96:9861,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+97:9862,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+100:9865,HOMA-IR (Homeostatic Model Assessment for Insulin Resistance),Synthetic,decimal
+pmc-4532033-1:3492,Ideal Body Weight,Extracted,decimal
+pmc-4352433-1:3508,Ideal Body Weight,Extracted,decimal
+pmc-6780877-1:3525,Ideal Body Weight,Extracted,decimal
+pmc-7482992-1:3552,Ideal Body Weight,Extracted,decimal
+pmc-8188103-1:3562,Ideal Body Weight,Extracted,decimal
+pmc-7818608-2:3593,Ideal Body Weight,Extracted,decimal
+pmc-5602232-1:3625,Ideal Body Weight,Extracted,decimal
+usmle-6918:3637,Ideal Body Weight,Extracted,decimal
+pmc-2827123-1:3663,Ideal Body Weight,Extracted,decimal
+pmc-4340458-1:3679,Ideal Body Weight,Extracted,decimal
+pmc-3569886-1:3743,Ideal Body Weight,Extracted,decimal
+pmc-3606595-1:3803,Ideal Body Weight,Extracted,decimal
+usmle-1419:3804,Ideal Body Weight,Extracted,decimal
+pmc-5154314-1:3824,Ideal Body Weight,Extracted,decimal
+pmc-4958681-1:3848,Ideal Body Weight,Extracted,decimal
+pmc-8457346-1:3856,Ideal Body Weight,Extracted,decimal
+pmc-6661044-1:3957,Ideal Body Weight,Extracted,decimal
+usmle-1427:3960,Ideal Body Weight,Extracted,decimal
+usmle-1318:3966,Ideal Body Weight,Extracted,decimal
+pmc-8009549-1:3972,Ideal Body Weight,Extracted,decimal
+pmc-6221513-1:6345,LDL Calculated,Extracted,decimal
+pmc-2687573-1:6349,LDL Calculated,Extracted,decimal
+pmc-4595366-1:6350,LDL Calculated,Extracted,decimal
+pmc-4532003-1:6352,LDL Calculated,Extracted,decimal
+pmc-6199550-1:6353,LDL Calculated,Extracted,decimal
+pmc-4438415-1:6355,LDL Calculated,Extracted,decimal
+pmc-4557151-1:6356,LDL Calculated,Extracted,decimal
+pmc-4974739-1:6357,LDL Calculated,Extracted,decimal
+pmc-5256339-1:6359,LDL Calculated,Extracted,decimal
+pmc-4802030-1:6364,LDL Calculated,Extracted,decimal
+pmc-6180275-1:6367,LDL Calculated,Extracted,decimal
+pmc-7021239-1:6368,LDL Calculated,Extracted,decimal
+pmc-4026617-1:6373,LDL Calculated,Extracted,decimal
+pmc-4107385-1:6374,LDL Calculated,Extracted,decimal
+pmc-7282361-1:6379,LDL Calculated,Extracted,decimal
+pmc-3830285-1:6381,LDL Calculated,Extracted,decimal
+pmc-6439373-1:6382,LDL Calculated,Extracted,decimal
+pmc-4937936-1:6383,LDL Calculated,Extracted,decimal
+pmc-4209686-1:6384,LDL Calculated,Extracted,decimal
+pmc-4363061-1:6385,LDL Calculated,Extracted,decimal
+pmc-7654560-1:3138,MDRD GFR Equation,Extracted,decimal
+pmc-4329376-1:3156,MDRD GFR Equation,Extracted,decimal
+pmc-4818873-1:3171,MDRD GFR Equation,Extracted,decimal
+pmc-3731623-1:3205,MDRD GFR Equation,Extracted,decimal
+pmc-4035682-1:3213,MDRD GFR Equation,Extracted,decimal
+pmc-7566983-1:3230,MDRD GFR Equation,Extracted,decimal
+pmc-5634435-1:3234,MDRD GFR Equation,Extracted,decimal
+pmc-5463665-1:3237,MDRD GFR Equation,Extracted,decimal
+pmc-3970448-1:3243,MDRD GFR Equation,Extracted,decimal
+pmc-6293897-3:3245,MDRD GFR Equation,Extracted,decimal
+pmc-7773467-1:3251,MDRD GFR Equation,Extracted,decimal
+pmc-6188736-1:3260,MDRD GFR Equation,Extracted,decimal
+pmc-6275454-1:3265,MDRD GFR Equation,Extracted,decimal
+pmc-4323074-1:3277,MDRD GFR Equation,Extracted,decimal
+pmc-6062773-1:3288,MDRD GFR Equation,Extracted,decimal
+pmc-4421616-2:3329,MDRD GFR Equation,Extracted,decimal
+pmc-7969317-2:3346,MDRD GFR Equation,Extracted,decimal
+pmc-8301726-1:3390,MDRD GFR Equation,Extracted,decimal
+pmc-4018764-1:3398,MDRD GFR Equation,Extracted,decimal
+usmle-2298:3409,MDRD GFR Equation,Extracted,decimal
+21:10099,MELD Na (UNOS/OPTN),Synthetic,decimal
+28:10106,MELD Na (UNOS/OPTN),Synthetic,decimal
+30:10107,MELD Na (UNOS/OPTN),Synthetic,decimal
+35:10111,MELD Na (UNOS/OPTN),Synthetic,decimal
+40:10116,MELD Na (UNOS/OPTN),Synthetic,decimal
+45:10121,MELD Na (UNOS/OPTN),Synthetic,decimal
+47:10123,MELD Na (UNOS/OPTN),Synthetic,decimal
+52:10128,MELD Na (UNOS/OPTN),Synthetic,decimal
+54:10130,MELD Na (UNOS/OPTN),Synthetic,decimal
+56:10132,MELD Na (UNOS/OPTN),Synthetic,decimal
+57:10133,MELD Na (UNOS/OPTN),Synthetic,decimal
+58:10134,MELD Na (UNOS/OPTN),Synthetic,decimal
+60:10135,MELD Na (UNOS/OPTN),Synthetic,decimal
+70:10144,MELD Na (UNOS/OPTN),Synthetic,decimal
+72:10146,MELD Na (UNOS/OPTN),Synthetic,decimal
+76:10150,MELD Na (UNOS/OPTN),Synthetic,decimal
+79:10153,MELD Na (UNOS/OPTN),Synthetic,decimal
+86:10160,MELD Na (UNOS/OPTN),Synthetic,decimal
+91:10165,MELD Na (UNOS/OPTN),Synthetic,decimal
+102:10175,MELD Na (UNOS/OPTN),Synthetic,decimal
+pmc-7422994-1:4451,Maintenance Fluids Calculations,Extracted,decimal
+pmc-7213769-1:4544,Maintenance Fluids Calculations,Extracted,decimal
+pmc-3284047-1:4584,Maintenance Fluids Calculations,Extracted,decimal
+pmc-8180584-1:4607,Maintenance Fluids Calculations,Extracted,decimal
+pmc-6567292-1:4620,Maintenance Fluids Calculations,Extracted,decimal
+pmc-7542866-1:4677,Maintenance Fluids Calculations,Extracted,decimal
+pmc-2740157-1:4684,Maintenance Fluids Calculations,Extracted,decimal
+pmc-6506424-1:4772,Maintenance Fluids Calculations,Extracted,decimal
+pmc-8637043-2:4774,Maintenance Fluids Calculations,Extracted,decimal
+pmc-5894924-1:4793,Maintenance Fluids Calculations,Extracted,decimal
+pmc-7896659-1:4797,Maintenance Fluids Calculations,Extracted,decimal
+pmc-6900420-1:4857,Maintenance Fluids Calculations,Extracted,decimal
+pmc-7838352-1:5037,Maintenance Fluids Calculations,Extracted,decimal
+pmc-5586869-1:5038,Maintenance Fluids Calculations,Extracted,decimal
+pmc-8631462-1:5132,Maintenance Fluids Calculations,Extracted,decimal
+usmle-7084:5159,Maintenance Fluids Calculations,Extracted,decimal
+pmc-6449622-1:5160,Maintenance Fluids Calculations,Extracted,decimal
+pmc-5411391-1:5208,Maintenance Fluids Calculations,Extracted,decimal
+pmc-6743036-1:5221,Maintenance Fluids Calculations,Extracted,decimal
+pmc-6629596-1:5250,Maintenance Fluids Calculations,Extracted,decimal
+pmc-8289678-1:1206,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-5926487-1:1224,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-6964363-1:1226,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-4124553-1:1272,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-6795531-1:1360,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-7083246-1:1389,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-4572425-1:1466,Mean Arterial Pressure (MAP),Extracted,decimal
+usmle-5528:1599,Mean Arterial Pressure (MAP),Extracted,decimal
+usmle-5089:1677,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-7358866-1:1728,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-4421581-1:1768,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-2844590-1:1774,Mean Arterial Pressure (MAP),Extracted,decimal
+usmle-9570:1778,Mean Arterial Pressure (MAP),Extracted,decimal
+usmle-1212:1817,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-4744615-1:1836,Mean Arterial Pressure (MAP),Extracted,decimal
+usmle-3390:1843,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-7495951-1:1904,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-3025968-1:1955,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-4190867-1:1969,Mean Arterial Pressure (MAP),Extracted,decimal
+pmc-3926295-1:1987,Mean Arterial Pressure (MAP),Extracted,decimal
+27:9190,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+36:9197,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+39:9200,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+41:9202,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+49:9208,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+57:9215,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+60:9218,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+61:9219,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+63:9220,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+66:9223,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+67:9224,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+69:9226,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+70:9227,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+72:9229,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+74:9231,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+77:9234,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+80:9237,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+82:9239,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+98:9253,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+99:9254,Morphine Milligram Equivalents (MME) Calculator,Template,decimal
+usmle-10856:6489,PERC Rule for Pulmonary Embolism,Extracted,integer
+usmle-4381:6493,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-3881409-1:6494,PERC Rule for Pulmonary Embolism,Extracted,integer
+usmle-11907:6502,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-8672649-1:6507,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-6327855-1:6509,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-7406867-1:6519,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-5348628-1:6521,PERC Rule for Pulmonary Embolism,Extracted,integer
+usmle-6346:6531,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-5889269-1:6541,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-7302682-1:6552,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-8665831-1:6564,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-7279916-2:6566,PERC Rule for Pulmonary Embolism,Extracted,integer
+usmle-5536:6573,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-3074556-1:6575,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-7032602-1:6583,PERC Rule for Pulmonary Embolism,Extracted,integer
+usmle-4450:6588,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-4386897-1:6590,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-8536310-1:6592,PERC Rule for Pulmonary Embolism,Extracted,integer
+pmc-3541795-1:6594,PERC Rule for Pulmonary Embolism,Extracted,integer
+21:9868,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+30:9876,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+31:9877,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+34:9879,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+36:9881,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+39:9884,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+41:9886,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+44:9889,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+45:9890,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+47:9892,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+54:9898,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+55:9899,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+60:9904,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+70:9914,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+78:9921,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+79:9922,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+87:9930,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+93:9935,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+95:9937,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+102:9944,PSI Score: Pneumonia Severity Index for CAP,Synthetic,integer
+33:4023,QTc Bazett Calculator,Template,decimal
+37:4027,QTc Bazett Calculator,Template,decimal
+38:4028,QTc Bazett Calculator,Template,decimal
+39:4029,QTc Bazett Calculator,Template,decimal
+42:4032,QTc Bazett Calculator,Template,decimal
+46:4036,QTc Bazett Calculator,Template,decimal
+49:4039,QTc Bazett Calculator,Template,decimal
+52:4042,QTc Bazett Calculator,Template,decimal
+54:4044,QTc Bazett Calculator,Template,decimal
+59:4049,QTc Bazett Calculator,Template,decimal
+61:4051,QTc Bazett Calculator,Template,decimal
+65:4055,QTc Bazett Calculator,Template,decimal
+67:4057,QTc Bazett Calculator,Template,decimal
+75:4065,QTc Bazett Calculator,Template,decimal
+78:4068,QTc Bazett Calculator,Template,decimal
+81:4071,QTc Bazett Calculator,Template,decimal
+82:4072,QTc Bazett Calculator,Template,decimal
+85:4075,QTc Bazett Calculator,Template,decimal
+91:4081,QTc Bazett Calculator,Template,decimal
+92:4082,QTc Bazett Calculator,Template,decimal
+28:6896,QTc Framingham Calculator,Template,decimal
+29:6897,QTc Framingham Calculator,Template,decimal
+35:6903,QTc Framingham Calculator,Template,decimal
+37:6905,QTc Framingham Calculator,Template,decimal
+40:6908,QTc Framingham Calculator,Template,decimal
+43:6911,QTc Framingham Calculator,Template,decimal
+44:6912,QTc Framingham Calculator,Template,decimal
+45:6913,QTc Framingham Calculator,Template,decimal
+49:6917,QTc Framingham Calculator,Template,decimal
+53:6921,QTc Framingham Calculator,Template,decimal
+54:6922,QTc Framingham Calculator,Template,decimal
+64:6932,QTc Framingham Calculator,Template,decimal
+72:6940,QTc Framingham Calculator,Template,decimal
+76:6944,QTc Framingham Calculator,Template,decimal
+78:6946,QTc Framingham Calculator,Template,decimal
+85:6953,QTc Framingham Calculator,Template,decimal
+87:6955,QTc Framingham Calculator,Template,decimal
+93:6961,QTc Framingham Calculator,Template,decimal
+99:6967,QTc Framingham Calculator,Template,decimal
+101:6969,QTc Framingham Calculator,Template,decimal
+25:6813,QTc Fridericia Calculator,Template,decimal
+35:6823,QTc Fridericia Calculator,Template,decimal
+37:6825,QTc Fridericia Calculator,Template,decimal
+40:6828,QTc Fridericia Calculator,Template,decimal
+43:6831,QTc Fridericia Calculator,Template,decimal
+46:6834,QTc Fridericia Calculator,Template,decimal
+47:6835,QTc Fridericia Calculator,Template,decimal
+49:6837,QTc Fridericia Calculator,Template,decimal
+57:6845,QTc Fridericia Calculator,Template,decimal
+58:6846,QTc Fridericia Calculator,Template,decimal
+59:6847,QTc Fridericia Calculator,Template,decimal
+60:6848,QTc Fridericia Calculator,Template,decimal
+63:6851,QTc Fridericia Calculator,Template,decimal
+69:6857,QTc Fridericia Calculator,Template,decimal
+70:6858,QTc Fridericia Calculator,Template,decimal
+76:6864,QTc Fridericia Calculator,Template,decimal
+79:6867,QTc Fridericia Calculator,Template,decimal
+87:6875,QTc Fridericia Calculator,Template,decimal
+89:6877,QTc Fridericia Calculator,Template,decimal
+90:6878,QTc Fridericia Calculator,Template,decimal
+25:6973,QTc Hodges Calculator,Template,decimal
+39:6987,QTc Hodges Calculator,Template,decimal
+41:6989,QTc Hodges Calculator,Template,decimal
+42:6990,QTc Hodges Calculator,Template,decimal
+43:6991,QTc Hodges Calculator,Template,decimal
+44:6992,QTc Hodges Calculator,Template,decimal
+47:6995,QTc Hodges Calculator,Template,decimal
+51:6999,QTc Hodges Calculator,Template,decimal
+52:7000,QTc Hodges Calculator,Template,decimal
+59:7007,QTc Hodges Calculator,Template,decimal
+61:7009,QTc Hodges Calculator,Template,decimal
+64:7012,QTc Hodges Calculator,Template,decimal
+65:7013,QTc Hodges Calculator,Template,decimal
+66:7014,QTc Hodges Calculator,Template,decimal
+70:7018,QTc Hodges Calculator,Template,decimal
+74:7022,QTc Hodges Calculator,Template,decimal
+82:7030,QTc Hodges Calculator,Template,decimal
+85:7033,QTc Hodges Calculator,Template,decimal
+87:7035,QTc Hodges Calculator,Template,decimal
+89:7037,QTc Hodges Calculator,Template,decimal
+26:7054,QTc Rautaharju Calculator,Template,decimal
+27:7055,QTc Rautaharju Calculator,Template,decimal
+33:7061,QTc Rautaharju Calculator,Template,decimal
+48:7076,QTc Rautaharju Calculator,Template,decimal
+50:7078,QTc Rautaharju Calculator,Template,decimal
+51:7079,QTc Rautaharju Calculator,Template,decimal
+60:7088,QTc Rautaharju Calculator,Template,decimal
+63:7091,QTc Rautaharju Calculator,Template,decimal
+68:7096,QTc Rautaharju Calculator,Template,decimal
+71:7099,QTc Rautaharju Calculator,Template,decimal
+72:7100,QTc Rautaharju Calculator,Template,decimal
+75:7103,QTc Rautaharju Calculator,Template,decimal
+76:7104,QTc Rautaharju Calculator,Template,decimal
+78:7106,QTc Rautaharju Calculator,Template,decimal
+80:7108,QTc Rautaharju Calculator,Template,decimal
+81:7109,QTc Rautaharju Calculator,Template,decimal
+85:7113,QTc Rautaharju Calculator,Template,decimal
+92:7120,QTc Rautaharju Calculator,Template,decimal
+98:7126,QTc Rautaharju Calculator,Template,decimal
+101:7129,QTc Rautaharju Calculator,Template,decimal
+21:10407,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+26:10411,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+32:10417,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+35:10420,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+36:10421,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+40:10425,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+45:10430,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+46:10431,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+47:10432,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+52:10436,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+53:10437,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+55:10439,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+59:10443,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+60:10444,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+62:10445,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+65:10448,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+70:10452,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+71:10453,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+73:10455,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+76:10458,Revised Cardiac Risk Index for Pre-Operative Risk,Synthetic,integer
+pmc-7440216-1:6597,SIRS Criteria,Extracted,integer
+pmc-7171472-1:6598,SIRS Criteria,Extracted,integer
+pmc-8453413-1:6602,SIRS Criteria,Extracted,integer
+pmc-7389190-1:6617,SIRS Criteria,Extracted,integer
+pmc-8114242-1:6650,SIRS Criteria,Extracted,integer
+pmc-7222299-1:6655,SIRS Criteria,Extracted,integer
+pmc-2688166-1:6669,SIRS Criteria,Extracted,integer
+pmc-8319662-1:6682,SIRS Criteria,Extracted,integer
+usmle-6498:6691,SIRS Criteria,Extracted,integer
+pmc-6169237-1:6705,SIRS Criteria,Extracted,integer
+pmc-6825490-1:6712,SIRS Criteria,Extracted,integer
+pmc-2845798-1:6713,SIRS Criteria,Extracted,integer
+usmle-225:6723,SIRS Criteria,Extracted,integer
+pmc-7592528-1:6726,SIRS Criteria,Extracted,integer
+pmc-8702258-2:6738,SIRS Criteria,Extracted,integer
+pmc-3652097-2:6758,SIRS Criteria,Extracted,integer
+pmc-8040694-1:6774,SIRS Criteria,Extracted,integer
+usmle-557:6787,SIRS Criteria,Extracted,integer
+pmc-3853597-1:6791,SIRS Criteria,Extracted,integer
+pmc-7732970-1:6807,SIRS Criteria,Extracted,integer
+21:9555,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+35:9568,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+36:9569,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+45:9577,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+48:9580,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+51:9583,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+56:9588,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+64:9596,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+65:9597,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+74:9604,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+76:9606,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+77:9607,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+78:9608,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+79:9609,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+82:9612,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+85:9615,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+86:9616,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+100:9630,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+101:9631,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+102:9632,Sequential Organ Failure Assessment (SOFA) Score,Synthetic,integer
+pmc-7780870-1:5543,Serum Osmolality,Extracted,decimal
+pmc-7362642-1:5558,Serum Osmolality,Extracted,decimal
+pmc-3830317-1:5565,Serum Osmolality,Extracted,decimal
+usmle-7982:5584,Serum Osmolality,Extracted,decimal
+pmc-5477883-1:5609,Serum Osmolality,Extracted,decimal
+pmc-4162725-1:5631,Serum Osmolality,Extracted,decimal
+pmc-4944805-1:5655,Serum Osmolality,Extracted,decimal
+usmle-6209:5666,Serum Osmolality,Extracted,decimal
+pmc-8136440-1:5673,Serum Osmolality,Extracted,decimal
+usmle-8780:5705,Serum Osmolality,Extracted,decimal
+pmc-3890728-1:5719,Serum Osmolality,Extracted,decimal
+usmle-4195:5762,Serum Osmolality,Extracted,decimal
+pmc-6178251-1:5764,Serum Osmolality,Extracted,decimal
+usmle-5401:5769,Serum Osmolality,Extracted,decimal
+pmc-7081570-1:5793,Serum Osmolality,Extracted,decimal
+usmle-4434:5818,Serum Osmolality,Extracted,decimal
+usmle-4901:5832,Serum Osmolality,Extracted,decimal
+usmle-5824:5854,Serum Osmolality,Extracted,decimal
+pmc-4705711-1:5859,Serum Osmolality,Extracted,decimal
+pmc-6037803-4:5865,Serum Osmolality,Extracted,decimal
+usmle-1693:5301,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-8493291-1:5333,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-2621138-1:5338,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-7407036-1:5341,Sodium Correction for Hyperglycemia,Extracted,decimal
+usmle-5824:5345,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-4749773-1:5363,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-2173901-1:5374,Sodium Correction for Hyperglycemia,Extracted,decimal
+usmle-292:5399,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-3470992-1:5405,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-8010837-1:5417,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-4445477-1:5426,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-4572425-1:5431,Sodium Correction for Hyperglycemia,Extracted,decimal
+usmle-5020:5446,Sodium Correction for Hyperglycemia,Extracted,decimal
+usmle-9412:5450,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-8396405-1:5459,Sodium Correction for Hyperglycemia,Extracted,decimal
+usmle-6080:5471,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-3152516-1:5484,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-6323657-1:5519,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-4309303-1:5528,Sodium Correction for Hyperglycemia,Extracted,decimal
+pmc-2559825-1:5537,Sodium Correction for Hyperglycemia,Extracted,decimal
+26:9112,Steroid Conversion Calculator,Template,decimal
+30:9116,Steroid Conversion Calculator,Template,decimal
+31:9117,Steroid Conversion Calculator,Template,decimal
+32:9118,Steroid Conversion Calculator,Template,decimal
+35:9121,Steroid Conversion Calculator,Template,decimal
+36:9122,Steroid Conversion Calculator,Template,decimal
+43:9129,Steroid Conversion Calculator,Template,decimal
+44:9130,Steroid Conversion Calculator,Template,decimal
+51:9137,Steroid Conversion Calculator,Template,decimal
+52:9138,Steroid Conversion Calculator,Template,decimal
+56:9142,Steroid Conversion Calculator,Template,decimal
+57:9143,Steroid Conversion Calculator,Template,decimal
+59:9145,Steroid Conversion Calculator,Template,decimal
+61:9147,Steroid Conversion Calculator,Template,decimal
+65:9151,Steroid Conversion Calculator,Template,decimal
+73:9158,Steroid Conversion Calculator,Template,decimal
+80:9165,Steroid Conversion Calculator,Template,decimal
+88:9173,Steroid Conversion Calculator,Template,decimal
+89:9174,Steroid Conversion Calculator,Template,decimal
+97:9181,Steroid Conversion Calculator,Template,decimal
+27:8042,Target weight,Template,decimal
+28:8043,Target weight,Template,decimal
+29:8044,Target weight,Template,decimal
+31:8046,Target weight,Template,decimal
+33:8048,Target weight,Template,decimal
+35:8050,Target weight,Template,decimal
+36:8051,Target weight,Template,decimal
+39:8054,Target weight,Template,decimal
+41:8056,Target weight,Template,decimal
+58:8073,Target weight,Template,decimal
+59:8074,Target weight,Template,decimal
+61:8076,Target weight,Template,decimal
+72:8087,Target weight,Template,decimal
+81:8096,Target weight,Template,decimal
+89:8103,Target weight,Template,decimal
+90:8104,Target weight,Template,decimal
+93:8107,Target weight,Template,decimal
+94:8108,Target weight,Template,decimal
+98:8112,Target weight,Template,decimal
+99:8113,Target weight,Template,decimal
+21:9498,Wells' Criteria for DVT,Extracted,decimal
+31:9508,Wells' Criteria for DVT,Extracted,decimal
+35:9512,Wells' Criteria for DVT,Extracted,decimal
+36:9513,Wells' Criteria for DVT,Extracted,decimal
+39:9516,Wells' Criteria for DVT,Extracted,decimal
+40:9517,Wells' Criteria for DVT,Extracted,decimal
+41:9518,Wells' Criteria for DVT,Extracted,decimal
+43:9520,Wells' Criteria for DVT,Extracted,decimal
+45:9521,Wells' Criteria for DVT,Extracted,decimal
+47:9523,Wells' Criteria for DVT,Extracted,decimal
+49:9524,Wells' Criteria for DVT,Extracted,decimal
+50:9525,Wells' Criteria for DVT,Extracted,decimal
+55:9528,Wells' Criteria for DVT,Extracted,decimal
+57:9530,Wells' Criteria for DVT,Extracted,decimal
+65:9537,Wells' Criteria for DVT,Extracted,decimal
+69:9541,Wells' Criteria for DVT,Extracted,decimal
+70:9542,Wells' Criteria for DVT,Extracted,decimal
+71:9543,Wells' Criteria for DVT,Extracted,decimal
+72:9544,Wells' Criteria for DVT,Extracted,decimal
+80:9552,Wells' Criteria for DVT,Extracted,decimal
+pmc-7279948-1:2763,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-7430549-1:2775,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-6060943-1:2818,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-8079180-1:2822,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-3493811-1:2829,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-6048603-1:2838,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-7793183-1:2898,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-5422740-1:2922,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-6794146-1:2926,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-6235639-1:2928,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+usmle-4982:2969,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-7575203-1:2975,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-4644769-1:2991,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-8647775-1:3004,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-8272681-1:3036,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-7410440-1:3056,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-2767142-1:3068,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-7568137-1:3111,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+usmle-235:3121,Wells' Criteria for Pulmonary Embolism,Extracted,integer
+pmc-7802725-1:3135,Wells' Criteria for Pulmonary Embolism,Extracted,integer
